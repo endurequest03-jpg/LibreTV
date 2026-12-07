@@ -17,6 +17,8 @@ export interface SearchResultItem {
   name: string;
   pic?: string;
   typeName?: string;
+  /** 源站分类 ID（同一名称在不同源编号不同），用于从标签点进该分类的全部影片 */
+  typeId?: string;
   year?: string;
   area?: string;
   remarks?: string;
@@ -43,6 +45,37 @@ export interface VideoInfo {
 export interface VideoDetail {
   episodes: string[];
   videoInfo: VideoInfo;
+}
+
+/** 分类浏览的候选源：同一个分类名在不同源是不同编号，只能单源查询 */
+export interface CategoryCandidate {
+  sourceKey: string;
+  sourceName: string;
+  /** 该源的 API 地址（自定义源详情请求需要） */
+  sourceUrl?: string;
+  /** 该源里这个分类的 ID（搜索响应缺失时为空，服务端会用分类名反查） */
+  typeId?: string;
+}
+
+/** 点卡片上的分类标签后要浏览的目标 */
+export interface CategoryTarget {
+  typeName: string;
+  candidates: CategoryCandidate[];
+}
+
+/** /api/category 的响应：某个源里按分类 ID 拉到的影片列表（带分页） */
+export interface CategoryResponse {
+  list: SearchResultItem[];
+  /** 当前页码（从 1 开始） */
+  page: number;
+  /** 源站返回的总页数 */
+  pageCount: number;
+  /** 源站返回的总条数（部分源不返回） */
+  total?: number;
+  /** 实际请求的分类 ID（传入名称时由源站分类表反查得到） */
+  typeId: string;
+  /** 分类名（用于界面标题回显） */
+  typeName?: string;
 }
 
 export interface DoubanItem {

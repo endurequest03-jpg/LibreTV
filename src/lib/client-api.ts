@@ -1,6 +1,6 @@
 'use client';
 
-import type { SearchResponse, SearchStreamEvent, SourceSearchOutcome, VideoDetail, DoubanResponse, BangumiCalendarResponse, AuthStatusResponse, SourceConfig, SearchResultItem, LivePlaylistResponse, LiveEpgResponse, SourceListPayload } from './types';
+import type { SearchResponse, SearchStreamEvent, SourceSearchOutcome, VideoDetail, DoubanResponse, BangumiCalendarResponse, AuthStatusResponse, SourceConfig, SearchResultItem, LivePlaylistResponse, LiveEpgResponse, SourceListPayload, CategoryResponse } from './types';
 
 /**
  * 客户端 API 封装。401 时触发全局事件打开登录框，
@@ -145,6 +145,27 @@ export const api = {
     const sp = new URLSearchParams({ id, source: JSON.stringify(source) });
     return request<VideoDetail>(`/api/detail?${sp.toString()}`, { signal });
   },
+
+  /**
+   * 按分类浏览：拉某个源里该分类下的影片（分页）。
+   * 分类 ID 每个源各自编号，只能单源查询；typeId 缺失时服务端用 typeName 反查。
+   */
+  category: (
+    source: SourceConfig,
+    opts: { typeId?: string; typeName?: string; page?: number },
+    signal?: AbortSignal
+  ) =>
+    request<CategoryResponse>('/api/category', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        source,
+        typeId: opts.typeId,
+        typeName: opts.typeName,
+        page: opts.page ?? 1,
+      }),
+      signal,
+    }),
 
   douban: (type: 'movie' | 'tv', tag: string, pageStart: number, pageSize: number, signal?: AbortSignal) => {
     const sp = new URLSearchParams({ type, tag, pageStart: String(pageStart), pageSize: String(pageSize) });

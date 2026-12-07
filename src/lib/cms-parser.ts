@@ -37,6 +37,13 @@ export function parseSearchList(
       name: String(vod.vod_name ?? ''),
       pic: typeof vod.vod_pic === 'string' ? vod.vod_pic : undefined,
       typeName: typeof vod.type_name === 'string' ? vod.type_name : undefined,
+      // 分类 ID 用于「点标签看该分类全部影片」，部分源用数字、部分用字符串，统一转字符串
+      typeId:
+        typeof vod.type_id === 'number'
+          ? String(vod.type_id)
+          : typeof vod.type_id === 'string' && vod.type_id.trim()
+            ? vod.type_id.trim()
+            : undefined,
       year: typeof vod.vod_year === 'string' ? vod.vod_year : undefined,
       area: typeof vod.vod_area === 'string' ? vod.vod_area : undefined,
       remarks: typeof vod.vod_remarks === 'string' ? vod.vod_remarks : undefined,
@@ -112,6 +119,53 @@ export function parseDetail(
 function str(v: unknown): string | undefined {
   const s = typeof v === 'string' ? v.trim() : '';
   return s || undefined;
+}
+
+/** 分类项归一化为 {id, name}；兼容 {type_id,type_name}、{id,name} 与纯字符串映射 */
+function normalizeClassEntry(entry: unknown): { id: string; name: string } | null {
+  if (!entry || typeof entry !== 'object') return null;
+  const e = entry as Record<string, unknown>;
+  const rawId = e.type_id ?? e.typeId ?? e.id;
+  const rawName = e.type_name ?? e.typeName ?? e.name;
+  const id = typeof rawId === 'number' ? String(rawId) : typeof rawId === 'string' ? rawId.trim() : '';
+  const name = typeof rawName === 'string' ? rawName.trim() : '';
+  if (!id || !name) return null;
+  return { id, name };
+}
+
+/**
+ * 按分类名从源站分类表反查分类 ID。
+ * 分类来源二选一（实测不同源不一样，两种都要认）：
+ * - `class` 字段：[{type_id,type_name}]，或 {id:name} 映射；
+ * - `list` 里的影片条目自带 type_id/type_name（无尽、量子等的 `?ac=list` 就是这样返回的）。
+ * 仅在搜索响应没带 type_id 时兜底用，所以「最近更新的 20 条里没有这个分类」也不算错。
+ */
+export function resolveTypeIdByName(data: unknown, typeName: string): string | undefined {
+  if (!data || typeof data !== 'object' || !typeName) return undefined;
+  const d = data as { class?: unknown; list?: unknown };
+  const candidates = new Map<string, string>();
+
+  const absorb = (entry: unknown) => {
+    const c = normalizeClassEntry(entry);
+    if (c && !candidates.has(c.name)) candidates.set(c.name, c.id);
+  };
+
+  if (Array.isArray(d.class)) {
+    d.class.forEach(absorb);
+  } else if (d.class && typeof d.class === 'object') {
+    for (const [id, name] of Object.entries(d.class as Record<string, unknown>)) {
+      const s = typeof name === 'string' ? name.trim() : '';
+      if (/^\d+$/.test(id) && s) candidates.set(s, id);
+    }
+  }
+  if (Array.isArray(d.list)) d.list.forEach(absorb);
+
+  // 精确匹配优先，其次包含匹配（如「现代言情剧」↔「现代言情」）
+  if (candidates.has(typeName)) return candidates.get(typeName);
+  for (const [name, id] of candidates) {
+    if (name.includes(typeName) || typeName.includes(name)) return id;
+  }
+  return undefined;
 }
 
 /**
