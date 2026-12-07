@@ -75,7 +75,7 @@ function TypeTag({
   return (
     <button
       type="button"
-      className="tag bg-accent/15 text-accent cursor-pointer transition-colors hover:bg-accent/25 hover:underline"
+      className="tag relative z-10 bg-accent/15 text-accent cursor-pointer transition-colors hover:bg-accent/25 hover:underline"
       title={`查看「${label}」分类下的全部影片`}
       onClick={(e) => {
         e.stopPropagation();
@@ -161,7 +161,7 @@ export function AggregatedCard({
               className="absolute inset-0 h-full w-full object-cover"
               onExhausted={() => setImgFailed(true)}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/30 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/30 to-transparent pointer-events-none" />
             {multi && (
               <span className="absolute top-1.5 left-1.5 tag bg-black/70 text-accent font-medium">
                 {group.items.length} 源
@@ -301,7 +301,7 @@ export function VideoCard({
               className="h-full w-full object-cover"
               onExhausted={() => setImgFailed(true)}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/30 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/30 to-transparent pointer-events-none" />
           </div>
         ) : (
           <div className="flex-shrink-0 w-[105px] sm:w-[120px] aspect-[2/3] bg-chip flex items-center justify-center">
