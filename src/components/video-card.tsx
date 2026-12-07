@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import type { SearchResultItem } from '@/lib/types';
+import type { MouseEvent as ReactMouseEvent } from 'react';
+import type { CategoryCandidate, SearchResultItem } from '@/lib/types';
 import { useAppStore } from '@/lib/store';
 import { cn } from '@/lib/utils';
 import { SmartImage } from './smart-image';
@@ -60,6 +61,53 @@ export function aggregateResults(list: SearchResultItem[]): AggregatedGroup[] {
 }
 
 /**
+ * 分类标签：有分类浏览回调时变成可点按钮（点进去看该分类全部影片），否则保持纯展示。
+ * 卡片整体本身是点击区域，这里必须 stopPropagation，否则点标签会顺带打开详情。
+ */
+function TypeTag({
+  label,
+  onBrowse,
+}: {
+  label: string;
+  onBrowse?: (e: ReactMouseEvent) => void;
+}) {
+  if (!onBrowse) return <span className="tag bg-accent/15 text-accent">{label}</span>;
+  return (
+    <button
+      type="button"
+      className="tag bg-accent/15 text-accent cursor-pointer transition-colors hover:bg-accent/25 hover:underline"
+      title={`查看「${label}」分类下的全部影片`}
+      onClick={(e) => {
+        e.stopPropagation();
+        onBrowse(e);
+      }}
+      // 外层卡片的 onKeyDown 会把回车/空格当成「打开详情」，这里拦住不让它冒上去
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') e.stopPropagation();
+      }}
+    >
+      {label}
+    </button>
+  );
+}
+
+/** 汇总卡片内同一分类名的候选源（每个源各自一个分类编号） */
+function categoryCandidates(items: SearchResultItem[], typeName: string): CategoryCandidate[] {
+  const out: CategoryCandidate[] = [];
+  for (const item of items) {
+    if (item.typeName !== typeName) continue;
+    if (out.some((c) => c.sourceKey === item.sourceKey)) continue;
+    out.push({
+      sourceKey: item.sourceKey,
+      sourceName: item.sourceName,
+      sourceUrl: item.sourceUrl,
+      typeId: item.typeId,
+    });
+  }
+  return out;
+}
+
+/**
  * 聚合影片卡片：
  * - 单源：点击直接打开该源详情（与旧体验一致）；
  * - 多源：显示「N 个来源」徽章，点击展开各源列表，选择具体源后打开详情。
@@ -67,9 +115,11 @@ export function aggregateResults(list: SearchResultItem[]): AggregatedGroup[] {
 export function AggregatedCard({
   group,
   onOpen,
+  onBrowseCategory,
 }: {
   group: AggregatedGroup;
   onOpen: (item: SearchResultItem) => void;
+  onBrowseCategory?: (typeName: string, candidates: CategoryCandidate[]) => void;
 }) {
   const imageProxyMode = useAppStore((s) => s.imageProxyMode);
   const customImageProxy = useAppStore((s) => s.customImageProxy);
@@ -137,7 +187,17 @@ export function AggregatedCard({
               {group.name}
             </h3>
             <div className="flex flex-wrap gap-1 mb-1.5">
-              {group.typeName && <span className="tag bg-accent/15 text-accent">{group.typeName}</span>}
+              {group.typeName && (
+                <TypeTag
+                  label={group.typeName}
+                  onBrowse={
+                    onBrowseCategory && categoryCandidates(group.items, group.typeName).length > 0
+                      ? () =>
+                          onBrowseCategory(group.typeName!, categoryCandidates(group.items, group.typeName!))
+                      : undefined
+                  }
+                />
+              )}
               {group.year && <span className="tag bg-purple-500/15 text-purple-600 dark:text-purple-300">{group.year}</span>}
               {adult && <span className="tag bg-pink-500/15 text-pink-600 dark:text-pink-400">(18+)</span>}
             </div>
@@ -201,7 +261,16 @@ export function AggregatedCard({
 }
 
 /** 影片卡片：封面加载失败时逐级降级到占位图（未聚合的单一结果使用） */
-export function VideoCard({ item, onClick }: { item: SearchResultItem; onClick: () => void }) {
+export function VideoCard({
+  item,
+  onClick,
+  onBrowseCategory,
+}: {
+  item: SearchResultItem;
+  onClick: () => void;
+  /** 传入后分类标签可点，点进该源该分类的片单；不传则标签只做展示 */
+  onBrowseCategory?: (typeName: string, candidates: CategoryCandidate[]) => void;
+}) {
   const imageProxyMode = useAppStore((s) => s.imageProxyMode);
   const customImageProxy = useAppStore((s) => s.customImageProxy);
   const [imgFailed, setImgFailed] = useState(false);
@@ -248,7 +317,24 @@ export function VideoCard({ item, onClick }: { item: SearchResultItem; onClick: 
               {item.name}
             </h3>
             <div className="flex flex-wrap gap-1 mb-1.5">
-              {item.typeName && <span className="tag bg-accent/15 text-accent">{item.typeName}</span>}
+              {item.typeName && (
+                <TypeTag
+                  label={item.typeName}
+                  onBrowse={
+                    onBrowseCategory
+                      ? () =>
+                          onBrowseCategory(item.typeName!, [
+                            {
+                              sourceKey: item.sourceKey,
+                              sourceName: item.sourceName,
+                              sourceUrl: item.sourceUrl,
+                              typeId: item.typeId,
+                            },
+                          ])
+                      : undefined
+                  }
+                />
+              )}
               {item.year && <span className="tag bg-purple-500/15 text-purple-600 dark:text-purple-300">{item.year}</span>}
             </div>
             <p className="text-xs text-muted line-clamp-2 mb-2">{item.remarks || '暂无介绍'}</p>
