@@ -7,9 +7,10 @@ import { Header } from '@/components/header';
 import { RecommendSection } from '@/components/douban-section';
 import { DetailModal } from '@/components/detail-modal';
 import { AggregatedCard, FailedSourceCard, aggregateResults } from '@/components/video-card';
+import { CategoryModal } from '@/components/category-modal';
 import { useAppStore, resolveSource, isInDisabledSubscription, isSourceDisabled } from '@/lib/store';
 import { api } from '@/lib/client-api';
-import type { SearchResultItem, SourceSearchOutcome } from '@/lib/types';
+import type { CategoryCandidate, CategoryTarget, SearchResultItem, SourceSearchOutcome } from '@/lib/types';
 import { SearchHistoryDropdown, useSearchHistory } from '@/components/search-history';
 import { cn, formatDisableTtl, validateSourceUrl } from '@/lib/utils';
 import { useToast } from '@/components/toast';
@@ -47,6 +48,8 @@ function HomeContent() {
   const subscriptions = useAppStore((s) => s.subscriptions);
   const [input, setInput] = useState(urlQuery);
   const [detailItem, setDetailItem] = useState<SearchResultItem | null>(null);
+  /** 分类浏览：点卡片上的分类标签后打开（分类 ID 各源独立，只能单源查） */
+  const [categoryTarget, setCategoryTarget] = useState<CategoryTarget | null>(null);
   /** 流式搜索中已结算的源（data 就绪前用于增量渲染） */
   const [streamedOutcomes, setStreamedOutcomes] = useState<SourceSearchOutcome[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -336,6 +339,9 @@ function HomeContent() {
                       key={group.key}
                       group={group}
                       onOpen={(item) => setDetailItem(item)}
+                      onBrowseCategory={(typeName, candidates: CategoryCandidate[]) =>
+                        setCategoryTarget({ typeName, candidates })
+                      }
                     />
                   ))}
                   {failures.map((f) => (
@@ -385,6 +391,14 @@ function HomeContent() {
       <SiteFooter />
 
       <DetailModal item={detailItem} onClose={() => setDetailItem(null)} />
+
+      {/* 分类浏览层压在下层：从中点开详情时列表与页码保持原位，返回即可继续翻 */}
+      <CategoryModal
+        target={categoryTarget}
+        onClose={() => setCategoryTarget(null)}
+        onOpenItem={(item) => setDetailItem(item)}
+        obscured={Boolean(detailItem)}
+      />
     </div>
   );
 }
