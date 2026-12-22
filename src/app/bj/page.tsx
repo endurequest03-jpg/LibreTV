@@ -18,6 +18,10 @@ export default function BjPage() {
   const [selected, setSelected] = useState<BjStreamer | null>(null);
   const [currentClip, setCurrentClip] = useState<BjClip | null>(null);
   const [liveClips, setLiveClips] = useState<BjClip[]>([]);
+  const [autoNext, setAutoNext] = useState(true);
+  const autoNextRef = useRef(true);
+  const clipsRef = useRef<BjClip[]>([]);
+  const currentRef = useRef<BjClip | null>(null);
   const playerRef = useRef<HTMLDivElement>(null);
 
   const filtered = useMemo(() => {
@@ -66,6 +70,43 @@ export default function BjPage() {
     });
   };
 
+  useEffect(() => { autoNextRef.current = autoNext; }, [autoNext]);
+  useEffect(() => { currentRef.current = currentClip; }, [currentClip]);
+  useEffect(() => { clipsRef.current = selected ? [...selected.clips, ...liveClips] : []; }, [selected, liveClips]);
+
+  // 自动连播：YouTube iframe API 监听 ENDED，播下一条（末尾回到第一条循环）
+  useEffect(() => {
+    if (!currentClip || currentClip.source !== 'youtube') return;
+    let player: any = null;
+    let cancelled = false;
+    const init = () => {
+      if (cancelled || !(window as any).YT?.Player) return;
+      player = new (window as any).YT.Player('bj-yt-player', {
+        events: {
+          onStateChange: (e: any) => {
+            if (e.data === 0 && autoNextRef.current) {
+              const list = clipsRef.current;
+              const idx = list.findIndex((c) => c.vid === currentRef.current?.vid && c.source === currentRef.current?.source);
+              const next = list[idx + 1] ?? list[0];
+              if (next && next !== currentRef.current) setCurrentClip(next);
+            }
+          },
+        },
+      });
+    };
+    if ((window as any).YT?.Player) init();
+    else {
+      const prev = (window as any).onYouTubeIframeAPIReady;
+      (window as any).onYouTubeIframeAPIReady = () => { prev?.(); init(); };
+      if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+        const sc = document.createElement('script');
+        sc.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(sc);
+      }
+    }
+    return () => { cancelled = true; try { player?.destroy?.(); } catch {} };
+  }, [currentClip]);
+
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
@@ -106,7 +147,11 @@ export default function BjPage() {
                 </button>
               ))}
               <span className="text-xs text-faint">{selected.clips.length + liveClips.length} 条切片{liveClips.length > 0 ? `（含源站实时补充 ${liveClips.length} 条）` : ''}</span>
-              <div className="ml-auto flex gap-2 text-sm">
+              <div className="ml-auto flex items-center gap-3 text-sm">
+                <label className="flex items-center gap-1.5 text-muted cursor-pointer select-none">
+                  <input type="checkbox" checked={autoNext} onChange={(e) => setAutoNext(e.target.checked)} className="w-4 h-4" />
+                  自动连播
+                </label>
                 <button
                   className="text-muted hover:text-content"
                   onClick={() => {
@@ -123,10 +168,11 @@ export default function BjPage() {
               <>
                 <div className="relative w-full aspect-video rounded-lg overflow-hidden bg-black">
                   <iframe
+                    id="bj-yt-player"
                     key={currentClip.source + currentClip.vid}
                     src={
                       currentClip.source === 'youtube'
-                        ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&rel=0`
+                        ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&rel=0&enablejsapi=1`
                         : currentClip.source === 'odysee'
                           ? `https://odysee.com/$/embed/${currentClip.vid}`
                           : `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
