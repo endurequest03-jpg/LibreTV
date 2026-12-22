@@ -96,9 +96,9 @@ export async function GET(req: Request) {
   }
 
   try {
-    // 未知主播合集：用通用关键词拉源站零碎切片
+    // 未知主播 / Yandex 合集：用通用关键词拉源站零碎切片
     const keywords =
-      id === 'unknown'
+      id === 'unknown' || id === 'yandex'
         ? ['韩国BJ 热舞', 'BJ舞蹈', '韩国女主播 热舞', 'Korean BJ dance']
         : [id, `${id} dance`];
     const pages = await Promise.all(keywords.map((k) => ytPage(k)));
@@ -108,6 +108,7 @@ export async function GET(req: Request) {
       if (seen.has(c.vid)) continue;
       if (
         id !== 'unknown' &&
+        id !== 'yandex' &&
         !c.title.toLowerCase().includes(id.toLowerCase()) &&
         !(name && c.title.includes(name))
       ) {
@@ -115,7 +116,7 @@ export async function GET(req: Request) {
       }
       seen.add(c.vid);
       clips.push(c);
-      if (clips.length >= (id === 'unknown' ? 60 : 30)) break;
+      if (clips.length >= (id === 'unknown' || id === 'yandex' ? 60 : 30)) break;
     }
     cache.set(id, { at: Date.now(), clips });
     return NextResponse.json({ clips });
