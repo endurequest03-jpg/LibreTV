@@ -1,13 +1,15 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Header } from '@/components/header';
 import { SiteFooter } from '@/components/site-footer';
-import { BJ_STREAMERS, type BjClip, type BjStreamer } from '@/lib/bj-data';
+import { BJ_STREAMERS, TG_CHANNELS, type BjClip, type BjStreamer } from '@/lib/bj-data';
 import { cn } from '@/lib/utils';
 
 const PLATFORMS = ['全部', 'SOOP', 'PandaTV', 'Twitch', '合集', '有切片'] as const;
 type PlatformFilter = (typeof PLATFORMS)[number];
+
+const tagsOf = (s: BjStreamer) => s.tags ?? ['BJ', s.name, s.platform];
 
 export default function BjPage() {
   const [query, setQuery] = useState('');
@@ -21,14 +23,24 @@ export default function BjPage() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return BJ_STREAMERS.filter((s) => {
-      const tags = ['BJ', s.name, s.platform];
-      if (tag && !tags.includes(tag)) return false;
+      if (tag && !tagsOf(s).includes(tag)) return false;
       if (platform === '有切片' && s.clips.length === 0) return false;
       if (platform !== '全部' && platform !== '有切片' && s.platform !== platform) return false;
       if (q && !s.id.toLowerCase().includes(q) && !s.name.includes(q)) return false;
       return true;
     });
   }, [query, platform, tag]);
+
+  // 搜索标签入口：/bj?tag=BJ|ASMR|主播名 初始化筛选，单主播时直接打开
+  useEffect(() => {
+    const raw = new URLSearchParams(window.location.search).get('tag')?.trim();
+    if (!raw) return;
+    const norm = raw.toLowerCase() === 'bj' ? 'BJ' : raw.toLowerCase() === 'asmr' ? 'ASMR' : raw;
+    setTag(norm);
+    const hits = BJ_STREAMERS.filter((s) => tagsOf(s).includes(norm));
+    if (hits.length === 1) openStreamer(hits[0]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const openStreamer = (s: BjStreamer) => {
     setSelected(s);
@@ -57,7 +69,7 @@ export default function BjPage() {
           <h1 className="text-xl font-bold text-content mb-1.5">BJ 切片</h1>
           <p className="text-sm text-muted leading-relaxed">
             韩国 BJ 舞蹈直播切片，按主播分类，全部在本页直接播放，不用跳其他网站。
-            点 #BJ 看全部，点主播名标签只看她。
+            点 #BJ 看全部舞蹈切片，点 #ASMR 看 ASMR 合集，点主播名标签只看她。
           </p>
         </section>
 
@@ -74,7 +86,7 @@ export default function BjPage() {
               <span className="text-xs px-2 py-0.5 rounded-full bg-hover text-muted">
                 {selected.platform}
               </span>
-              {['BJ', selected.name, selected.platform].map((tg) => (
+              {tagsOf(selected).map((tg) => (
                 <button
                   key={tg}
                   onClick={() => setTag(tg)}
@@ -110,9 +122,7 @@ export default function BjPage() {
                     src={
                       currentClip.source === 'youtube'
                         ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&rel=0`
-                        : currentClip.source === 'soop'
-                          ? `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
-                          : `https://player.bilibili.com/player.html?bvid=${currentClip.vid}&autoplay=1&danmaku=0&high_quality=1`
+                        : `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
                     }
                     title={`${selected.name} 舞蹈切片`}
                     className="absolute inset-0 w-full h-full"
@@ -175,15 +185,25 @@ export default function BjPage() {
               {p}
             </button>
           ))}
-          <span className="text-xs text-muted">
+          <span className="text-xs text-muted flex items-center gap-1">
             标签：
-            <button
-              onClick={() => setTag('BJ')}
-              className="ml-1 px-2 py-0.5 rounded-full bg-accent text-white"
-            >
-              #{tag}
-            </button>
-            {tag !== 'BJ' && <span className="ml-1 text-faint">点 #BJ 看全部</span>}
+            {['BJ', 'ASMR', '电报'].map((tg) => (
+              <button
+                key={tg}
+                onClick={() => setTag(tg)}
+                className={cn(
+                  'px-2 py-0.5 rounded-full border',
+                  tag === tg
+                    ? 'bg-accent text-white border-accent'
+                    : 'bg-chip text-muted border-line hover:text-content'
+                )}
+              >
+                #{tg}
+              </button>
+            ))}
+            {tag !== 'BJ' && tag !== 'ASMR' && tag !== '电报' && (
+              <span className="px-2 py-0.5 rounded-full bg-accent text-white">#{tag}</span>
+            )}
           </span>
           <span className="text-xs text-faint ml-auto">共 {filtered.length} 位主播</span>
         </section>
@@ -222,7 +242,7 @@ export default function BjPage() {
               </div>
               <div className="text-xs text-faint truncate mt-0.5">{s.id}</div>
               <div className="flex flex-wrap gap-1 mt-1.5">
-                {['BJ', s.name, s.platform].map((tg) => (
+                {tagsOf(s).map((tg) => (
                   <span key={tg} className="text-[11px] px-1.5 py-0.5 rounded-full bg-chip text-muted">
                     #{tg}
                   </span>
@@ -239,7 +259,43 @@ export default function BjPage() {
           ))}
         </section>
 
-        {filtered.length === 0 && (
+
+        {(tag === 'BJ' || tag === 'ASMR' || tag === '电报') && (
+          <section className="space-y-3">
+            <h2 className="text-base font-semibold text-content">
+              电报频道
+              <span className="ml-2 text-xs font-normal text-faint">
+                频道内容无法内嵌播放，点卡片跳电报看
+              </span>
+            </h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+              {TG_CHANNELS.filter((c) => tag === '电报' || c.tag === tag).map((c) => (
+                <a
+                  key={c.url}
+                  href={c.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="block rounded-xl border border-line bg-surface-raised/60 p-3 transition-colors hover:border-accent"
+                >
+                  <div className="font-semibold text-content truncate">{c.name}</div>
+                  <div className="flex flex-wrap gap-1 mt-1.5">
+                    <span className="text-[11px] px-1.5 py-0.5 rounded-full bg-chip text-muted">
+                      #{c.tag}
+                    </span>
+                    <span className="text-[11px] px-1.5 py-0.5 rounded-full bg-chip text-muted">
+                      #电报
+                    </span>
+                  </div>
+                  <div className="text-xs text-muted mt-2">
+                    {c.subs ? `${Number(c.subs).toLocaleString()} 订阅 · ` : ''}点开去电报
+                  </div>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {filtered.length === 0 && tag !== '电报' && (
           <p className="text-sm text-muted text-center py-10">没找到这位主播，换个 ID 或名字试试。</p>
         )}
       </main>
