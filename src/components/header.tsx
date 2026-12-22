@@ -105,18 +105,6 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
           <div className="flex-1 sm:hidden" />
 
           <nav className="flex items-center gap-1 ml-auto">
-            <Link
-              href="/bj?tag=Yandex"
-              className="px-3 py-1.5 rounded-full text-sm font-semibold bg-accent text-white hover:brightness-110 transition shrink-0"
-            >
-              Yandex
-            </Link>
-            <Link
-              href="/bj?tag=BJ"
-              className="px-3 py-1.5 rounded-full text-sm font-semibold border border-accent text-accent hover:bg-hover transition shrink-0"
-            >
-              BJ切片
-            </Link>
             <HeaderLink href="/about" active={pathname === '/about'}>
               å³äº
             </HeaderLink>
@@ -131,12 +119,6 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
               <Icon name="gear" />
             </IconButton>
           </nav>
-        </div>
-        <div className="border-t border-line">
-          <div className="max-w-6xl mx-auto px-4 py-2 flex gap-2">
-            <Link href="/bj?tag=Yandex" style={{background:'#d32f2f',color:'#fff'}} className="flex-1 text-center px-4 py-2.5 rounded-xl text-base font-bold shrink-0">▶ Yandex 视频（1200条）</Link>
-            <Link href="/bj?tag=BJ" style={{border:'2px solid #d32f2f',color:'#d32f2f'}} className="flex-1 text-center px-4 py-2.5 rounded-xl text-base font-bold shrink-0">BJ 切片</Link>
-          </div>
         </div>
       </header>
 
