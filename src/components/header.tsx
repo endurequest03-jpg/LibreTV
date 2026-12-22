@@ -25,9 +25,10 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
     const q = text.trim().slice(0, 100);
     if (!q) return;
     searchHistory.close();
-    // 标签搜索：#BJ / #主播名 跳切片页按标签筛选
-    if (q.startsWith('#')) {
-      const tag = q.slice(1).trim() || 'BJ';
+    // 标签搜索：#BJ / #主播名 跳切片页；裸词 Yandex / BJ（不带#）也跳对应标签页
+    const bare = q.replace(/^#+/, '').trim();
+    if (q.startsWith('#') || /^(yandex|bj)$/i.test(bare)) {
+      const tag = /^yandex$/i.test(bare) ? 'Yandex' : /^bj$/i.test(bare) ? 'BJ' : bare || 'BJ';
       router.push(`/bj?tag=${encodeURIComponent(tag)}`);
       searchHistory.record(q);
       return;
@@ -104,6 +105,18 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
           <div className="flex-1 sm:hidden" />
 
           <nav className="flex items-center gap-1 ml-auto">
+            <Link
+              href="/bj?tag=Yandex"
+              className="px-3 py-1.5 rounded-full text-sm font-semibold bg-accent text-white hover:brightness-110 transition shrink-0"
+            >
+              Yandex
+            </Link>
+            <Link
+              href="/bj?tag=BJ"
+              className="px-3 py-1.5 rounded-full text-sm font-semibold border border-accent text-accent hover:bg-hover transition shrink-0"
+            >
+              BJ切片
+            </Link>
             <HeaderLink href="/about" active={pathname === '/about'}>
               å³äº
             </HeaderLink>
