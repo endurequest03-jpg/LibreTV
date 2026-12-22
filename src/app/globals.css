@@ -154,3 +154,11 @@ body {
   0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.5); }
   50% { opacity: 0.55; box-shadow: 0 0 0 4px rgba(239, 68, 68, 0); }
 }
+
+/* 隐藏 Netlify 注入的 Powered by Netlify 角标（全屏看视频时右下角） */
+a[href*="netlify.com"][class*="badge" i],
+iframe[src*="netlify"],
+div[class*="netlify" i],
+#netlify-badge {
+  display: none !important;
+}
