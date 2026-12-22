@@ -12,3 +12,6 @@ vitest-results.json
 .zcode/
 .codebuddy/
 generated-images/
+# OpenNext Cloudflare
+.open-next
+.wrangler
