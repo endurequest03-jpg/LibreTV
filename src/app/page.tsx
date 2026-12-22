@@ -138,7 +138,7 @@ function HomeContent() {
       inputRef.current?.focus();
       return;
     }
-    // 标签搜索：#BJ / #ASMR / #主播名 跳切片页按标签筛选（不依赖点播源）
+    // 标签搜索：#BJ / #主播名 跳切片页按标签筛选（不依赖点播源）
     if (query.startsWith('#')) {
       const tag = query.slice(1).trim() || 'BJ';
       router.push(`/bj?tag=${encodeURIComponent(tag)}`);
@@ -235,7 +235,7 @@ function HomeContent() {
                 <input
                   ref={inputRef}
                   className="flex-1 min-w-0 pr-2 bg-transparent text-sm text-content placeholder:text-faint focus:outline-none"
-                  placeholder="输入影片名称，或 #BJ #ASMR 搜标签..."
+                  placeholder="输入影片名称，或 #BJ 搜标签..."
                   value={input}
                   maxLength={100}
                   onChange={(e) => {
@@ -287,7 +287,7 @@ function HomeContent() {
 
             {/* 热门标签入口：点标签去切片页按标签看 */}
             <div className="flex flex-wrap justify-center gap-1.5 mt-3">
-              {['BJ', 'ASMR', '未知主播', 'SOOP', 'PandaTV'].map((tg) => (
+              {['BJ', '未知主播', 'SOOP', 'PandaTV'].map((tg) => (
                 <button
                   key={tg}
                   type="button"
