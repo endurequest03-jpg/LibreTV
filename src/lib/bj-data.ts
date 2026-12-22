@@ -24539,6 +24539,31 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "clips": [
       {
         "source": "youtube",
+        "vid": "zeYMls3p_6A",
+        "title": "🎵 섹시댄스 😍 Korean BJ 🔞 하루 19금 여비서룩 호루라기 💋korean KBJ sexy dance 트월킹💋 . 아프리카 BJ 비제이"
+      },
+      {
+        "source": "youtube",
+        "vid": "zECCFdYrBe8",
+        "title": "BJ피츄 - 섹시 트월킹 댄스(Sexy Twerking Dance) - AfreecaTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "No1Jo4cRKxc",
+        "title": "korean bj sexy dance, [ 4K ] UMC, 한국 bj비제이 섹시,비제이 핫,비제이 댄스,룩북 비키니,韓国のbjbj セクシー,bjホット、bjダンス、ルックブックビキニ"
+      },
+      {
+        "source": "youtube",
+        "vid": "Eykz7Nzf5As",
+        "title": "Korea Bj 레이샤고은   19금 섹시댄스Sexy Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "8QAmc6pxn6A",
+        "title": "Korea Bj 아름e♡   19금 섹시댄스Sexy Dance   야시시"
+      },
+      {
+        "source": "youtube",
         "vid": "GWcNlmq-Qek",
         "title": "korean afreecatv BJ 서안 徐婉 sexy dance 19+ 韩国女主播热舞6"
       },
@@ -24554,18 +24579,48 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "zeYMls3p_6A",
-        "title": "🎵 섹시댄스 😍 Korean BJ 🔞 하루 19금 여비서룩 호루라기 💋korean KBJ sexy dance 트월킹💋 . 아프리카 BJ 비제이"
+        "vid": "sCw72LaIsM4",
+        "title": "🤗🤭BJ Dance(Bikini) |  비키니 댄스 | golaniyule0 | E:ku - 아스터(ASTER), JERIDE ㅣ (이쿠욧 댄스 원곡)"
       },
       {
         "source": "youtube",
-        "vid": "Re2C7VsUYDg",
-        "title": "Korean BJ - Sexy Tight Dress and Miniskirt"
+        "vid": "ym75Hv3nv_Y",
+        "title": "超色19+徐雅 | 关注每日更新 | 【KBJ】seoa 서아 韩国主播热舞 sexy dance 45"
       },
       {
         "source": "youtube",
-        "vid": "No1Jo4cRKxc",
-        "title": "korean bj sexy dance, [ 4K ] UMC, 한국 bj비제이 섹시,비제이 핫,비제이 댄스,룩북 비키니,韓国のbjbj セクシー,bjホット、bjダンス、ルックブックビキニ"
+        "vid": "n6S_1V2gUxU",
+        "title": "korean afreecatv BJ 서안 徐婉 sexy dance 19+ 韩国女主播热舞15"
+      },
+      {
+        "source": "youtube",
+        "vid": "2RqdzCMQKWQ",
+        "title": "🎵 섹시댄스 😍 Korean BJ 💋 하루S2  짠해 🔞 KBJ sexy dance 트월킹💋. 아프리카 BJ 비제이"
+      },
+      {
+        "source": "youtube",
+        "vid": "BgA0nzPrqps",
+        "title": "🎵 섹시댄스 😍 Korean BJ 🔞 하루S2  몸 💋KBJ sexy dance 트월킹💋 . 아프리카 BJ 비제"
+      },
+      {
+        "source": "youtube",
+        "vid": "paQxEFi94O0",
+        "title": "BJ피츄💕섹시댄스  sexy dance  LIZOT   Trippin'트월킹"
+      },
+      {
+        "source": "youtube",
+        "vid": "ho7ThYPiJUU",
+        "title": "🎵 섹시댄스 😍 Korean BJ 🔞 【하루S2】 이리로(배드키즈) 댄스 girl sexy dance 💋korean KBJ sexy dance 트월킹💋 . 아프리카 BJ 비제이"
+      },
+      {
+        "source": "youtube",
+        "vid": "EvyXWNMkkxE",
+        "title": "🎵 섹시댄스 😍 Korean BJ 🔞 BJ햄찡 - 성인식 - 박지윤 💋korean KBJ sexy dance 트월킹💋 . 아프리카 BJ 비제이"
+      },
+      {
+        "source": "youtube",
+        "vid": "xxrki_0fNzs",
+        "title": "sexy dance hot dance Tight Pants Stockings Leather Leggings  ホットダンス 핫 댄스 美女热舞"
       },
       {
         "source": "youtube",
@@ -24579,6 +24634,51 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
+        "vid": "0XdhbDmR3W4",
+        "title": "Korean Hot Sexy BJ Dance 💙 섹시댄스 Bj #27 ❤️  레전드 의상 - Touch my body"
+      },
+      {
+        "source": "youtube",
+        "vid": "vNChyM5y5Sc",
+        "title": "Korean bj sexy dance | Bj 지삐 섹시 교복 댄스 [ep - 13]"
+      },
+      {
+        "source": "youtube",
+        "vid": "pIsNqJPs8Mg",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##02"
+      },
+      {
+        "source": "youtube",
+        "vid": "M3EQaXlvs8s",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##06"
+      },
+      {
+        "source": "youtube",
+        "vid": "1JUMOAEUdsQ",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##03"
+      },
+      {
+        "source": "youtube",
+        "vid": "xMCUBGcl_g0",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##08"
+      },
+      {
+        "source": "youtube",
+        "vid": "QcGuE3jAM0M",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##05"
+      },
+      {
+        "source": "youtube",
+        "vid": "yJLsIWIAN48",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##04"
+      },
+      {
+        "source": "youtube",
+        "vid": "jF9478reHig",
+        "title": "韩国BJ性感女主播热舞 BJ korea sexy hot dance ##15"
+      },
+      {
+        "source": "youtube",
         "vid": "G3uIn4uiSUs",
         "title": "Go Eun, Laysha, 고은, 레이샤, BJ, Korean, 19+ Sexy Dance 2"
       },
@@ -24589,23 +24689,118 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "zECCFdYrBe8",
-        "title": "BJ피츄 - 섹시 트월킹 댄스(Sexy Twerking Dance) - AfreecaTV"
+        "vid": "I9Ta1TamDf4",
+        "title": "BJ Neat Korea Girl BJ Sexy Dance In Bikini #3 #koreabj #bikini #sexydance #koreagirls"
+      },
+      {
+        "source": "youtube",
+        "vid": "E8Y4hawtaT0",
+        "title": "[BJ햄찡] 오토바이 트월킹 (19금 버전) 댄스 리액션"
+      },
+      {
+        "source": "youtube",
+        "vid": "jSAHmjNsxJU",
+        "title": "korean bj sexy dance, 한국 섹시 댄스, 한국 섹시, 한국 bj, 한국 무용,한국의 뜨거운, 한국어 귀여운,韓国のホット、韓国のかわいい"
+      },
+      {
+        "source": "youtube",
+        "vid": "-uNc2TtdVSA",
+        "title": "BJ-섹시댄스(Sexy Dance)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Dc4e_zf7TtY",
+        "title": "Korean Bj sexy dance | Bj 하루 섹시 노출 댄스 [ep - 21]"
+      },
+      {
+        "source": "youtube",
+        "vid": "F6Xwjt4No5U",
+        "title": "네 제가 원조 창시자입니다.컴백다운(Comedack down) 섹시댄스 #섹시댄스 #여캠 #dance #방송 #커버댄스 #combackdown #여캠 #sexydance"
+      },
+      {
+        "source": "youtube",
+        "vid": "lTU4ZlQyI6A",
+        "title": "취미로 해본 섹시댄스(Sexy Dance) (Feat. 박재범 Jay Park '뻔하잖아 You Know')"
+      },
+      {
+        "source": "youtube",
+        "vid": "Vs0EqGZ87i8",
+        "title": "So cool 섹시댄스(Sexy dance) - 레이싱모델(Race queen) 이예빈 -홍대 인터뷰 - KoonTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ze3gSb6J8eQ",
+        "title": "주간아이돌 - 143회 크레용팝 금미 소율 섹시댄스 Crayon Pop sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "8zou_gOUalU",
+        "title": "【TVPP】Secret - Sexy Dance + I do I do, 시크릿 - 섹시 댄스 + 아이 두 아이 두 @ 2013 KMF"
+      },
+      {
+        "source": "youtube",
+        "vid": "ME_Irzaj_NA",
+        "title": "신동의 심심타파 - Gag woman Kim Ji-min, Couple sexy dance - 개그우먼 김지민 손잡고 커플 섹시댄스 20130813"
+      },
+      {
+        "source": "youtube",
+        "vid": "qprA1vqhAig",
+        "title": "섹시한 레깅스녀 섹시댄스 SEXY DANCE"
+      },
+      {
+        "source": "youtube",
+        "vid": "6Tf5B0CI-pU",
+        "title": "주간아이돌 - 주간 아이돌 110회   비스트 섹시댄스 종결자 BEAST SEXY DANCE FINAL セクシーダンス終結者"
+      },
+      {
+        "source": "youtube",
+        "vid": "TkS_QgmSY3c",
+        "title": "신동의 심심타파 - FIESTAR' sexy dance, 피에스타 섹시댄스 20131123"
+      },
+      {
+        "source": "youtube",
+        "vid": "SIoVPJnAQHk",
+        "title": "신동의 심심타파 - Heechul(Super Junior)'s sexy dance!, 김희철의 섹시댄스! 20130902"
+      },
+      {
+        "source": "youtube",
+        "vid": "BzXUqhB66Fw",
+        "title": "【TVPP】IU - Poppin Dance + Sexy Dance, 아이유 - 팝핀댄스 + 섹시댄스 @ World Changing Quiz Show"
+      },
+      {
+        "source": "youtube",
+        "vid": "jurUr8MKrMc",
+        "title": "斗鱼  热舞 抖胸 ella亦亦"
+      },
+      {
+        "source": "youtube",
+        "vid": "NfywU1T0Ub4",
+        "title": "BJ 바비앙 帕碧昂 0729 sexy dance 摩托摇 性感舞蹈 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "a8kxmMAYP50",
+        "title": "Korean BJ 랑 兰 比基尼 bikini  抖臀 热舞 地板舞 ass shaking"
+      },
+      {
+        "source": "youtube",
+        "vid": "P_8b1KqP0-o",
+        "title": "Korean bj sexy dance,  Korean bj, Korean sexy, Korean dance한국 bj,비제이 섹시,bj댄스,아름다운 bj, 韓国のbj、bj セクシー,"
+      },
+      {
+        "source": "youtube",
+        "vid": "A-lnc78jAZo",
+        "title": "🔥亚男性感舞蹈4K | Sexy Dance of Pretty Women | 아름다운 여성들의 섹시한 춤 | 美女たちのセクシーダンス🔥"
+      },
+      {
+        "source": "youtube",
+        "vid": "LCadHqESV3c",
+        "title": "4K60 BJ 바비앙-♥ gmlwl0202 - Sexy Dance 섹시댄스"
       },
       {
         "source": "youtube",
         "vid": "54-_5wkUrTs",
         "title": "afreecaTV - 하루S2（HaruS2）-  cos黑丝热舞（Rollin）  200609     Stockings sexy dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "2RqdzCMQKWQ",
-        "title": "🎵 섹시댄스 😍 Korean BJ 💋 하루S2  짠해 🔞 KBJ sexy dance 트월킹💋. 아프리카 BJ 비제이"
-      },
-      {
-        "source": "youtube",
-        "vid": "BgA0nzPrqps",
-        "title": "🎵 섹시댄스 😍 Korean BJ 🔞 하루S2  몸 💋KBJ sexy dance 트월킹💋 . 아프리카 BJ 비제"
       },
       {
         "source": "youtube",
@@ -24636,16 +24831,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "gckVVpg9_N0",
         "title": "韩主播热舞South Korean bj hot dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "Q17qG-jE5io",
-        "title": "KOREAN BJ DANCE #10 HOT BJ SEXY DANCE KOREAN"
-      },
-      {
-        "source": "youtube",
-        "vid": "0XdhbDmR3W4",
-        "title": "Korean Hot Sexy BJ Dance 💙 섹시댄스 Bj #27 ❤️  레전드 의상 - Touch my body"
       },
       {
         "source": "youtube",
@@ -24689,6 +24874,246 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
+        "vid": "PPq7oFWEze8",
+        "title": "😱BJ Dance | 비키니 댄스 | god_lita(갓리타) | LE SSERAFIM - Perfect Night"
+      },
+      {
+        "source": "youtube",
+        "vid": "mOURcKG-R0A",
+        "title": "korean bj sexy dance, 한국 bj,한국 섹시,한국 무용,한국 룩북,한국어(4k)"
+      },
+      {
+        "source": "youtube",
+        "vid": "ntQd42ICdJI",
+        "title": "COYOTE DANCE(596) & โคโยตี้ สาวสวย & sexy dancing & セクシーダンス & เต้นเซ็กซี่ & 섹시댄"
+      },
+      {
+        "source": "youtube",
+        "vid": "mnGrQN_L6nM",
+        "title": "廟會活動辣妹熱舞(457) 歐嗨呦 OhHiYo & sexy dancing & セクシーダンス & เต้นเซ็กซี่ & 섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "ztWWsNbMvgg",
+        "title": "주간아이돌 - 주간 아이돌 111회   힘찬 섹시댄스 powerful sexy dancing セクシーダンス"
+      },
+      {
+        "source": "youtube",
+        "vid": "mSsDWmhDeFg",
+        "title": "BJ E다연 섹시댄스 트월킹 19"
+      },
+      {
+        "source": "youtube",
+        "vid": "pVyjaoxk8BE",
+        "title": "BJ E다연 섹시댄스 트월킹 19"
+      },
+      {
+        "source": "youtube",
+        "vid": "jqx1YaTkBOU",
+        "title": "안녕 오빠. 비키니 댄스 | korean bj | korean trending dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "KNElq8JiYfc",
+        "title": "#1 Korean BJ Sexy dancing Maid cosplay - A r i a BJ"
+      },
+      {
+        "source": "youtube",
+        "vid": "upXLMCzvGJ4",
+        "title": "10 22  China BJ Sexy Dance 검스 살스 Asian Hot 热舞 暖暖"
+      },
+      {
+        "source": "youtube",
+        "vid": "mnmp85BPgvk",
+        "title": "Korean BJ Haru Sexy Dance 韩璐 性感热舞 110"
+      },
+      {
+        "source": "youtube",
+        "vid": "SDI0n6JAoBs",
+        "title": "Korean BJ Haru Sexy Dance 韩璐 性感热舞 59"
+      },
+      {
+        "source": "youtube",
+        "vid": "UZk3JxYWCsw",
+        "title": "Korean BJ Haru Sexy Dance 韩璐 性感热舞 53"
+      },
+      {
+        "source": "youtube",
+        "vid": "OI8ud2mwz6U",
+        "title": "Korean BJ Haru Sexy Dance 韩璐 性感热舞 33"
+      },
+      {
+        "source": "youtube",
+        "vid": "CvJwLkwmTTc",
+        "title": "BJ햄찡 韩国美女主播BJ（黑珍）直播热舞视频Korean BJ sexy dance 可爱迷人小姐姐黑珍在线性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "xf6w8knqpiY",
+        "title": "KOREAN BJ DANCE 👄 BJ햄찡 트월킹 오토바이 Korean BJ햄찡  Sexy Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "91qFrz5FVos",
+        "title": "korean Bj bikini dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "EmUBJXVxLFM",
+        "title": "[BJ햄찡] (19금) 덜덜덜 댄스 리액션"
+      },
+      {
+        "source": "youtube",
+        "vid": "lnbS72wtQjE",
+        "title": "[BJ햄찡] (19금) 성인식 댄스 리액션"
+      },
+      {
+        "source": "youtube",
+        "vid": "hAepWPYtRoo",
+        "title": "Korean BJ - Sexy Dance in Hot Maid Outfit and Thigh-highs"
+      },
+      {
+        "source": "youtube",
+        "vid": "L8r0OLVuWMo",
+        "title": "Korean BJ - Sexy Dance in Hot Maid Outfit"
+      },
+      {
+        "source": "youtube",
+        "vid": "cwj6Ohq8880",
+        "title": "BJ [G] 지삐 Korean BJ Jeehyeoun Sexy Dance in Maid Dress"
+      },
+      {
+        "source": "youtube",
+        "vid": "agnoL83Gj-k",
+        "title": "Laysha Go Eun, 레이샤, 고은, 200612, BJ, Maid Outfit Sexy Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "qzwjqXlCEAg",
+        "title": "Korean bj sexy dance | Bj 하루 코카인 댄스 [ep - 01]"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZSYgvG6X4cM",
+        "title": "PandaTV:572475 tou小米 “Sexy dance”舞蹈1 20170304"
+      },
+      {
+        "source": "youtube",
+        "vid": "GGKOvGUaojI",
+        "title": "BJ 섹시댄스 EDM dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "wHm9g49yLrU",
+        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.134"
+      },
+      {
+        "source": "youtube",
+        "vid": "K-BD5soLJRw",
+        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.144"
+      },
+      {
+        "source": "youtube",
+        "vid": "CHXkrWXRqng",
+        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.139"
+      },
+      {
+        "source": "youtube",
+        "vid": "-FlawiTRv28",
+        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.141"
+      },
+      {
+        "source": "youtube",
+        "vid": "DRmZk5Wt8OE",
+        "title": "BJ이슬이 섹시댄스 korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "wU1o6Ej_XHw",
+        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈 kiss2514"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y_yu-F1nPcA",
+        "title": "Korean Bj hanny27 Sexy Dance 韩国BJ主播性感舞蹈 25"
+      },
+      {
+        "source": "youtube",
+        "vid": "eXE-F3KcONc",
+        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈5"
+      },
+      {
+        "source": "youtube",
+        "vid": "p6TwuEyq9v8",
+        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈2"
+      },
+      {
+        "source": "youtube",
+        "vid": "V9EhtyMM9nE",
+        "title": "[초플링 Dance] 섹시댄스를 못봤다고?! 지금 보여줄게! 초플링의 섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "cqzF9Z-akzU",
+        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈 kiss2514"
+      },
+      {
+        "source": "youtube",
+        "vid": "Eh7RaKcmcYY",
+        "title": "#shorts #dance #여캠 #섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "WKZG1wyMHsk",
+        "title": "【热舞】smmms2002 2025-11-25【完整舞蹈可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "ICo1TSfiZLQ",
+        "title": "BJ아름 - 섹시댄스( Dance - Just Blow)"
+      },
+      {
+        "source": "youtube",
+        "vid": "FszYPuTgKT4",
+        "title": "안입ㅇㅓㅆ - 곧 19금 섹댄 ㄱㄱㄱㄱㄱ ( VOD 28.11.21 )【 BJ햄찡 】"
+      },
+      {
+        "source": "youtube",
+        "vid": "_DoiK7SaaCs",
+        "title": "Korean Bj sexy dance | Bj 하루 야한 댄스 [ep - 23]"
+      },
+      {
+        "source": "youtube",
+        "vid": "_X0QM-ryXt8",
+        "title": "PandaTV:572475 tou小米 “Sexy dance”舞蹈2 20170304"
+      },
+      {
+        "source": "youtube",
+        "vid": "EU23da-ZQ18",
+        "title": "性感舞蹈 sexy dance 햄찡 Gusdk2362 27 07 22 5"
+      },
+      {
+        "source": "youtube",
+        "vid": "EMYSBU8l5KY",
+        "title": "Korean Bj hanny27 Sexy Dance 韩国BJ主播性感舞蹈 23"
+      },
+      {
+        "source": "youtube",
+        "vid": "mQ57HO_Ha-A",
+        "title": "Korean Bj sexy dance | Bj 지삐 야한 댄스 [ep - 31]"
+      },
+      {
+        "source": "youtube",
+        "vid": "F9P3jeJ0HEQ",
+        "title": "korean bj dance 💗 EXID 섹시댄스 핫핑크"
+      },
+      {
+        "source": "youtube",
+        "vid": "Q17qG-jE5io",
+        "title": "KOREAN BJ DANCE #10 HOT BJ SEXY DANCE KOREAN"
+      },
+      {
+        "source": "youtube",
         "vid": "wT6OZfYyxc8",
         "title": "KOREAN BJ DANCE #13 HOT BJ SEXY DANCE"
       },
@@ -24699,28 +25124,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "PPq7oFWEze8",
-        "title": "😱BJ Dance | 비키니 댄스 | god_lita(갓리타) | LE SSERAFIM - Perfect Night"
-      },
-      {
-        "source": "youtube",
-        "vid": "91qFrz5FVos",
-        "title": "korean Bj bikini dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "sCw72LaIsM4",
-        "title": "🤗🤭BJ Dance(Bikini) |  비키니 댄스 | golaniyule0 | E:ku - 아스터(ASTER), JERIDE ㅣ (이쿠욧 댄스 원곡)"
-      },
-      {
-        "source": "youtube",
         "vid": "7F0DTf7NsQU",
         "title": "Korean BJ sexy dance | BJ 하정Hajeong河井(7)"
-      },
-      {
-        "source": "youtube",
-        "vid": "qzwjqXlCEAg",
-        "title": "Korean bj sexy dance | Bj 하루 코카인 댄스 [ep - 01]"
       },
       {
         "source": "youtube",
@@ -24756,16 +25161,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "tWCX5twXbcw",
         "title": "Korean BJ dance Afreecatv sooplive 韩国女主播 性感热舞 直播录制 跳舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "ZSYgvG6X4cM",
-        "title": "PandaTV:572475 tou小米 “Sexy dance”舞蹈1 20170304"
-      },
-      {
-        "source": "youtube",
-        "vid": "_PUfLyAeCoE",
-        "title": "korean BJ dancing very sexy"
       },
       {
         "source": "youtube",
@@ -24809,53 +25204,13 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "vNChyM5y5Sc",
-        "title": "Korean bj sexy dance | Bj 지삐 섹시 교복 댄스 [ep - 13]"
-      },
-      {
-        "source": "youtube",
         "vid": "KeplOQkYjN8",
         "title": "BJ Dance - Sexy Dance - KBJ - Korean BJ Dance | Afreeca TV 【】"
       },
       {
         "source": "youtube",
-        "vid": "GGKOvGUaojI",
-        "title": "BJ 섹시댄스 EDM dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "wHm9g49yLrU",
-        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.134"
-      },
-      {
-        "source": "youtube",
-        "vid": "K-BD5soLJRw",
-        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.144"
-      },
-      {
-        "source": "youtube",
         "vid": "I04pN3y_jJk",
         "title": "Arisha {아리샤} ~ Leellamarz & TOIL B B B  sexy dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "CHXkrWXRqng",
-        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.139"
-      },
-      {
-        "source": "youtube",
-        "vid": "-FlawiTRv28",
-        "title": "👄 KOREAN BJ DANCE 👄 สาวเกาหลี 💃섹시댄스 2021 | EP.141"
-      },
-      {
-        "source": "youtube",
-        "vid": "DRmZk5Wt8OE",
-        "title": "BJ이슬이 섹시댄스 korean bj dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "HDRDmDZPNK8",
-        "title": "BJ 하루S2 (Haru S2) -  Twerk Shake Drop Repeat"
       },
       {
         "source": "youtube",
@@ -24874,13 +25229,938 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "jSAHmjNsxJU",
-        "title": "korean bj sexy dance, 한국 섹시 댄스, 한국 섹시, 한국 bj, 한국 무용,한국의 뜨거운, 한국어 귀여운,韓国のホット、韓国のかわいい"
+        "vid": "dd7Yd5Ft6eI",
+        "title": "韩国女主播热舞分享——虽然是性感御姐，但也可以跳很卡哇伊的舞蹈"
       },
       {
         "source": "youtube",
-        "vid": "mOURcKG-R0A",
-        "title": "korean bj sexy dance, 한국 bj,한국 섹시,한국 무용,한국 룩북,한국어(4k)"
+        "vid": "XmHwvB6d0Sk",
+        "title": "BJ고라니율 (golaniyule0) - Marionette - Korea BJ dance - Twitch 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "TAcAyLEBvis",
+        "title": "韩国女主播 热舞录制 Korean Dance Clip Afreecatv KBJ soyether"
+      },
+      {
+        "source": "youtube",
+        "vid": "8dkKkgMjz6U",
+        "title": "BJ汉娜 Come See Me - Korea BJ dance afreecatv 韩国女主播 热舞录制"
+      },
+      {
+        "source": "youtube",
+        "vid": "BSbZtT_wuNE",
+        "title": "韩国女主播热舞 KBJ dance KoreanBJ 抖奶热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "wTMfRoR5v3A",
+        "title": "韩国女主播 热舞录制 Korean Dance Clip Afreecatv KBJ soyether"
+      },
+      {
+        "source": "youtube",
+        "vid": "2q6qxRj9vso",
+        "title": "韩国主播 雷颖热舞  KBJ  DANCE AFREECATV SOOPTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "KLDRMMrFyCQ",
+        "title": "韩国女主播热舞 KBJ dance KoreanBJ 抖奶热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "dHVTkcr7ooo",
+        "title": "BJ예나 (yevlyns) - 2 Phút Hơn - Korea BJ dance afreecatv 韩国女主播 热舞录制"
+      },
+      {
+        "source": "youtube",
+        "vid": "XYzhKVzml8s",
+        "title": "BJ고라니율 (golaniyule0) - Ma Baby - Korea BJ dance - Twitch 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "PhdM_cyWxqg",
+        "title": "BJ고라니율 (golaniyule0) - Breathe - Korea BJ dance - Twitch 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "Wa_oDwM_gUQ",
+        "title": "韩国 主播 kbj dance 热舞  黑珍（bj 햄찡Ham jing )"
+      },
+      {
+        "source": "youtube",
+        "vid": "-IGub2O4MKs",
+        "title": "BJ박민정 (95rhdwn) - KBJ dance afreecatv - 韩国女主播 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "E39iJfmC2jY",
+        "title": "BJ汉娜 - Saxophone Magic - KBJ dance afreecatv 韩国女主播 热舞录制"
+      },
+      {
+        "source": "youtube",
+        "vid": "hFOIM1G-lWc",
+        "title": "haumpah  2026 06 25  sexy dance-12 end"
+      },
+      {
+        "source": "youtube",
+        "vid": "d_OCK_TJ2gQ",
+        "title": "Korean BJ Sexy Dance #22"
+      },
+      {
+        "source": "youtube",
+        "vid": "pZna7V_Mc5A",
+        "title": "Korean bj dance twerking"
+      },
+      {
+        "source": "youtube",
+        "vid": "Vw8lFy3huO0",
+        "title": "【4k】korean bj  sexy dance  zkzk9885"
+      },
+      {
+        "source": "youtube",
+        "vid": "5ionan-3hpE",
+        "title": "Korean Bj 천소린 VOD Cut 2021.10.06 Twerk Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "zvSzMDW0EAs",
+        "title": "Korean Bj 재희 VOD Cut 2021.10.09 Twerk Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "2dd8Gohd1F4",
+        "title": "Watch Korea BJ 혜밍 HyeMing Dance And Twerk!!!"
+      },
+      {
+        "source": "youtube",
+        "vid": "UoMHbi_fp8Q",
+        "title": "【热舞纯享】smmms2002 2026-03-01（想看更多可私） #sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "6J4NrKxfzms",
+        "title": "아리샤 외모쳌 🐰 턱 브이 vs 손하트, 뭐가 더 설레? #바니걸 #여캠 #섹시댄스 #토끼"
+      },
+      {
+        "source": "youtube",
+        "vid": "hcqzA0GdC4o",
+        "title": "Korean Bj Dance sexy dance || afreecaTv(2)"
+      },
+      {
+        "source": "youtube",
+        "vid": "DfReSSmlYk4",
+        "title": "【Berry0314】빛베리 4K Sexy Dance\"Twice TT M/V\" 2022-03-10"
+      },
+      {
+        "source": "youtube",
+        "vid": "A3XzL74J-Pw",
+        "title": "♥섹시댄스 직캠♥여성댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "jfjnUlr5lM8",
+        "title": "[Korea Bj] Sexy Dance Afreeca TV Korea Bj Girl"
+      },
+      {
+        "source": "youtube",
+        "vid": "PfMSH2902SE",
+        "title": "KBJ 김빵귤 (flower1023) sexy dance E:ku [4K Up_version]"
+      },
+      {
+        "source": "youtube",
+        "vid": "o3ZQJmhV4Kc",
+        "title": "【Berry0314】dance sexy"
+      },
+      {
+        "source": "youtube",
+        "vid": "Xcf8sDKk_ls",
+        "title": "BJ예리 (dpfl646) - RAIDER - Korea BJ dance - afreecatv 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "-tUcVqS5wUQ",
+        "title": "【热舞】smmms2002 2025-10-30【完整合集可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "klSj5t5MDRI",
+        "title": "Korean Bj Dance ll afreecaTv sexy dance so sexy"
+      },
+      {
+        "source": "youtube",
+        "vid": "ORCedGVZcZ8",
+        "title": "Live sexy korean BJ dance part 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "ihyHq4H8H5Y",
+        "title": "[섹시댄스 교차편집#1] 경찰춤,🚔호루라기춤♥️ (고정댓 필독!) Just Blow 초히를 보는날은 늘행복해"
+      },
+      {
+        "source": "youtube",
+        "vid": "398wYfh_ASE",
+        "title": "[Korea Bj] Sexy Dance Afreeca TV Korea Bj Girl"
+      },
+      {
+        "source": "youtube",
+        "vid": "9cx7hBxCjH0",
+        "title": "【热舞】拉雅 smmms2002 2025-10-16【完整版可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "hf9cVp2Vu-s",
+        "title": "【热舞】smmms2002 2026-01-20【完整合集可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "2adxWUU7SlA",
+        "title": "【跳舞 直播】korea bj dance 韩国主播性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "nnRpihkOi4k",
+        "title": "데님팬츠 온다~많이 사랑해주세요!! 현아 베베❤섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "Bqz3yISXTlw",
+        "title": "Afreecatv BJ Dance Sexy beautiful"
+      },
+      {
+        "source": "youtube",
+        "vid": "RhARROWBc5U",
+        "title": "Live sexy korean BJ dance part 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "dMl1ohW1MWM",
+        "title": "Sexy Dance | BJ SOA | Afreeca tv"
+      },
+      {
+        "source": "youtube",
+        "vid": "1sIKfmj4Dck",
+        "title": "【热舞纯享】smmms2002 2026-03-17  #sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "DWX9HsqqrZo",
+        "title": "Afreecatv VOD 7 Korean BJ Seoa 서아 @bjdyrksu Sexy Dance 2021"
+      },
+      {
+        "source": "youtube",
+        "vid": "n5d4D0EkviU",
+        "title": "Korean BJ sexy dance | BJ화정Hwajeong花井(4)"
+      },
+      {
+        "source": "youtube",
+        "vid": "wXO3jwQYUsE",
+        "title": "Ahega😛 & Tu Di Shi twerk → Dance cover by BJ김빵귤 flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "0gMAxWAGfAk",
+        "title": "【热舞】拉雅 smmms2002 2025-10-16【完整版可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "WkSE6BBKOl0",
+        "title": "여캠에게 섹시댄스 별풍 리액션을 배워보았다ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
+      },
+      {
+        "source": "youtube",
+        "vid": "k5I4KZWcSFw",
+        "title": "KBJ DANCE 韩国女主播  直播热舞 AfreecaTV SOOPTV KBJSVIP"
+      },
+      {
+        "source": "youtube",
+        "vid": "1PcNPP3YPLk",
+        "title": "KBJ DANCE 韩国女主播  直播热舞 AfreecaTV SOOPTV KBJSVIP"
+      },
+      {
+        "source": "youtube",
+        "vid": "jJsuRDAEYps",
+        "title": "Korea sexy bj girl live dance Vol.3"
+      },
+      {
+        "source": "youtube",
+        "vid": "f59uVsqiyrI",
+        "title": "여캠 섹시댄스 리액션 #Shorts"
+      },
+      {
+        "source": "youtube",
+        "vid": "GnkDnHmDhsc",
+        "title": "여캠과 섹시댄스 대결"
+      },
+      {
+        "source": "youtube",
+        "vid": "psP0FecsjjI",
+        "title": "Watch AfreecaTV Korean BJ Hot Dance !!! 혜밍 dign1461 4K KBJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "gKYR9qLoJ6U",
+        "title": "KOREAN BJ HOT DANCE"
+      },
+      {
+        "source": "youtube",
+        "vid": "rZbaFsz5fQI",
+        "title": "HOT DANCE STREAMER / BJ gyong-i"
+      },
+      {
+        "source": "youtube",
+        "vid": "8l-OAPDLPrU",
+        "title": "181014 Hot Dance | Satisfaction - Benny Benassi cover by PandaTV 淼淼喵酱"
+      },
+      {
+        "source": "youtube",
+        "vid": "Bzm8q0JqJuk",
+        "title": "BJ YoonSummer {BJ윤여름、} ~ Slowjams sexy dance compilation"
+      },
+      {
+        "source": "youtube",
+        "vid": "TbFv7UiQaaA",
+        "title": "(클락샐리나옴, 섹시댄스) 몸매천재와 얼굴천재가 고른 존예 걸크 여친룩 [이옷주세요 EP.03]"
+      },
+      {
+        "source": "youtube",
+        "vid": "zBTEqXTpHr4",
+        "title": "섹시댄스.wmv"
+      },
+      {
+        "source": "youtube",
+        "vid": "iWECZA0ldwo",
+        "title": "섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ku6XRMe0q0Y",
+        "title": "Hot dance - BJ 고라니율 (golaniyule0)"
+      },
+      {
+        "source": "youtube",
+        "vid": "EU6DexRfLj8",
+        "title": "golaniyule0 고라니율 sexy dance 2023 10 13"
+      },
+      {
+        "source": "youtube",
+        "vid": "Oji-EPsqhbc",
+        "title": "Horror Sexy Dance Battle 오초희vs이도연, 같은 귀신 다른 느낌! 시트콩 로얄빌라 - 5회"
+      },
+      {
+        "source": "youtube",
+        "vid": "XIAeIZrRPWo",
+        "title": "YoonHarang 윤하랑   Ilkay Sencan Do It sexy dance 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "QNfo8bcqUIo",
+        "title": "섹시댄스 추는 김봉준을 본 여BJ들의 반응ㅋㅋㅋ"
+      },
+      {
+        "source": "youtube",
+        "vid": "zJ8pa_0oKXE",
+        "title": "New Max (뉴맥스) - Marionette (마리오네트) [FullHD] [Sexy Dance] - KoonTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "RXE9oq7dshs",
+        "title": "겨울 섹시댄스 나혼자 [WINTER]"
+      },
+      {
+        "source": "youtube",
+        "vid": "MP_U7FhtWMY",
+        "title": "춤추는곰돌【위글위글 섹시댄스♥♥】 - 보영&도아"
+      },
+      {
+        "source": "youtube",
+        "vid": "8zimKQcC9Xk",
+        "title": "모르는여자한테 섹시댄스 추기 [몰래카메라]"
+      },
+      {
+        "source": "youtube",
+        "vid": "YdAN7OdUefo",
+        "title": "[셀리live]섹시댄스 위아래&불타오르네"
+      },
+      {
+        "source": "youtube",
+        "vid": "chObwzZluXw",
+        "title": "[Weekly Idol] 소녀시대 섹시댄스 배틀 써니vs유리vs서현!! l EP.213"
+      },
+      {
+        "source": "youtube",
+        "vid": "55Kgsn-wrPw",
+        "title": "애기뺑디의 섹시댄스👄"
+      },
+      {
+        "source": "youtube",
+        "vid": "waq7Vp8rxrU",
+        "title": "섹시댄스.."
+      },
+      {
+        "source": "youtube",
+        "vid": "SdL7aUm5T1U",
+        "title": "Haumpa sexy dance 20260422"
+      },
+      {
+        "source": "youtube",
+        "vid": "d-jjgq-uzdg",
+        "title": "Haumpa sexy dance 20260422"
+      },
+      {
+        "source": "youtube",
+        "vid": "2Cgbw12CkwE",
+        "title": "섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "lZ08SzxABGM",
+        "title": "Korean BJ sexy dance | BJ햄찡Haemjjing(gusdk2362)黑珍 (24)"
+      },
+      {
+        "source": "youtube",
+        "vid": "xr7wecN21UE",
+        "title": "BJ새라 (dbsek28) - KBJ dance afreecatv - 赛拉 性感热舞 韩国女主播"
+      },
+      {
+        "source": "youtube",
+        "vid": "mxbtRQ1eDIQ",
+        "title": "BJ새라 (dbsek28) - KBJ dance afreecatv - 赛拉 性感热舞 韩国女主播"
+      },
+      {
+        "source": "youtube",
+        "vid": "0rLW18YdHzU",
+        "title": "눕방 섹시댄스 ㅗㅜㅑ;; (*낚시 주의) [잉클립｜2월 3주차]"
+      },
+      {
+        "source": "youtube",
+        "vid": "xxZlmoKGUPs",
+        "title": "[섹시댄스+눈 돌리기] 이경규(Lee Kyung Kyu)의 앙증맞은 춤사위 'Excuse Me'♪ 아는 형님(Knowing bros) 69회"
+      },
+      {
+        "source": "youtube",
+        "vid": "6lcGEtf3vu0",
+        "title": "I Can See Your Voice 3 [선공개]제시vs배윤정, '쎈언니'들의 섹시댄스 대결?! 160804 EP.6"
+      },
+      {
+        "source": "youtube",
+        "vid": "VC5lDtduX9M",
+        "title": "[Weekly Idol] 설현이의 확실히 다급한 ,, 섹시댄스 ,,  l EP.251"
+      },
+      {
+        "source": "youtube",
+        "vid": "1C7OpVX4dyE",
+        "title": "귀여운 새옴 섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "oxGaGYpPBSM",
+        "title": "아이돌 연습생 섹시댄스 직관했습니다."
+      },
+      {
+        "source": "youtube",
+        "vid": "0BwikN8KOUw",
+        "title": "BJ장추자♥ 섹시댄스로 코피퐝퐝! 유리&하은의 성인식댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "oXTpFLupll0",
+        "title": "임현주 섹시댄스 도전! 일일 춤 선생님으로 소진이?! [팔로우미10] 10회"
+      },
+      {
+        "source": "youtube",
+        "vid": "d1JtIQmj50w",
+        "title": "주간아이돌 - (Weeklyidol EP.104) Apink Sexy Dance Part 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "FMMsW4sVr-Y",
+        "title": "[세로캠] 레이샤 '혜리'의 '언프리티 랩스타3' - She's Coming 섹시댄스!! [oh Hot] - KoonTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "wUb83AYuyvU",
+        "title": "BJ Haru (하루S2) sol3712 - 大摆锤 - Korea BJ dance - afreecatv soooplive 韩璐 直播热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "ilIBZ5RbQ_g",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202412223"
+      },
+      {
+        "source": "youtube",
+        "vid": "Je9b567RL0E",
+        "title": "(우주최초)여자친구와 같이추는 섹시댄스 ㅗㅜㅑ..."
+      },
+      {
+        "source": "youtube",
+        "vid": "WJa_GPMY9xQ",
+        "title": "170409 [3] 걸그룹 '레이샤' (고은,솜) 섹시댄스 퍼레이드!! - KoonTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "upJUe1XBjRk",
+        "title": "[Eng]몰카 - 갑자기 섹시댄스?ㅋㅋㅋ 카페 초토화시킨 댄서여친 등판ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      },
+      {
+        "source": "youtube",
+        "vid": "ouBnyzjXL28",
+        "title": "BJ Levin {BJ레빈} ~ JYP Kiss + Uhm Junghwa Invitation sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "9dXe69VLI_o",
+        "title": "미주, 섹시댄스에 '스튜디오 초토화' | 싱데렐라"
+      },
+      {
+        "source": "youtube",
+        "vid": "OXgalt6VvnA",
+        "title": "[Weekly Idol]소녀소녀한 러블리즈의 섹시댄스 종결자 미주! l EP.219"
+      },
+      {
+        "source": "youtube",
+        "vid": "Gd2fPlLrauk",
+        "title": "bj도아 박지윤-성인식 섹시댄스 大공개"
+      },
+      {
+        "source": "youtube",
+        "vid": "OU_22HDgKT8",
+        "title": "역겨워서 운영자도 분노한 철구+지혜 섹시댄스 [현아&장현승 트러블메이커]"
+      },
+      {
+        "source": "youtube",
+        "vid": "ytKZgMWlE1o",
+        "title": "181230 인피니트 Forever 팬미팅 우현 섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "6pT8FTpL43g",
+        "title": "KBJToday - (zoozoo1119⁄混剪)｜모또 하야쿠  もっと早く｜韩国 kpop｜ FlexTV｜性感热舞  -  BJ Dance ¦ Afreeca TV"
+      },
+      {
+        "source": "youtube",
+        "vid": "HD6XAenAJ_E",
+        "title": "Korean BJ Sexy Dance EP 01"
+      },
+      {
+        "source": "youtube",
+        "vid": "pRwHIZjIYrs",
+        "title": "Korean BJ Sexy Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "ASxTvekcwKM",
+        "title": "KBJ RURU SEXY DANCE 020223"
+      },
+      {
+        "source": "youtube",
+        "vid": "FBWr6o0IiCw",
+        "title": "Sexy Chinese BJ dance 22"
+      },
+      {
+        "source": "youtube",
+        "vid": "kBJP94BvYeU",
+        "title": "BJ Sexy Dance Collection #9"
+      },
+      {
+        "source": "youtube",
+        "vid": "g-BnAJj6R4Y",
+        "title": "Korean BJ sexy dance | BJ Luina 류이나 (27)"
+      },
+      {
+        "source": "youtube",
+        "vid": "HOEID00OWrA",
+        "title": "Korean BJ Dance Sexy Performance 🔥  260423"
+      },
+      {
+        "source": "youtube",
+        "vid": "Qc0cAEPVv1M",
+        "title": "Korean BJ sexy dance | BJ잎슬lipseul(13)"
+      },
+      {
+        "source": "youtube",
+        "vid": "DJVk67PPJJs",
+        "title": "afreecatv bj sexy dance ---- 4"
+      },
+      {
+        "source": "youtube",
+        "vid": "rfUBDDCzsLA",
+        "title": "BJ ssonim sexy dance afreecatv"
+      },
+      {
+        "source": "youtube",
+        "vid": "8ENShFGhbCw",
+        "title": "Korean Bj Dance ll afreecaTv sexy dence(2)"
+      },
+      {
+        "source": "youtube",
+        "vid": "F273pgzo5-g",
+        "title": "sexy dance Korean Bj Dance ll afreecaTv so sexy(4)"
+      },
+      {
+        "source": "youtube",
+        "vid": "tP0FKPDGZmE",
+        "title": "Dance bj sexy dance || afreecaTv(5)"
+      },
+      {
+        "source": "youtube",
+        "vid": "LI4plWMeqjA",
+        "title": "sexy dance Korean Bj Dance ll afreecaTv(4)"
+      },
+      {
+        "source": "youtube",
+        "vid": "H7XshfqBM4g",
+        "title": "Coub-X KOREAN BJ Sexy dance from Paris to Berlin"
+      },
+      {
+        "source": "youtube",
+        "vid": "zsPuZqXB3BU",
+        "title": "Korean BJ Sexy Dance #84"
+      },
+      {
+        "source": "youtube",
+        "vid": "K1OdbY8_TDU",
+        "title": "PandaTV isme丶xiaomi  sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "QowHCdZZAhQ",
+        "title": "PandaTV isme丶xiaomi sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "rMathnYo_4o",
+        "title": "Korean BJ Dance BJ bks1004 바카스♥ | AfreecaTV PandaTV | sexy bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "CzyIqTtB0is",
+        "title": "PandaTV:347198 璐璐Lovely(贵州黔西南) \"Sexy dance\" 20170219   1"
+      },
+      {
+        "source": "youtube",
+        "vid": "rXWpBAGkQuo",
+        "title": "Korean BJ dance 韩国女主播 한국 앵커  韓国 の 女子 アナ Hôtesse coréenne 抖奶 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "KvMRpgJPmqk",
+        "title": "Love U KBJ새라 (dbsek28)  - Korea BJ dance - afreecatv 女主播 赛拉 性感热舞 韩国直播"
+      },
+      {
+        "source": "youtube",
+        "vid": "eyJjLUrx6YU",
+        "title": "BJ그릴래영 (eunyoung1238) - Korea BJ dance - afreecatv  性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "gUxmw8sY7QU",
+        "title": "BJ햄찡 섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "HRMNEfbU28A",
+        "title": "아프리카 방송 BJ 안젤라 댄스 섹시 토끼 아프리카 방송 BJ 안젤라 댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "cDs1FUDpHN0",
+        "title": "섹시한 BJ 섹시댄스 몸매 굿 댄스 굿"
+      },
+      {
+        "source": "youtube",
+        "vid": "c4wwufqwxxA",
+        "title": "bj 하나 섹시댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "JTHBkdIy8KE",
+        "title": "BJ햄찡 수갑 [트월킹] 리액션 댄스 레전드"
+      },
+      {
+        "source": "youtube",
+        "vid": "GTSBrO5wF_c",
+        "title": "Bj  화정  sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "1TEYVLdLeJk",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏(2017)"
+      },
+      {
+        "source": "youtube",
+        "vid": "9aFtMFUyCZ8",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏(2017)"
+      },
+      {
+        "source": "youtube",
+        "vid": "yIa-8PaWTW0",
+        "title": "KBJ Winter dance 韩国主播热舞 冬天 抖奶"
+      },
+      {
+        "source": "youtube",
+        "vid": "sv4PZvGa2Ck",
+        "title": "BJ맑음(poopoo01) - 난예술이야(I'm ill) - Korea BJ dance afreecatv 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "ItvWNzcFSrE",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏 抖音"
+      },
+      {
+        "source": "youtube",
+        "vid": "ukpzep1bM6g",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏 抖音"
+      },
+      {
+        "source": "youtube",
+        "vid": "wSTiUyN_84c",
+        "title": "小雅巢青年多人【美女热舞】BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "4DRLOTDrc1I",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏 抖音"
+      },
+      {
+        "source": "youtube",
+        "vid": "dZ6mlmbzz5s",
+        "title": "🍑 200414 BJ坏空空 晴小兔呢 虎牙主播热舞 - Phut Hon Zero Two Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "wMYCEIJ71OM",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏(2017-02-01 Mr. Chu)"
+      },
+      {
+        "source": "youtube",
+        "vid": "o1Wr5PUPLYI",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 (2018)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Le-m22PHPJc",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏(2017-02-28 Samsara)"
+      },
+      {
+        "source": "youtube",
+        "vid": "D-oJfV0qgQw",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 (2018)"
+      },
+      {
+        "source": "youtube",
+        "vid": "1C6ZhR2SPbk",
+        "title": "BJ 쏘님 - BJ SSONIM 尹素婉性感热舞코카인 댄스 4K 竖屏(2022)"
+      },
+      {
+        "source": "youtube",
+        "vid": "eSgrVRdIUBM",
+        "title": "BJ새라 #Korea #dance #热舞 #牛仔裤"
+      },
+      {
+        "source": "youtube",
+        "vid": "VgHuiND93Zw",
+        "title": "火遍抖音“醉倾城”Dj 热舞完整版加精选\"Zui qing cheng\" Dance Collections"
+      },
+      {
+        "source": "youtube",
+        "vid": "9sNriXUrly4",
+        "title": "korean bj - korean sexy dance ep 9"
+      },
+      {
+        "source": "youtube",
+        "vid": "uUQ9eeKZ0TQ",
+        "title": "Korean BJ Sexy Dance | BJ 하루S2 #korean #beautifulgirl #sexydance #shortvideo #shorts"
+      },
+      {
+        "source": "youtube",
+        "vid": "YxslpKzHezI",
+        "title": "【热舞】smmms2002 2025-10-30【完整合集可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "6l57qmJfaag",
+        "title": "Korean Girl Hot dance ¦ BJ 그릴래영 #eunyoung1238 #eunyoung"
+      },
+      {
+        "source": "youtube",
+        "vid": "M-IpNM1FFWg",
+        "title": "AfreecaTV Sexy Dance - Top Sexy Dance Poison AfreecaTV Video - Part 14 (18+)"
+      },
+      {
+        "source": "youtube",
+        "vid": "w_ZN577K3Pc",
+        "title": "New Max (뉴맥스) - Get Sexy [FullHD] [Sexy Dance] - KoonTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "ssOyDDZMPOs",
+        "title": "The temperamental lady in black one-piece corset! Sexy Chinese BJ dance 9"
+      },
+      {
+        "source": "youtube",
+        "vid": "1CFy2RtgQ9M",
+        "title": "kbj | Korean BJ Dance 새라  dbesek28 | AfreecaTV | sexy bj dance 韩国女主播 dbesek28"
+      },
+      {
+        "source": "youtube",
+        "vid": "oX5Fpv3-NlI",
+        "title": "kbj | Korean BJ Dance 새라  dbesek28 | AfreecaTV | sexy bj dance 韩国女主播 dbesek28"
+      },
+      {
+        "source": "youtube",
+        "vid": "mW69kccentU",
+        "title": "BJ새라 (dbsek28) - BODY - Korea BJ dance afreecatv - 赛拉 性感热舞 韩国女主播"
+      },
+      {
+        "source": "youtube",
+        "vid": "zhV0YEiEH-U",
+        "title": "Hold Up -  BJ새라 (dbsek28) - Korea BJ dance - 赛拉  热舞 韩国女主播 直播录制"
+      },
+      {
+        "source": "youtube",
+        "vid": "515lSDdfUs0",
+        "title": "Dance // BJ 徐宅宅 斗鱼 sexy dance remix // Sexy dance 306"
+      },
+      {
+        "source": "youtube",
+        "vid": "zjvJgduC87w",
+        "title": "Korean BJ Dance | AfreecaTV 热舞 hanny27 | 韩国女主播"
+      },
+      {
+        "source": "youtube",
+        "vid": "W1bkZFeSNbI",
+        "title": "[AfreecaTV VR] 여성댄스팀 뉴맥스의 섹시안무 ~! #360°"
+      },
+      {
+        "source": "youtube",
+        "vid": "HvJrNas1wOo",
+        "title": "Korean BJ Sexy Dance - Ankha Zone | BJ 혜밍 (dign1461)"
+      },
+      {
+        "source": "youtube",
+        "vid": "jKlg6fEtLsE",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202412101"
+      },
+      {
+        "source": "youtube",
+        "vid": "wgfRlUtnBzA",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202411152"
+      },
+      {
+        "source": "youtube",
+        "vid": "Qj_AsSmtyfg",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202503021"
+      },
+      {
+        "source": "youtube",
+        "vid": "ugGjRk4rvnU",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202502225"
+      },
+      {
+        "source": "youtube",
+        "vid": "bYUyPUKSFQo",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202503012"
+      },
+      {
+        "source": "youtube",
+        "vid": "nmwNl3GIjbQ",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202502122"
+      },
+      {
+        "source": "youtube",
+        "vid": "yQYDE8oh0fI",
+        "title": "BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 202501281"
+      },
+      {
+        "source": "youtube",
+        "vid": "wQQEAnZK0sw",
+        "title": "Afreeca TV Gorgeous Korean Girls Twerk dance Part 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "2WR3TkWpm1o",
+        "title": "Sexy dance 超性感女神  社会摇 长腿姐姐黑色皮裤背面竖拍 Black Leggings"
+      },
+      {
+        "source": "youtube",
+        "vid": "qmwnZo2lvsI",
+        "title": "BJ Babbyang kokain BJ Korean Sexy Dance gmlwl0202"
+      },
+      {
+        "source": "youtube",
+        "vid": "YVTnskzkpss",
+        "title": "kbj korean bj hot sexy girls kpop dance #구독 #🌟 #좋아요 #❤️ #👍#korean #bj #kbj #korea #kpop #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "k8kfyUz3pW0",
+        "title": "afreecaTv Korean Bj Dance ll Sexy dance new update(1)"
+      },
+      {
+        "source": "youtube",
+        "vid": "T0nmYz9cHZo",
+        "title": "sexy dance Korean Bj Dance ll afreecaTv(3)"
+      },
+      {
+        "source": "youtube",
+        "vid": "hTbktJBhZjo",
+        "title": "Korean Bj Dance sexy dance || afreecaTv(4)"
+      },
+      {
+        "source": "youtube",
+        "vid": "KuLK7RWk_EI",
+        "title": "sexy dance Korean Bj Dance ll afreecaTv so sexy(2)"
+      },
+      {
+        "source": "youtube",
+        "vid": "uVAarlPJBSw",
+        "title": "Korean Bj Dance sexy dance || afreecaTv(1)"
+      },
+      {
+        "source": "youtube",
+        "vid": "7DgcgJMsBmg",
+        "title": "sexy dance Korean Bj Dance ll afreecaTv(2)"
+      },
+      {
+        "source": "youtube",
+        "vid": "FOP0kxipsi0",
+        "title": "Korean Bj Dance ll afreecaTv sexy dance gerl(1)"
+      },
+      {
+        "source": "youtube",
+        "vid": "W_Ag-CH_OpQ",
+        "title": "Korean Bj Dance ll afreecaTv sexy dence(3)"
+      },
+      {
+        "source": "youtube",
+        "vid": "AwgvRkqk760",
+        "title": "Korean BJ Dance BJ bks1004 바카스♥ | AfreecaTV PandaTV | sexy bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "btn76JXslt8",
+        "title": "[홀덤] 섹시댄스로 칩을 얻는 대회...? [유튜버 홀덤 대회 마지막화]"
+      },
+      {
+        "source": "youtube",
+        "vid": "dXfpgk2Ynxg",
+        "title": "Korean Bj 천소린 Twerk Dance VOD Cut 2021.10.19 Live Stream"
+      },
+      {
+        "source": "youtube",
+        "vid": "Re2C7VsUYDg",
+        "title": "Korean BJ - Sexy Tight Dress and Miniskirt"
+      },
+      {
+        "source": "youtube",
+        "vid": "_PUfLyAeCoE",
+        "title": "korean BJ dancing very sexy"
+      },
+      {
+        "source": "youtube",
+        "vid": "HDRDmDZPNK8",
+        "title": "BJ 하루S2 (Haru S2) -  Twerk Shake Drop Repeat"
       },
       {
         "source": "youtube",
@@ -24954,38 +26234,13 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "dd7Yd5Ft6eI",
-        "title": "韩国女主播热舞分享——虽然是性感御姐，但也可以跳很卡哇伊的舞蹈"
-      },
-      {
-        "source": "youtube",
-        "vid": "XmHwvB6d0Sk",
-        "title": "BJ고라니율 (golaniyule0) - Marionette - Korea BJ dance - Twitch 性感热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "TAcAyLEBvis",
-        "title": "韩国女主播 热舞录制 Korean Dance Clip Afreecatv KBJ soyether"
-      },
-      {
-        "source": "youtube",
         "vid": "mpsmYSc41hc",
         "title": "韩国女主播~徐雅~seoa~热舞"
       },
       {
         "source": "youtube",
-        "vid": "8dkKkgMjz6U",
-        "title": "BJ汉娜 Come See Me - Korea BJ dance afreecatv 韩国女主播 热舞录制"
-      },
-      {
-        "source": "youtube",
         "vid": "MVSbIUtgen8",
         "title": "韩国女主播热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "BSbZtT_wuNE",
-        "title": "韩国女主播热舞 KBJ dance KoreanBJ 抖奶热舞"
       },
       {
         "source": "youtube",
@@ -25004,33 +26259,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "wTMfRoR5v3A",
-        "title": "韩国女主播 热舞录制 Korean Dance Clip Afreecatv KBJ soyether"
-      },
-      {
-        "source": "youtube",
-        "vid": "2q6qxRj9vso",
-        "title": "韩国主播 雷颖热舞  KBJ  DANCE AFREECATV SOOPTV"
-      },
-      {
-        "source": "youtube",
         "vid": "WkdNhYQetrM",
         "title": "韩国女主播~徐雅~seoa~热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "KLDRMMrFyCQ",
-        "title": "韩国女主播热舞 KBJ dance KoreanBJ 抖奶热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "dHVTkcr7ooo",
-        "title": "BJ예나 (yevlyns) - 2 Phút Hơn - Korea BJ dance afreecatv 韩国女主播 热舞录制"
-      },
-      {
-        "source": "youtube",
-        "vid": "XYzhKVzml8s",
-        "title": "BJ고라니율 (golaniyule0) - Ma Baby - Korea BJ dance - Twitch 性感热舞"
       },
       {
         "source": "youtube",
@@ -25039,38 +26269,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "wU1o6Ej_XHw",
-        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈 kiss2514"
-      },
-      {
-        "source": "youtube",
-        "vid": "PhdM_cyWxqg",
-        "title": "BJ고라니율 (golaniyule0) - Breathe - Korea BJ dance - Twitch 性感热舞"
-      },
-      {
-        "source": "youtube",
         "vid": "mevGAnrj9Uc",
         "title": "Korean BJ 韩国性感女主播大尺度热舞 zoozoo1119 20240829"
-      },
-      {
-        "source": "youtube",
-        "vid": "Wa_oDwM_gUQ",
-        "title": "韩国 主播 kbj dance 热舞  黑珍（bj 햄찡Ham jing )"
-      },
-      {
-        "source": "youtube",
-        "vid": "-IGub2O4MKs",
-        "title": "BJ박민정 (95rhdwn) - KBJ dance afreecatv - 韩国女主播 性感热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "Y_yu-F1nPcA",
-        "title": "Korean Bj hanny27 Sexy Dance 韩国BJ主播性感舞蹈 25"
-      },
-      {
-        "source": "youtube",
-        "vid": "E39iJfmC2jY",
-        "title": "BJ汉娜 - Saxophone Magic - KBJ dance afreecatv 韩国女主播 热舞录制"
       },
       {
         "source": "youtube",
@@ -25084,68 +26284,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "hFOIM1G-lWc",
-        "title": "haumpah  2026 06 25  sexy dance-12 end"
-      },
-      {
-        "source": "youtube",
-        "vid": "d_OCK_TJ2gQ",
-        "title": "Korean BJ Sexy Dance #22"
-      },
-      {
-        "source": "youtube",
-        "vid": "pZna7V_Mc5A",
-        "title": "Korean bj dance twerking"
-      },
-      {
-        "source": "youtube",
-        "vid": "Vw8lFy3huO0",
-        "title": "【4k】korean bj  sexy dance  zkzk9885"
-      },
-      {
-        "source": "youtube",
-        "vid": "5ionan-3hpE",
-        "title": "Korean Bj 천소린 VOD Cut 2021.10.06 Twerk Dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "zvSzMDW0EAs",
-        "title": "Korean Bj 재희 VOD Cut 2021.10.09 Twerk Dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "2dd8Gohd1F4",
-        "title": "Watch Korea BJ 혜밍 HyeMing Dance And Twerk!!!"
-      },
-      {
-        "source": "youtube",
         "vid": "PEYylFXFyW0",
         "title": "BJ Korean jeehyeoun motorbike Amazing Korean Twerk"
-      },
-      {
-        "source": "youtube",
-        "vid": "UoMHbi_fp8Q",
-        "title": "【热舞纯享】smmms2002 2026-03-01（想看更多可私） #sooplive  #afreecatv #dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "-uNc2TtdVSA",
-        "title": "BJ-섹시댄스(Sexy Dance)"
-      },
-      {
-        "source": "youtube",
-        "vid": "6J4NrKxfzms",
-        "title": "아리샤 외모쳌 🐰 턱 브이 vs 손하트, 뭐가 더 설레? #바니걸 #여캠 #섹시댄스 #토끼"
-      },
-      {
-        "source": "youtube",
-        "vid": "Dc4e_zf7TtY",
-        "title": "Korean Bj sexy dance | Bj 하루 섹시 노출 댄스 [ep - 21]"
-      },
-      {
-        "source": "youtube",
-        "vid": "hcqzA0GdC4o",
-        "title": "Korean Bj Dance sexy dance || afreecaTv(2)"
       },
       {
         "source": "youtube",
@@ -25154,33 +26294,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "DfReSSmlYk4",
-        "title": "【Berry0314】빛베리 4K Sexy Dance\"Twice TT M/V\" 2022-03-10"
-      },
-      {
-        "source": "youtube",
-        "vid": "F6Xwjt4No5U",
-        "title": "네 제가 원조 창시자입니다.컴백다운(Comedack down) 섹시댄스 #섹시댄스 #여캠 #dance #방송 #커버댄스 #combackdown #여캠 #sexydance"
-      },
-      {
-        "source": "youtube",
-        "vid": "A3XzL74J-Pw",
-        "title": "♥섹시댄스 직캠♥여성댄스"
-      },
-      {
-        "source": "youtube",
-        "vid": "eXE-F3KcONc",
-        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈5"
-      },
-      {
-        "source": "youtube",
         "vid": "9l6LbV3_Z5Q",
         "title": "cuty sexy auddk_77 6【tiktok instagram】【かわいい 韓国 癒し korean】"
-      },
-      {
-        "source": "youtube",
-        "vid": "jfjnUlr5lM8",
-        "title": "[Korea Bj] Sexy Dance Afreeca TV Korea Bj Girl"
       },
       {
         "source": "youtube",
@@ -25189,28 +26304,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "PfMSH2902SE",
-        "title": "KBJ 김빵귤 (flower1023) sexy dance E:ku [4K Up_version]"
-      },
-      {
-        "source": "youtube",
-        "vid": "o3ZQJmhV4Kc",
-        "title": "【Berry0314】dance sexy"
-      },
-      {
-        "source": "youtube",
-        "vid": "p6TwuEyq9v8",
-        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈2"
-      },
-      {
-        "source": "youtube",
         "vid": "p1uwGUV6XLQ",
         "title": "세상에서 제일 섹시한 티모(?)"
-      },
-      {
-        "source": "youtube",
-        "vid": "Xcf8sDKk_ls",
-        "title": "BJ예리 (dpfl646) - RAIDER - Korea BJ dance - afreecatv 性感热舞"
       },
       {
         "source": "youtube",
@@ -25219,118 +26314,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "-tUcVqS5wUQ",
-        "title": "【热舞】smmms2002 2025-10-30【完整合集可私】#sooplive  #afreecatv #dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "klSj5t5MDRI",
-        "title": "Korean Bj Dance ll afreecaTv sexy dance so sexy"
-      },
-      {
-        "source": "youtube",
-        "vid": "0fdCbVsHJeY",
-        "title": "181119 Miniskirt - AOA | Dance cover by PandaTv 淼淼喵酱"
-      },
-      {
-        "source": "youtube",
-        "vid": "ORCedGVZcZ8",
-        "title": "Live sexy korean BJ dance part 2"
-      },
-      {
-        "source": "youtube",
-        "vid": "ihyHq4H8H5Y",
-        "title": "[섹시댄스 교차편집#1] 경찰춤,🚔호루라기춤♥️ (고정댓 필독!) Just Blow 초히를 보는날은 늘행복해"
-      },
-      {
-        "source": "youtube",
-        "vid": "398wYfh_ASE",
-        "title": "[Korea Bj] Sexy Dance Afreeca TV Korea Bj Girl"
-      },
-      {
-        "source": "youtube",
         "vid": "spksR_cJv1Y",
         "title": "韩国主播热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "9cx7hBxCjH0",
-        "title": "【热舞】拉雅 smmms2002 2025-10-16【完整版可私】#sooplive  #afreecatv #dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "hf9cVp2Vu-s",
-        "title": "【热舞】smmms2002 2026-01-20【完整合集可私】#sooplive  #afreecatv #dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "2adxWUU7SlA",
-        "title": "【跳舞 直播】korea bj dance 韩国主播性感热舞"
-      },
-      {
-        "source": "youtube",
-        "vid": "nnRpihkOi4k",
-        "title": "데님팬츠 온다~많이 사랑해주세요!! 현아 베베❤섹시댄스"
-      },
-      {
-        "source": "youtube",
-        "vid": "Bqz3yISXTlw",
-        "title": "Afreecatv BJ Dance Sexy beautiful"
-      },
-      {
-        "source": "youtube",
-        "vid": "RhARROWBc5U",
-        "title": "Live sexy korean BJ dance part 1"
-      },
-      {
-        "source": "youtube",
-        "vid": "dMl1ohW1MWM",
-        "title": "Sexy Dance | BJ SOA | Afreeca tv"
-      },
-      {
-        "source": "youtube",
-        "vid": "V9EhtyMM9nE",
-        "title": "[초플링 Dance] 섹시댄스를 못봤다고?! 지금 보여줄게! 초플링의 섹시댄스"
-      },
-      {
-        "source": "youtube",
-        "vid": "1sIKfmj4Dck",
-        "title": "【热舞纯享】smmms2002 2026-03-17  #sooplive  #afreecatv #dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "DWX9HsqqrZo",
-        "title": "Afreecatv VOD 7 Korean BJ Seoa 서아 @bjdyrksu Sexy Dance 2021"
-      },
-      {
-        "source": "youtube",
-        "vid": "n5d4D0EkviU",
-        "title": "Korean BJ sexy dance | BJ화정Hwajeong花井(4)"
-      },
-      {
-        "source": "youtube",
-        "vid": "wXO3jwQYUsE",
-        "title": "Ahega😛 & Tu Di Shi twerk → Dance cover by BJ김빵귤 flower1023"
-      },
-      {
-        "source": "youtube",
-        "vid": "cqzF9Z-akzU",
-        "title": "Korean Bj Sexy Dance 韩国BJ主播性感舞蹈 kiss2514"
-      },
-      {
-        "source": "youtube",
-        "vid": "0gMAxWAGfAk",
-        "title": "【热舞】拉雅 smmms2002 2025-10-16【完整版可私】#sooplive  #afreecatv #dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "Eh7RaKcmcYY",
-        "title": "#shorts #dance #여캠 #섹시댄스"
-      },
-      {
-        "source": "youtube",
-        "vid": "WkSE6BBKOl0",
-        "title": "여캠에게 섹시댄스 별풍 리액션을 배워보았다ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
       },
       {
         "source": "youtube",
@@ -25339,53 +26324,453 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "k5I4KZWcSFw",
-        "title": "KBJ DANCE 韩国女主播  直播热舞 AfreecaTV SOOPTV KBJSVIP"
-      },
-      {
-        "source": "youtube",
-        "vid": "1PcNPP3YPLk",
-        "title": "KBJ DANCE 韩国女主播  直播热舞 AfreecaTV SOOPTV KBJSVIP"
-      },
-      {
-        "source": "youtube",
-        "vid": "jJsuRDAEYps",
-        "title": "Korea sexy bj girl live dance Vol.3"
-      },
-      {
-        "source": "youtube",
-        "vid": "f59uVsqiyrI",
-        "title": "여캠 섹시댄스 리액션 #Shorts"
-      },
-      {
-        "source": "youtube",
-        "vid": "GnkDnHmDhsc",
-        "title": "여캠과 섹시댄스 대결"
-      },
-      {
-        "source": "youtube",
         "vid": "2zygp53BuzM",
         "title": "韩国女主播热舞分享——喜欢这样的兔女郎吗"
       },
       {
         "source": "youtube",
-        "vid": "psP0FecsjjI",
-        "title": "Watch AfreecaTV Korean BJ Hot Dance !!! 혜밍 dign1461 4K KBJ Dance"
+        "vid": "D1aqazr8FYY",
+        "title": "韩国主播热舞 #巴卡斯 #바카스♥️ #bks1004"
       },
       {
         "source": "youtube",
-        "vid": "gKYR9qLoJ6U",
-        "title": "KOREAN BJ HOT DANCE"
+        "vid": "07QumL0uqk8",
+        "title": "韩国主播热舞 #巴卡斯 #바카스♥️ #bks1004"
       },
       {
         "source": "youtube",
-        "vid": "rZbaFsz5fQI",
-        "title": "HOT DANCE STREAMER / BJ gyong-i"
+        "vid": "CKrH1dqeIWU",
+        "title": "BJ YoonSummer {BJ윤여름、} ~ Myo Boom Shake twerk"
       },
       {
         "source": "youtube",
-        "vid": "UXJoMaeBhmo",
-        "title": "Hot Korean Girl Dancing"
+        "vid": "lIRe6LXXJAM",
+        "title": "BJ Ahrum {아름e} ~ Ciara Level Up + David Guetta Hey Mama twerk"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z6gey2uPRfQ",
+        "title": "BJ Ahrum {아름e} ~ Ciara Level Up Twerk"
+      },
+      {
+        "source": "youtube",
+        "vid": "1_lJuBzxQuw",
+        "title": "BJ Ahrum {아름e} ~ Ciara Level Up Twerk 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "_ncIIhmcamw",
+        "title": "BJ Rang {BJ랑} ~ Prince Party Favor Twerk3"
+      },
+      {
+        "source": "youtube",
+        "vid": "z_EWfhudGFE",
+        "title": "그녀는 너무 섹시해요 💓 한갱 (woohankyung)"
+      },
+      {
+        "source": "youtube",
+        "vid": "MGN-EZILo0Q",
+        "title": "Afreecatv | Live Streaming Sexy Korean BJ Seoa 서아 @bjdyrksu 徐雅 aka BJ Dodo"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZDu_bMO3bEY",
+        "title": "韩国女主播~徐雅~seoa~热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "Vbu_4XlNxss",
+        "title": "韩国女主播kbj热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "rf3udJia7rU",
+        "title": "韩国女主播~徐雅~seoa~热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "F2_PNUCkk6M",
+        "title": "韩国女主播~徐雅~seoa~热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "JpsJKXDpg3I",
+        "title": "韩国女主播性感热舞高清版"
+      },
+      {
+        "source": "youtube",
+        "vid": "AH943O2-WDs",
+        "title": "韩国女主播~徐雅~seoa~热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "nL25gkmzomg",
+        "title": "韩国超胸 BJ女主播特工 热舞抖奶精华 2021 08 19"
+      },
+      {
+        "source": "youtube",
+        "vid": "QouJHRsFxoY",
+        "title": "韩国超胸BJ女主播智媛jeehyeoun G지삐♥热舞抖奶精华2021 03 16"
+      },
+      {
+        "source": "youtube",
+        "vid": "hDJ4L95UhWI",
+        "title": "韩国BJ李智佳性感热舞，你心动了吗？跳着跳着就脱了..."
+      },
+      {
+        "source": "youtube",
+        "vid": "2b1lgBUiNrM",
+        "title": "afreecatv BJ韩国性感美女主播热舞0207"
+      },
+      {
+        "source": "youtube",
+        "vid": "imFtqPuRNIs",
+        "title": "Afreecatv Korean BJ 김리 Twerk | B.B.B 🍑 & 몸(Body)"
+      },
+      {
+        "source": "youtube",
+        "vid": "QoLTQk5viWQ",
+        "title": "[BJ햄찡] (18금) 덜덜덜 댄스 리액션 셔츠 의상"
+      },
+      {
+        "source": "youtube",
+        "vid": "KqO4T-AEVcE",
+        "title": "Korean BJ【p_tilda】KBJ Dance - Cosplay Dance 😍"
+      },
+      {
+        "source": "youtube",
+        "vid": "aR2AVmO0-yY",
+        "title": "Korean Bj 하루S2 VOD Cut 2021.10.07 Boa Hancock(OnePiece) Cosplay Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "60_kdoA_d2Y",
+        "title": "韩国主播热舞 #巴卡斯 #바카스♥️ #bks1004"
+      },
+      {
+        "source": "youtube",
+        "vid": "dXvwPzrmLbk",
+        "title": "韩国主播热舞 #巴卡斯 #바카스♥️ #bks1004"
+      },
+      {
+        "source": "youtube",
+        "vid": "1MNOL_Vt8h4",
+        "title": "Bj热舞09"
+      },
+      {
+        "source": "youtube",
+        "vid": "VFph4L8hgtg",
+        "title": "王一博 程潇《热舞对决》- 这是要燃爆现场的节奏啊！《快乐中国毕业歌会》 Happy China Graduation Concert【歌手官方音乐频道】"
+      },
+      {
+        "source": "youtube",
+        "vid": "oYTXI0EHdYA",
+        "title": "【炙热的我们 We Are Blazing】【舞台】满屏长腿→SNH48女王范翻唱《你好毒》热舞撩人"
+      },
+      {
+        "source": "youtube",
+        "vid": "1Wz0Rdu5ZKo",
+        "title": "【舞艺吧 大河豚】手机版 Yeah Explicit Version 热舞 #savage# 1080p"
+      },
+      {
+        "source": "youtube",
+        "vid": "F1x_MatdQrU",
+        "title": "莎莎热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "6ARhMTiyN_8",
+        "title": "热舞ShenTian NO1 HB4K 011 thg"
+      },
+      {
+        "source": "youtube",
+        "vid": "LPZ-j2OglwU",
+        "title": "#BJ黑珍 #热舞 #gusdk2362 #KR #摇臀"
+      },
+      {
+        "source": "youtube",
+        "vid": "tn8rpgMlapk",
+        "title": "#bj黑珍 #大摆锤 #afreecatv #phuthon #热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "OKxoozc4dHE",
+        "title": "纯欲系韩国BJ 黑珍 19禁热舞 看制顶评论"
+      },
+      {
+        "source": "youtube",
+        "vid": "9dvnJ9sscp4",
+        "title": "Thiên Thần【叉烧TV】BJ赵世熙热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "XyERk2sPF_A",
+        "title": "阿丽莎 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "eB2n2geV3-0",
+        "title": "韩国BJwinter 冬天 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "9PJs_lIJ6TM",
+        "title": "斗鱼miyoki米优，热舞，动感光波 new"
+      },
+      {
+        "source": "youtube",
+        "vid": "Tnsy8LVfSFc",
+        "title": "热舞派原创小微三期完整版 1080p"
+      },
+      {
+        "source": "youtube",
+        "vid": "qLhgX5QTQGw",
+        "title": "TG：@yiwudao 最新 黑girl舞姿 Rockman 维拉 TOP 热舞派 舞魅馆 美臀社 随意吧 优尚舞姿 TK舞社 炫舞世家 舞天团 舞艺吧 舞出精彩"
+      },
+      {
+        "source": "youtube",
+        "vid": "bdFoSUtGXZ8",
+        "title": "TG：@yiwudao 最新 黑girl舞姿 Rockman 维拉 TOP 热舞派 舞魅馆 美臀社 随意吧 优尚舞姿 TK舞社 炫舞世家 舞天团 舞艺吧 舞出精彩"
+      },
+      {
+        "source": "youtube",
+        "vid": "0ifn8i4xUvU",
+        "title": "TG：@yiwudao 最新 黑girl舞姿 Rockman 维拉 TOP 热舞派 舞魅馆 美臀社 随意吧 优尚舞姿 TK舞社 炫舞世家 舞天团 舞艺吧 舞出精彩"
+      },
+      {
+        "source": "youtube",
+        "vid": "h4qUUQQKBQw",
+        "title": "宋妍霏VS火箭少女小分队李紫婷/徐梦洁/张紫宁热舞唱跳！全程太过瘾！【浙江卫视苏宁1031超级秀】 20201031 [浙江卫视官方HD]"
+      },
+      {
+        "source": "youtube",
+        "vid": "kpGwViByGF4",
+        "title": "车老板 4K60P 斗鱼 虎牙 网易 女主播 BJ 热舞 骚舞 美女 身材 美腿 福利 抖音 快手 B站 付费 流出 土豪 定制 合集"
+      },
+      {
+        "source": "youtube",
+        "vid": "O4B3TbAEiZ8",
+        "title": "金金 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "XaDjNrbp1xg",
+        "title": "金钟铉张艺兴solo碰撞 AOA性感热舞回归   Oh My思密达#234"
+      },
+      {
+        "source": "youtube",
+        "vid": "e-vFz93k4jg",
+        "title": "热舞MengQi HB 005A HD"
+      },
+      {
+        "source": "youtube",
+        "vid": "NcyhCUryQ18",
+        "title": "MengQi 热舞，"
+      },
+      {
+        "source": "youtube",
+        "vid": "s9Jw_vGZleE",
+        "title": "bj摩托车热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "OD3FpwdwOTM",
+        "title": "恩玉baby 牛逼了！热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "Q-0H2NqTzTU",
+        "title": "小雨吖 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "zjJG-1ddoJU",
+        "title": "热舞女团laysha#慧丽"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z4uuxOzn7WI",
+        "title": "JiaXue热舞，"
+      },
+      {
+        "source": "youtube",
+        "vid": "yoZMbOCbNsk",
+        "title": "【抢先看】檀健次孟佳贴身热舞嗨玩舞台 《眉飞色舞》复古迪斯科舞台魅力十足 #天赐的声音3 EP4 花絮 20220408"
+      },
+      {
+        "source": "youtube",
+        "vid": "RKoq3mxzlcs",
+        "title": "[HD] ChinaJoy 2016 韩国女团BAMBINO热舞2"
+      },
+      {
+        "source": "youtube",
+        "vid": "MpwSz32I34M",
+        "title": "小韩妮 热舞 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "EQ_PFkdzj_c",
+        "title": "妮妮宝 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "a5OWHVB6i5o",
+        "title": "花椒 宁依纯 bigo 垚yáo曦 红色裙子 大长腿 性感热舞 有亮点"
+      },
+      {
+        "source": "youtube",
+        "vid": "BV2AmD03mg0",
+        "title": "花椒 宁依纯 bigo 垚yáo曦 慢摇 黑色半透明裙子 大长腿 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "9ERUMrOV6P8",
+        "title": "热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "oEDzsfMc-VU",
+        "title": "【纯享版】“无华”组合上分！张靓颖刘宇宁爆改古风神曲《九万字》 搂腰“热舞”打破传统抒情模式！舞台张力拉满！ #天赐的声音6 EP4 20250509"
+      },
+      {
+        "source": "youtube",
+        "vid": "D4y8nfrS-9Q",
+        "title": "BIGO LIVE NUMBER 1 NO. 1 太美啦！热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "uWxIkHC8aBA",
+        "title": "好甜云朵 牛逼了！热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "Cd2JNwihjUE",
+        "title": "《你好，星期六》20220806期 完整版：王心凌张栋梁惊喜同框！虞书欣王鹤棣热舞甜度爆表！Hello,Saturday丨MangoTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "6Si0ozj9Bxs",
+        "title": "花椒 宁依纯 bigo 垚yáo曦 性感热舞 疯狂抖动"
+      },
+      {
+        "source": "youtube",
+        "vid": "WNkHeUJx4gI",
+        "title": "郑恺热舞《Queencard》 (G)I-DLE 宋雨琦评价：我教的！满意！ #奔跑吧11"
+      },
+      {
+        "source": "youtube",
+        "vid": "45S5dev0Xqc",
+        "title": "afreeca TV 微密圈 onlyfans 热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "T13aIPfEKDQ",
+        "title": "afreeca TV 美女热舞电音摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "Kc9_bCdBraI",
+        "title": "BJ YoonSummer {BJ윤여름、} ~ bomb a drop + BOOM twerking"
+      },
+      {
+        "source": "youtube",
+        "vid": "USkZU8nFPpY",
+        "title": "afreeca tv 美女主播热舞，绝对是真材实料"
+      },
+      {
+        "source": "youtube",
+        "vid": "MRYjMkEbbvQ",
+        "title": "BJ 로키로키 트월킹 리액션"
+      },
+      {
+        "source": "youtube",
+        "vid": "5fjsFboF-78",
+        "title": "BJ Ahrum {아름e} ~ Ciara Level Up Twerk 5"
+      },
+      {
+        "source": "youtube",
+        "vid": "KTA9ElQnTGE",
+        "title": "서안   DJ Turn It Up 💯 ✨ Korean BJ Twerking ✨"
+      },
+      {
+        "source": "youtube",
+        "vid": "X8iTL1xOovc",
+        "title": "BJ Jippi {G지삐♥}  제로투 댄스  - Pháo 2 Phút Hơn dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "3LoIzZNjcek",
+        "title": "아스터(ASTER), Calfskin - Banana l 애순이 댄스커버(DANCE COVER)"
+      },
+      {
+        "source": "youtube",
+        "vid": "QUBLYSYt3Bo",
+        "title": "아리샤 코카인 댄스  bj Arisha Initio, JERIDE Kokain 2021 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "oqqI6oujcaE",
+        "title": "아리샤 코카인 댄스  bj Arisha Initio, JERIDE Kokain 2021 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "S8Xwnd8WoGc",
+        "title": "Part 45 : 아름다운 한국 BJ 댄스 #shorts #korea #dance #fypシ"
+      },
+      {
+        "source": "youtube",
+        "vid": "eiyCNoGwprc",
+        "title": "아리샤 오토바이댄스 摩托搖 Motorbike Shake dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "smd2S-1NMmY",
+        "title": "Arisha {아리샤} ~  코카인 댄스 Initio, JERIDE Kokain 2021 dance 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "vnERT_VsQMw",
+        "title": "EH은하 오토바이댄스 摩托搖 Motorbike Shake dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "boaN5VE9_Ks",
+        "title": "bj 댄스 다연 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "lvCygspAIq8",
+        "title": "Bj 지삐 롤린 댄스 Rollin' Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "u06yhsCSI88",
+        "title": "vlog 코스프레 bj 카타나 라이프 (요르포저) живу в Корее , занимаюсь косплеем ."
+      },
+      {
+        "source": "youtube",
+        "vid": "jbMUjoKxb40",
+        "title": "afreeca dance 韩国性感舞蹈"
+      },
+      {
+        "source": "youtube",
+        "vid": "D1qMnPozZdI",
+        "title": "Korean BJ Dance hanny27 로즈쨈 玫瑰酱 |  AfreecaTV 韩国女主播性感黑丝舞蹈 - 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "KfblIIYBUn0",
+        "title": "Korean BJ Dance |AfreecaTV hanny27 로즈쨈 玫瑰酱 大摆锤  |韩国主女播性感舞蹈|2024最新网红舞蹈#shorts"
+      },
+      {
+        "source": "youtube",
+        "vid": "o1k-Z43vD58",
+        "title": "😱 아헤가오 댄스 | ahegao | bj dance | 윤개굴이 (yoon_froggy) | Rosenfeld - Do It For Me"
+      },
+      {
+        "source": "youtube",
+        "vid": "0fdCbVsHJeY",
+        "title": "181119 Miniskirt - AOA | Dance cover by PandaTv 淼淼喵酱"
       },
       {
         "source": "youtube",
@@ -25396,11 +26781,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "7ZkBhWYZ7rM",
         "title": "Best BJ Dance - EDM Hot BJ Dance #19"
-      },
-      {
-        "source": "youtube",
-        "vid": "8l-OAPDLPrU",
-        "title": "181014 Hot Dance | Satisfaction - Benny Benassi cover by PandaTV 淼淼喵酱"
       },
       {
         "source": "youtube",
@@ -25654,11 +27034,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "2NqYYrnUEdE",
-        "title": "BJ Park Ga Rin on Panda.tv"
-      },
-      {
-        "source": "youtube",
         "vid": "nRIYYSoqlvo",
         "title": "Korean BJ Dance BJ dongeuran  | AfreecaTV PandaTV"
       },
@@ -25676,11 +27051,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "7xYqrrzXjQI",
         "title": "181120 MTBD - CL | Dance cover by PandaTv SMG慕林"
-      },
-      {
-        "source": "youtube",
-        "vid": "cgN2ztBM654",
-        "title": "bj goeun pandatv 2201276"
       },
       {
         "source": "youtube",
@@ -25731,16 +27101,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "vH6XB3CyM1g",
         "title": "AfreecaTV dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "DRsixWMf0XI",
-        "title": "AfreecaTV KBJ 유별♥ | @pofo40"
-      },
-      {
-        "source": "youtube",
-        "vid": "GDs6DWzM95I",
-        "title": "Cute Korean Girl Streamer Dancing"
       },
       {
         "source": "youtube",
@@ -25879,11 +27239,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "X8iTL1xOovc",
-        "title": "BJ Jippi {G지삐♥}  제로투 댄스  - Pháo 2 Phút Hơn dance"
-      },
-      {
-        "source": "youtube",
         "vid": "IMwWwP1urLs",
         "title": "여캠 리액션 직관썰 #여캠 #댄스 #soop #스트리머 #디스켓"
       },
@@ -25949,11 +27304,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "3LoIzZNjcek",
-        "title": "아스터(ASTER), Calfskin - Banana l 애순이 댄스커버(DANCE COVER)"
-      },
-      {
-        "source": "youtube",
         "vid": "KQ_ET4B7lyw",
         "title": "[RED SPARK] (레드스파크) TAEMIN 태민 - MOVE 무브 | РУССКИЕ ТАНЦУЮТ В КОРЕЕ | cover dance 홍대"
       },
@@ -25999,26 +27349,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "QUBLYSYt3Bo",
-        "title": "아리샤 코카인 댄스  bj Arisha Initio, JERIDE Kokain 2021 dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "9BZScHotooM",
-        "title": "아프리카TV BJ SUMMER FESTIVAL!!"
-      },
-      {
-        "source": "youtube",
-        "vid": "oqqI6oujcaE",
-        "title": "아리샤 코카인 댄스  bj Arisha Initio, JERIDE Kokain 2021 dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "QazNr4Z__YE",
-        "title": "22122021 BJ 하루S2 (Haru S2) - 제로투 Zero Two"
-      },
-      {
-        "source": "youtube",
         "vid": "YhKsrYCTD4A",
         "title": "BJ G지삐♥ korean bj dance"
       },
@@ -26046,11 +27376,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "lQsSr8uHAZQ",
         "title": "Korean bj dance韩国女主播VID 20240519 201027 978"
-      },
-      {
-        "source": "youtube",
-        "vid": "S8Xwnd8WoGc",
-        "title": "Part 45 : 아름다운 한국 BJ 댄스 #shorts #korea #dance #fypシ"
       },
       {
         "source": "youtube",
@@ -26104,11 +27429,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "lJKnj5DsN9I",
-        "title": "韩国BJ骚舞摩托摇"
-      },
-      {
-        "source": "youtube",
         "vid": "lP6xyY-k4V0",
         "title": "Korean bj dance 이채니 jkpkcr5 11"
       },
@@ -26131,16 +27451,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "8vl--LnSduE",
         "title": "고라니율 golaniyule0 dance 25102024"
-      },
-      {
-        "source": "youtube",
-        "vid": "JWD7qr8pG_U",
-        "title": "KBJ Live Eli05021212 1 2026 (31)"
-      },
-      {
-        "source": "youtube",
-        "vid": "ATgcO5zAgCo",
-        "title": "KBJ Live Eli05021212 1 2026 (41)"
       },
       {
         "source": "youtube",
@@ -26314,11 +27624,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "_6dbLh95Hug",
-        "title": "🍑【auddk_77】一起跟著深蹲 !"
-      },
-      {
-        "source": "youtube",
         "vid": "kHv9Gwx4_zo",
         "title": "BJ 그릴래영 (eunyoung1238) Dance #35"
       },
@@ -26326,16 +27631,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "7vOd57t7Ye0",
         "title": "berry0314 live stream 2018-06-05 dance 5 빛베리"
-      },
-      {
-        "source": "youtube",
-        "vid": "8PIp1rXNchI",
-        "title": "KBJ Auddk_77"
-      },
-      {
-        "source": "youtube",
-        "vid": "SLyR7197huY",
-        "title": "명아츄(auddk_77) - Like U [2025.11.06]"
       },
       {
         "source": "youtube",
@@ -26354,16 +27649,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "66uo-S7QFLM",
-        "title": "아프리카 여캠 제로투❣"
-      },
-      {
-        "source": "youtube",
-        "vid": "cvuUxb541O0",
-        "title": "KBJ 러아 (smmms2002) 🎈 B.B.B - Leellamarz & TOIL [4K60 ENHANCED]"
-      },
-      {
-        "source": "youtube",
         "vid": "T3Czqy76R8o",
         "title": "BJ 그릴래영 (eunyoung1238) Dance #3"
       },
@@ -26379,23 +27664,8 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "Se4LbMsCN_Q",
-        "title": "고라니율(golaniyule0) 뜨거운 경찰"
-      },
-      {
-        "source": "youtube",
-        "vid": "Ted2MjBEr3Y",
-        "title": "BJ 러아 (smmms2002) - Just Blow [1080p HD]"
-      },
-      {
-        "source": "youtube",
         "vid": "SOtjHO8852g",
         "title": "【Berry0314】跳舞 zero two dance"
-      },
-      {
-        "source": "youtube",
-        "vid": "K-5gIX15t5I",
-        "title": "smmms2002 也太香2"
       },
       {
         "source": "youtube",
@@ -26424,11 +27694,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "dVvtJ_QHtvo",
-        "title": "🍑💃【auddk_77】這隻性感小野貓, 那線條, 阿嘶~~"
-      },
-      {
-        "source": "youtube",
         "vid": "lco76YcvIoE",
         "title": "181113 DDU DDU DU - BLACKPINK | Dance cover by PandaTv SMG慕林"
       },
@@ -26441,11 +27706,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "tt7oNN8yxzc",
         "title": "181106 Lip & Hip - Hyuna | Dance cover by PandaTv 莉爷"
-      },
-      {
-        "source": "youtube",
-        "vid": "lkmyCAVDA3k",
-        "title": "smmms2002 摩托搖 好白好嫩"
       },
       {
         "source": "youtube",
@@ -26484,11 +27744,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
       },
       {
         "source": "youtube",
-        "vid": "FvcT2ih0Yt0",
-        "title": "아프리카 여캠 도아에게 k-pop 걸그룹이 인사를??!"
-      },
-      {
-        "source": "youtube",
         "vid": "thsrOkKqnjE",
         "title": "MOMMAE--Dance cover by Korean BJ 201025"
       },
@@ -26506,11 +27761,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "ft73g21G_XQ",
         "title": "韩国主播直播性感舞蹈 korean BJ 跳舞 性感 诱惑 直播第一季02"
-      },
-      {
-        "source": "youtube",
-        "vid": "EAuDgPo1xhg",
-        "title": "아프리카 KBJ 여캠 국룰 리액션 모또하야쿠"
       },
       {
         "source": "youtube",
@@ -26536,6 +27786,2756 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "8a-8iQeoFVA",
         "title": "BJ 그릴래영 (eunyoung1238) Dance #26"
+      },
+      {
+        "source": "youtube",
+        "vid": "hHDUyqfPx2A",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #52"
+      },
+      {
+        "source": "youtube",
+        "vid": "dD0YzPft0kE",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #27"
+      },
+      {
+        "source": "youtube",
+        "vid": "TJdwlY_iA5k",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #98"
+      },
+      {
+        "source": "youtube",
+        "vid": "0CQpd6bjObE",
+        "title": "Chinese bj dance 47"
+      },
+      {
+        "source": "youtube",
+        "vid": "ngWQFLFawkE",
+        "title": "Chinese bj dance 175"
+      },
+      {
+        "source": "youtube",
+        "vid": "cHBNeepUeHI",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #97"
+      },
+      {
+        "source": "youtube",
+        "vid": "9Afnb68pDjk",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #11"
+      },
+      {
+        "source": "youtube",
+        "vid": "ER_bhzQhvlg",
+        "title": "BJ Ahrum {아름e} ~ Dillon Francis Bun Up The Dance 4"
+      },
+      {
+        "source": "youtube",
+        "vid": "07iaLVdGMUU",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "iQQJ9DO8TUk",
+        "title": "New Korean bj dance video. #koreanbj #bjdance #bjnari #koreanbjdance"
+      },
+      {
+        "source": "youtube",
+        "vid": "XOIU0YI4tfk",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #25"
+      },
+      {
+        "source": "youtube",
+        "vid": "VXGqtSvVuqg",
+        "title": "Best BJ Dance - Cute BJ Dance So Hot #2"
+      },
+      {
+        "source": "youtube",
+        "vid": "nW3KIQaJP-g",
+        "title": "BJ Dance  golaniyule0 Full Bodied"
+      },
+      {
+        "source": "youtube",
+        "vid": "JbVLYJSDtE8",
+        "title": "Korean BJ【golaniyule0】KBJ Dance - Be Your Cat&여우Music"
+      },
+      {
+        "source": "youtube",
+        "vid": "Na88cvpADJw",
+        "title": "Korean BJ【golaniyule0】| KBJ Dance - Manantial Music 2023.08.08"
+      },
+      {
+        "source": "youtube",
+        "vid": "TcE_PQw3Ei0",
+        "title": "golaniyule0  BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "2yhBfxpODrA",
+        "title": "😛😛😛BJ Dance | golaniyule0 | Ben Petione - 一起擦玻璃 (DJ版)"
+      },
+      {
+        "source": "youtube",
+        "vid": "FqJxciMRaqY",
+        "title": "BJ Dance _ golaniyule0 _ Ben Petione - 一起擦玻璃 (DJ版)"
+      },
+      {
+        "source": "youtube",
+        "vid": "wgNJ8e8cWjM",
+        "title": "고라니율 golaniyule0  twitch最後一舞  last dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "NXIZcl2fWso",
+        "title": "Chinese bj dance 28"
+      },
+      {
+        "source": "youtube",
+        "vid": "GrR6VhoYVJU",
+        "title": "Chinese bj dance 186"
+      },
+      {
+        "source": "youtube",
+        "vid": "dzmP0H3MuQE",
+        "title": "Bj #gusdk2362 new dance video part -1 . #koreanbjdance #koreanbj #bjdance"
+      },
+      {
+        "source": "youtube",
+        "vid": "rMaXTrJcwZA",
+        "title": "BJ gusdk2362 tu phut hon dance clip #dance #shorts"
+      },
+      {
+        "source": "youtube",
+        "vid": "F0NhmIvVPBc",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #7"
+      },
+      {
+        "source": "youtube",
+        "vid": "qbhqkOm-pbs",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #2"
+      },
+      {
+        "source": "youtube",
+        "vid": "arsxEBpi6eE",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #20"
+      },
+      {
+        "source": "youtube",
+        "vid": "IjAEYiIs1YM",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #39"
+      },
+      {
+        "source": "youtube",
+        "vid": "tuP4wHLAbck",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #8"
+      },
+      {
+        "source": "youtube",
+        "vid": "RVMExYOQEz4",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lsp5abOGe_4",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "axZG_3qy4jU",
+        "title": "BJ's charm dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "8RjOSBrClSo",
+        "title": "Korean bj dance 겨울 rlrlvkvk123"
+      },
+      {
+        "source": "youtube",
+        "vid": "QuXtZhcL1Uc",
+        "title": "Korean bj winter_28270, kyul365, rlrlvkvk123, dance #korean #asia #kpop #dance #reel"
+      },
+      {
+        "source": "youtube",
+        "vid": "zfwC-QZQQ_k",
+        "title": "the beautiful BJ dance,Chinese BJ @淼淼喵酱1 ②"
+      },
+      {
+        "source": "youtube",
+        "vid": "cxxaxgUEdY0",
+        "title": "the beautiful BJ dance,Chinese BJ @淼淼喵酱1 ⑩"
+      },
+      {
+        "source": "youtube",
+        "vid": "o3nQLi6r8Yo",
+        "title": "the beautiful BJ dance,Chinese BJ @淼淼喵酱1 ⑤"
+      },
+      {
+        "source": "youtube",
+        "vid": "E3aeO_yzPgE",
+        "title": "sunaang #kbj #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "_cufb7gFw0c",
+        "title": "Korean BJ dance #27 Tungevaag & Raaban   Samsara"
+      },
+      {
+        "source": "youtube",
+        "vid": "U_v_5eQgCFs",
+        "title": "Chinese BJ Dance Eva雪兔酱 2019 08 15 22 52 17 387"
+      },
+      {
+        "source": "youtube",
+        "vid": "6zPVCcb6gI4",
+        "title": "zkzk9885 20231020korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "PDlRgki-xRA",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #85"
+      },
+      {
+        "source": "youtube",
+        "vid": "aT0weE8b07Q",
+        "title": "Korean BJ dance #82 Yasisi 야시시 + 이리와봐 Come Here + Dark Side"
+      },
+      {
+        "source": "youtube",
+        "vid": "XcugQBE2XLg",
+        "title": "the beautiful BJ dance,Chinese BJ HYTV Anchor@盛鸽有鱼er   custom made dance 388"
+      },
+      {
+        "source": "youtube",
+        "vid": "klL16vUzplo",
+        "title": "Korean BJ dance #54 Bobby Moon   Ma Baby"
+      },
+      {
+        "source": "youtube",
+        "vid": "T52hcwce2R4",
+        "title": "Korean bj muse dance kbj #kpop #korean #asia #japan #dance #asianbeauty #reels"
+      },
+      {
+        "source": "youtube",
+        "vid": "5oKOw-SKVLs",
+        "title": "Korean bj muse62 dance kbj #kpop #asian #korean #japan #dance #shortvideo #asia"
+      },
+      {
+        "source": "youtube",
+        "vid": "-ZFDpbIymUw",
+        "title": "Korean BJ dance #48 Six Bomb - Wait 10 Years, Baby.mp4"
+      },
+      {
+        "source": "youtube",
+        "vid": "qTSN92cbKbQ",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #31"
+      },
+      {
+        "source": "youtube",
+        "vid": "mXlt9FRLCac",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #32"
+      },
+      {
+        "source": "youtube",
+        "vid": "ovmrA0yHmVs",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #1"
+      },
+      {
+        "source": "youtube",
+        "vid": "yFb8DCe5Nm4",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #14"
+      },
+      {
+        "source": "youtube",
+        "vid": "3e4DySX6-y4",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #51"
+      },
+      {
+        "source": "youtube",
+        "vid": "YZLFmqZLD_s",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "D5QzB9oCqRw",
+        "title": "Chinese bj dance 79"
+      },
+      {
+        "source": "youtube",
+        "vid": "zDvJL4j7ZOU",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "3xB5sWPCuyY",
+        "title": "BJ Dance #72"
+      },
+      {
+        "source": "youtube",
+        "vid": "umRrfnM_xL4",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "9yddM4taFAU",
+        "title": "hot bj dance | hy 丹纯"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZLTj1WL0r4g",
+        "title": "Chinese bj dance 137"
+      },
+      {
+        "source": "youtube",
+        "vid": "KF-mB2U4gnc",
+        "title": "BJ 하음파 (haumpah) Dance #9"
+      },
+      {
+        "source": "youtube",
+        "vid": "daGfSleJ4cc",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #55"
+      },
+      {
+        "source": "youtube",
+        "vid": "Mxn_9eQTEYg",
+        "title": "BJ Dance #54"
+      },
+      {
+        "source": "youtube",
+        "vid": "qqLVcj3NEFc",
+        "title": "New Korean bj dance video. #koreanbj #bjdance #koreanbjdance #bjnari #bjharu"
+      },
+      {
+        "source": "youtube",
+        "vid": "HSwPlT5SRug",
+        "title": "bj dance 艺涵/藝涵 250705 Angel Rising"
+      },
+      {
+        "source": "youtube",
+        "vid": "GmJ1aqAJano",
+        "title": "BJ Eunha {EH은하} ~ BADKIZ HOTHAE + Jun Hyo Seong Into You dance2"
+      },
+      {
+        "source": "youtube",
+        "vid": "hTvDmuoebM4",
+        "title": "bj dance 喬鹿鹿/乔鹿鹿 241203 Bugatti Veyron"
+      },
+      {
+        "source": "youtube",
+        "vid": "QMy8VqadM5A",
+        "title": "BJ DANCES WITH BILLY CRAWFORD AND JAJA!"
+      },
+      {
+        "source": "youtube",
+        "vid": "2T7ojNBBchI",
+        "title": "1004ysus 2025-12-05 #sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "26FUH9YSTfk",
+        "title": "Korean BJ E다연 Zero Two Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "vjYUElxyXJg",
+        "title": "zero two dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "pfnhmeo4ias",
+        "title": "korean BJ dance parkhael"
+      },
+      {
+        "source": "youtube",
+        "vid": "HjL-maeCT5M",
+        "title": "New Korean bj Hannah Full video part - 2. #koreanbjdance #koreanbj #bjdance"
+      },
+      {
+        "source": "youtube",
+        "vid": "PFM4RqZxRqM",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "QM9RG7ZAynE",
+        "title": "korean #bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "RoPx7r9oJos",
+        "title": "Chinese bj dance 123"
+      },
+      {
+        "source": "youtube",
+        "vid": "dWHIlxGDbtA",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #1"
+      },
+      {
+        "source": "youtube",
+        "vid": "JmSH8xwKm2s",
+        "title": "KBJ BEST - sol3712 Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "TMgbA98285E",
+        "title": "2024年2月5日 하루S2 韩璐（sol3712） 50min舞蹈纯享版"
+      },
+      {
+        "source": "youtube",
+        "vid": "xlGTPUS9tZw",
+        "title": "🤨🤨🤨BJ Dance 2K | ddooyaa | Tujamo, LOTTEN - One Million (Extended Mix)"
+      },
+      {
+        "source": "youtube",
+        "vid": "QLZEBWRi9sk",
+        "title": "🤫BJ Dance | yoon_froggy | Jason & 38SUN - 알려줄게 (feat. 설지안)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y48OsV_xF1k",
+        "title": "bj dance 艺涵/藝涵 250705 格局打开"
+      },
+      {
+        "source": "youtube",
+        "vid": "EFsbBNBDL5o",
+        "title": "지삐💕Jeehyeoun 💕智媛【Up & Down】#KBJ #Korean BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "raVn1ungomw",
+        "title": "Korean bj dance 지삐 jeehyeoun 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "f4wiPWxfoCI",
+        "title": "지삐💕Jeehyeoun 💕智媛【Up & Down】#KBJ #Korean BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "bIYJQWmUz8w",
+        "title": "bj dance 艺涵/藝涵 250705 格局打开"
+      },
+      {
+        "source": "youtube",
+        "vid": "HbJc64o-lfQ",
+        "title": "Korean Dance BJ김빵귤 flower1023 highlights - Ahega😛 -  Slave to the Rave  - B B B 🍑"
+      },
+      {
+        "source": "youtube",
+        "vid": "-RALTnYCPw0",
+        "title": "korean dance flower1023(김빵귤♥)"
+      },
+      {
+        "source": "youtube",
+        "vid": "EQTe51Ur1Sw",
+        "title": "Korean dance short #17 | 김빱귤 (flower1023)"
+      },
+      {
+        "source": "youtube",
+        "vid": "DSvtYd0EavM",
+        "title": "BJ DANCES WITH TEACHER GEORCELLE AND JAJA! 💯🔥"
+      },
+      {
+        "source": "youtube",
+        "vid": "WzV0vbi3eFU",
+        "title": "BJ이지아♡ kbj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "CCAn01XK9cU",
+        "title": "Korean BJ【yoon_froggy】| KBJ Dance - Full Bodied Music"
+      },
+      {
+        "source": "youtube",
+        "vid": "4rweDQB1lXE",
+        "title": "😜BJ Dance | yoon_froggy | JVLA - Such a Whore"
+      },
+      {
+        "source": "youtube",
+        "vid": "iaWps1pYCCU",
+        "title": "[bitberry0314] BJ 빛베리 Korean BJ Dance 4K / Kokain, E:ku etc"
+      },
+      {
+        "source": "youtube",
+        "vid": "w5o7O5AkqC8",
+        "title": "berry0314 - Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "_T22bRTnua8",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #25"
+      },
+      {
+        "source": "youtube",
+        "vid": "RZZnepUM41o",
+        "title": "bj dance 小梦mm 250602 宝藏男孩DJ版"
+      },
+      {
+        "source": "youtube",
+        "vid": "8Y87kAZNZqs",
+        "title": "bj dance 崽崽 240914 Magic"
+      },
+      {
+        "source": "youtube",
+        "vid": "SPgVWVl7A0I",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "6dMPcmhdmow",
+        "title": "bj dance 宝宝星 230618 格局打开"
+      },
+      {
+        "source": "youtube",
+        "vid": "9pJOabUSKmw",
+        "title": "bj dance 崽崽u 250629 Oblivion"
+      },
+      {
+        "source": "youtube",
+        "vid": "CzQg2LQnxPY",
+        "title": "Korean BJ【aesoon_96】KBJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "XWoyjg4SoEI",
+        "title": "[1080p] 애순이 (aesoon 96) - Phút Hơn(제로투)- kr ver  l dance cover"
+      },
+      {
+        "source": "youtube",
+        "vid": "J-bUQfd2ZWg",
+        "title": "[1080p] 애순이 (aesoon 96) - Rider (오토바이댄스)"
+      },
+      {
+        "source": "youtube",
+        "vid": "GIwKFDSLlAU",
+        "title": "KBJ Dance | BJ 소은-askl12349 그릴래영"
+      },
+      {
+        "source": "youtube",
+        "vid": "YmdVOxadOtQ",
+        "title": "SAY SO - Korean BJ's Dance to - Say So (BJ Olivia, Haru & Hwajung)"
+      },
+      {
+        "source": "youtube",
+        "vid": "WM-jLErFqqg",
+        "title": "BJ윤여름、 korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "dD_-QOVJV8A",
+        "title": "#afreecatv #巨乳 #高级福利 #舞蹈 #女主播 #智贤  #wk3220"
+      },
+      {
+        "source": "youtube",
+        "vid": "7sKvNqQ8sHY",
+        "title": "korean bj dance 지삐 jeehyeoun 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "GtqWeciaw5c",
+        "title": "Korean BJ Dance V4 August 2021"
+      },
+      {
+        "source": "youtube",
+        "vid": "z2GS_Thm3ks",
+        "title": "BJ Dance | irissiri129 | Grace feat. G-Eazy - You Don't Own Me"
+      },
+      {
+        "source": "youtube",
+        "vid": "6ysC1G2M_Fs",
+        "title": "Kbj Korean bj o111na dance #kpop #asia  #korean #japan #dance #shortvideo #reels"
+      },
+      {
+        "source": "youtube",
+        "vid": "ReG5mpd0zx0",
+        "title": "O111na-Korean Girl Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "vVBby8924Zc",
+        "title": "yin2618 20231001korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "iblWPr6Ul5k",
+        "title": "😝😝😝BJ Dance | yoon_froggy | Bemax-  Ahegao"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZEVLiOGhugA",
+        "title": "korean bj dance 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "JuRDKN5AIa0",
+        "title": "Korean BJ dance #17 HELLOVENUS 헬로비너스   위글위글 WiggleWiggle"
+      },
+      {
+        "source": "youtube",
+        "vid": "c_4su0R1PJE",
+        "title": "bj cute dance bo beep"
+      },
+      {
+        "source": "youtube",
+        "vid": "w3WOi4UkwOw",
+        "title": "🤩🤩🤩bj dance, 윤 지호,  yoon_froggy, AOA - 짧은 치마 (Miniskirt)"
+      },
+      {
+        "source": "youtube",
+        "vid": "gDVOu_qzpB4",
+        "title": "#korean #bj  #dance #60fps #nowatermark"
+      },
+      {
+        "source": "youtube",
+        "vid": "KccrFKcJzZ8",
+        "title": "Korean BJ Dance JFiary"
+      },
+      {
+        "source": "youtube",
+        "vid": "F-eF65O0VpQ",
+        "title": "bj dance 若琳琳 241102 黑丝一字马 动感光波"
+      },
+      {
+        "source": "youtube",
+        "vid": "pZVv46cmU3Y",
+        "title": "bj dance 夏一晴 250427 摩托摇 (DJ版)"
+      },
+      {
+        "source": "youtube",
+        "vid": "rN9uKfy6Gvc",
+        "title": "BJ Jippi {G지삐♥} ~ 摩托搖 Motorbike Shake dance 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "dEbd8_zMCok",
+        "title": "BJ Jippi {G지삐♥} ~ 摩托搖 Motorbike Shake dance 5"
+      },
+      {
+        "source": "youtube",
+        "vid": "gnpNnsIvpLQ",
+        "title": "BJ이지아 korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "NiKkaYWEr9A",
+        "title": "SOOP Streamer 바비앙 (gmlwl0202) 💥 Rocks the 'Motorcycle Dance - Rabbit Song'! 🐰"
+      },
+      {
+        "source": "youtube",
+        "vid": "APNWxYShz28",
+        "title": "SOOP 바비앙 (gmlwl0202) | Serves Pure Heat with 2 Phut Hon (ZeroTwo Dance) | Must Watch 💥"
+      },
+      {
+        "source": "youtube",
+        "vid": "D95D8JQa2IE",
+        "title": "B.B.B., E: ku | Korean Dance - BJ 바비앙 (gmlwl0202) White top"
+      },
+      {
+        "source": "youtube",
+        "vid": "slUZ0X3h8FA",
+        "title": "Korean bj woohankyung dance kbj #kpop #korean #asia #japan #dance #shorts #asian"
+      },
+      {
+        "source": "youtube",
+        "vid": "f5C6U0kDJKE",
+        "title": "Korea bj dance ♥woohankyung♥"
+      },
+      {
+        "source": "youtube",
+        "vid": "MWBHW2BfTRQ",
+        "title": "BJ 한갱 (woohankyung / hankyung) Dance #1"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y35ICfJykvY",
+        "title": "【Part.19】Korean BJ / 韓国BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "znhojBN2pnw",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "-Q8LI9ceS9E",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "SLDGJ4Gqtoc",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "q03myc49TTk",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "7DHT1OlJISA",
+        "title": "그릴래영 Booty Bounce Extended Mix Dance Cover Korean BJ #Eunyoung1238 #eunyoung"
+      },
+      {
+        "source": "youtube",
+        "vid": "_G9Bj3xBGC8",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "7zXcbAMDIIU",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "mCSILbWIw_k",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "D6vGcQj0ncw",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "IdGDgHeU1_E",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "pjTF1WRv570",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "F2Qa7wG8R5U",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "H7dePhClZ_A",
+        "title": "Kbj Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "nMX7dtPXmzk",
+        "title": "KBJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "HoD36acJwk4",
+        "title": "Hot BJ Dance 🔥  Korean Performance HD 260406"
+      },
+      {
+        "source": "youtube",
+        "vid": "00Ax-5sgK28",
+        "title": "韩国女主播性感舞蹈，开火车呜呜呜"
+      },
+      {
+        "source": "youtube",
+        "vid": "A67QGp5VNAc",
+        "title": "EH은하 DJ Hero Just Blow korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "7O2mULwd_No",
+        "title": "BJ햄찡 [리액션] 댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "GBB2P1Nymr4",
+        "title": "BJ Dance | god_lita(갓리타)"
+      },
+      {
+        "source": "youtube",
+        "vid": "iYp2xCnVnJA",
+        "title": "[BJ햄찡] 귀여운 댄스 & 롤린 댄스 리액션"
+      },
+      {
+        "source": "youtube",
+        "vid": "NqYYC0F93-0",
+        "title": "[BJ햄찡] 벌써12시 댄스 리액션 원본"
+      },
+      {
+        "source": "youtube",
+        "vid": "mi-ISYoXw5U",
+        "title": "[BJ햄찡] 롤린 댄스 리액션"
+      },
+      {
+        "source": "youtube",
+        "vid": "OEDysWLPuzw",
+        "title": "bj바비지니♥️ㅣㄴ템 누드원피스 입고 누드(Nxde)댄스 [22.10.24]"
+      },
+      {
+        "source": "youtube",
+        "vid": "21jhRKyhCWs",
+        "title": "Watch 4K Korean BJ Dance 화정 030b1004 - Bulletproof & Ashes"
+      },
+      {
+        "source": "youtube",
+        "vid": "ulDMpE3yZGc",
+        "title": "KBJ dance --- qkeksms3"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ms_f2YZF5PA",
+        "title": "KBJ HaruS2 2022-11-xx Korean Girl Dance AfreecaTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "A2I4Xr4xYnk",
+        "title": "181107 Never Give Up - Sia | Dance cover by PandaTv SMG慕林"
+      },
+      {
+        "source": "youtube",
+        "vid": "7lfC9urnju0",
+        "title": "181117 Sticky Sticky - HelloVenus | Dance cover by PandaTv 淼淼喵酱"
+      },
+      {
+        "source": "youtube",
+        "vid": "68n7TbzYEO4",
+        "title": "181105 Gentleman - PSY | Dance cover by PandaTv 我们伟大的灵哥"
+      },
+      {
+        "source": "youtube",
+        "vid": "9g96exWl5EQ",
+        "title": "181031 Party Train - Redfoo | Dance cover by PandaTv SMG慕林"
+      },
+      {
+        "source": "youtube",
+        "vid": "gWecIrAmkyw",
+        "title": "181026 Sketch - Hyomin | Dance cover by PandaTv 淼淼喵酱"
+      },
+      {
+        "source": "youtube",
+        "vid": "JgZEsr2JiYk",
+        "title": "181112 Magic - Secret | Dance cover by PandaTv SMG慕林"
+      },
+      {
+        "source": "youtube",
+        "vid": "b37QN6hXpoE",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "swxfY3kk4WE",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "8RT_4xWo4zU",
+        "title": "bj 유히로 댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "Yn1Ga0Y8vjk",
+        "title": "BJ햄찡 댄스 [리액션] \"야시시해~~\""
+      },
+      {
+        "source": "youtube",
+        "vid": "FoLqt5dqaQY",
+        "title": "😎😎😎BJ Dance | god_lita(갓리타) | BRN - 1, 2, 3, 4 (Original Mix)"
+      },
+      {
+        "source": "youtube",
+        "vid": "HdHQabecQyE",
+        "title": "BJ 지삐 korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "1HLbG4DOyaM",
+        "title": "BJ智媛지삐Jeehyeoun JK dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "9VYdM9Myr5U",
+        "title": "BJ효카 댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "93_n4CwQb4Q",
+        "title": "bj 19댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "9-56wSaBgtk",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "lwy5O4Ky9oo",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "wnxchmlGSko",
+        "title": "Korean BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "SlFwneH-d0k",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "-5YO45gK1sM",
+        "title": "bj dance 圣语Abby/聖語Abby 231206 呼麦新改 (DJ版)"
+      },
+      {
+        "source": "youtube",
+        "vid": "GCqEZo1YjBY",
+        "title": "Rollin'(롤린) Dance highlights | Korean BJ  그릴래영 (eunyoung1238)"
+      },
+      {
+        "source": "youtube",
+        "vid": "qkYmrQU5hS0",
+        "title": "AfreecTV主播雷英（雷颖）BJ 그릴래영直播舞蹈剪辑"
+      },
+      {
+        "source": "youtube",
+        "vid": "w3NSedvNv9U",
+        "title": "娜娜나나bj-Dance for three"
+      },
+      {
+        "source": "youtube",
+        "vid": "nHjmS4gwudw",
+        "title": "Korea Evelyn伊芙琳 bj girl live dance Vol.13"
+      },
+      {
+        "source": "youtube",
+        "vid": "tzYJhEzA5eY",
+        "title": "韩国BJ Haru韩璐  | Korean BJ 💖하루S2💖섹시댄스  롤린   Dance🎶 | AfreecaTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "5yy709FMxKI",
+        "title": "BJ새라 #Korea #dance #sooptv #afreecatv #kpop"
+      },
+      {
+        "source": "youtube",
+        "vid": "gdSh_yAmCqE",
+        "title": "Chinese bj dance 178"
+      },
+      {
+        "source": "youtube",
+        "vid": "9-0CfoNRBGs",
+        "title": "Chinese BJ Dance - AI Video 231023"
+      },
+      {
+        "source": "youtube",
+        "vid": "wp0vF-UoUa0",
+        "title": "[4K] BJ Grilleyoung (eunyoung1238) - 2 Phut Hon - Zero Two Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "YD48lRlB9bU",
+        "title": "korean bj dance | hello venus"
+      },
+      {
+        "source": "youtube",
+        "vid": "mgx3GYpswU8",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #37"
+      },
+      {
+        "source": "youtube",
+        "vid": "ibKq9AKtnE0",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #36"
+      },
+      {
+        "source": "youtube",
+        "vid": "kdGvPzTqGxY",
+        "title": "Korean BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "UKMxaHTRr70",
+        "title": "고라니율 golaniyule0  2023 12 15 三種服裝變化 希望大家喜歡🥰🥰歌曲 song   Slave to the Rave korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "gOm1348P7iU",
+        "title": "【热裤互动】拉雅 smmms2002 2025-10-14【完整版可私】#sooplive  #afreecatv #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "ccOxdYnE6_Y",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #38"
+      },
+      {
+        "source": "youtube",
+        "vid": "jEsRV3kTATw",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #28"
+      },
+      {
+        "source": "youtube",
+        "vid": "wAC10SSWvyU",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #25"
+      },
+      {
+        "source": "youtube",
+        "vid": "dJtxkhg1dHs",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #4"
+      },
+      {
+        "source": "youtube",
+        "vid": "px7Kd7z3kbE",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #19"
+      },
+      {
+        "source": "youtube",
+        "vid": "SBjdiwWU5TY",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #43"
+      },
+      {
+        "source": "youtube",
+        "vid": "BdTJn1_ALT8",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #17"
+      },
+      {
+        "source": "youtube",
+        "vid": "trxav2ZAb-Y",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance #34"
+      },
+      {
+        "source": "youtube",
+        "vid": "OXI0qWswKFY",
+        "title": "그릴래영 Terminal Rangers Dance Cover Korean BJ Eunyoung1238"
+      },
+      {
+        "source": "youtube",
+        "vid": "ptoYNka6Lpc",
+        "title": "AfreecaTV 그릴래영 (eunyoung1238) Livestream - E:ku Dance Cover"
+      },
+      {
+        "source": "youtube",
+        "vid": "0rOA4e2PXzE",
+        "title": "Korean BJ Dance white or red? part-1 #korean #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "H8ITkNs-5RI",
+        "title": "Afreeca TV BJ:（@moonwol0614）｜Dance#52"
+      },
+      {
+        "source": "youtube",
+        "vid": "BXUxdwiT7fc",
+        "title": "bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "vLwrYCuu5Kg",
+        "title": "Chinese BJ Dance Eva雪兔酱 2019 08 18 00 24 52 170"
+      },
+      {
+        "source": "youtube",
+        "vid": "LGWWSRtfl3E",
+        "title": "Chinese BJ Dance Eva雪兔酱 2019 08 19 00 17 59 043"
+      },
+      {
+        "source": "youtube",
+        "vid": "8m6bmTo12-g",
+        "title": "Chinese BJ Dance Eva雪兔酱 2019 08 18 00 20 23 294"
+      },
+      {
+        "source": "youtube",
+        "vid": "JDxcOqiqTqg",
+        "title": "bj dance Minana呀/米娜 250827 巨乳 Gentleman"
+      },
+      {
+        "source": "youtube",
+        "vid": "-mfW8mYdCRE",
+        "title": "Korean BJ dance #29 NS Yoon G NS 윤지   Yasisi 야시시"
+      },
+      {
+        "source": "youtube",
+        "vid": "lEUZMleBYRs",
+        "title": "bj dance 小美佳 250916 油胸 大威天龙"
+      },
+      {
+        "source": "youtube",
+        "vid": "D1agC0sdnl8",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "g2tYmuLNHJ4",
+        "title": "【主播 跳舞】korea bj dance which one is the hottest？"
+      },
+      {
+        "source": "youtube",
+        "vid": "54dU3tk88xc",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #31"
+      },
+      {
+        "source": "youtube",
+        "vid": "fIj5_zCK2vQ",
+        "title": "KOREAN BJ DANCE #2 Party Train + Come Back Down + Anaconda + Just Blow"
+      },
+      {
+        "source": "youtube",
+        "vid": "FjpVwKG9PSY",
+        "title": "Afreeca TV  BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "4gBsb1xJxLA",
+        "title": "KBJ Dance #KBJ #Dance #여캠 #BJ"
+      },
+      {
+        "source": "youtube",
+        "vid": "bISiDYju6jU",
+        "title": "KBJ Dance #KBJ #Dance #여캠 #BJ"
+      },
+      {
+        "source": "youtube",
+        "vid": "DgyHgRbcsq0",
+        "title": "Chinese bj dance 125"
+      },
+      {
+        "source": "youtube",
+        "vid": "JYi5MVEv3Fk",
+        "title": "bj dance Minana呀/米娜 250419 巨乳 Whiplash"
+      },
+      {
+        "source": "youtube",
+        "vid": "qv0NxUSvwwk",
+        "title": "BJ Ahrum {아름e} ~ Dillon Francis Bun Up The Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "KDZ_7C5kOAs",
+        "title": "DJ dance afreeca TV 🔥🔥🔥🔥🔥"
+      },
+      {
+        "source": "youtube",
+        "vid": "jEM4mX-UIkA",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "fkA6AbdXDbE",
+        "title": "Korean BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "XmrOJ6VQKt8",
+        "title": "the beautiful BJ dance,Chinese BJ HYTV Anchor@盛鸽有鱼er   custom made dance 13"
+      },
+      {
+        "source": "youtube",
+        "vid": "bNj8ZL_KEdY",
+        "title": "the beautiful BJ dance,Chinese BJ HYTV Anchor@盛鸽有鱼er   custom made dance 7"
+      },
+      {
+        "source": "youtube",
+        "vid": "tGvGgIIBCBc",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #1"
+      },
+      {
+        "source": "youtube",
+        "vid": "be0P5f_wnGQ",
+        "title": "the beautiful BJ dance,Chinese BJ HYTV Anchor@盛鸽有鱼er   custom made dance 17"
+      },
+      {
+        "source": "youtube",
+        "vid": "54rrTI0LvG8",
+        "title": "🤗😮🤗BJ Dance | irissiri129 | Ji Yeon - 1분 1초"
+      },
+      {
+        "source": "youtube",
+        "vid": "lLexhXtuaUM",
+        "title": "지삐💕Jeehyeoun 💕智媛【Up & Down, RAIDER】4K #KBJ #Korean BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "sfN-_arwnxg",
+        "title": "지삐💕Jeehyeoun 💕智媛【Poison】4K #KBJ #Korean BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "2S53Xc1qd9k",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "yBzawrQMo2Q",
+        "title": "kbj2 rud9281 2025/07/05  #pandalive   #korean   #dance   #pandaclass  #jcrew  #mscrewpodcast"
+      },
+      {
+        "source": "youtube",
+        "vid": "nPstXB7cFyA",
+        "title": "Korean BJ dance #60 Miniskirt + Change + Dr Feel Good"
+      },
+      {
+        "source": "youtube",
+        "vid": "98YOTc3dfUU",
+        "title": "bj dance 若琳琳 250914 Acid Rangers"
+      },
+      {
+        "source": "youtube",
+        "vid": "01kJBALAlGo",
+        "title": "너무 화려해? | OOTD | SPECIAL BROADCAST | KOREAN BJ | DANCE"
+      },
+      {
+        "source": "youtube",
+        "vid": "0vgoGKlfARo",
+        "title": "Korean BJ Dance hanny27 로즈쨈 玫瑰酱 | AfreecaTV kbj | 韩国女主播hanny27性感抖奶舞 ｜2024"
+      },
+      {
+        "source": "youtube",
+        "vid": "-_OUxq6k-8M",
+        "title": "Korean BJ Dance hanny27 로즈쨈 玫瑰酱 | AfreecaTV kbj | 韩国女主播hanny27性感抖奶舞 ｜2024 -4"
+      },
+      {
+        "source": "youtube",
+        "vid": "2EDbS14l_ak",
+        "title": "KBJ｜Korean BJ Dance hanny27 로즈쨈 玫瑰酱 | AfreecaTV kbj | 韩国女主播hanny27"
+      },
+      {
+        "source": "youtube",
+        "vid": "dfite4p7DyA",
+        "title": "Korean BJ Dance | AfreecaTV hanny27  로즈쨈 玫瑰酱 大摆锤 韩国女主播"
+      },
+      {
+        "source": "youtube",
+        "vid": "WLjfQR0KCoY",
+        "title": "KBJ Korean BJ Dance hanny27 로즈쨈 玫瑰酱 | AfreecaTV pandaTV｜抖音 douyin 网易cc"
+      },
+      {
+        "source": "youtube",
+        "vid": "pAVXuQAikZA",
+        "title": "KBJ Korean BJ Dance hanny27 로즈쨈 玫瑰酱 | AfreecaTV pandaTV｜抖音 douyin 网易cc"
+      },
+      {
+        "source": "youtube",
+        "vid": "7c_Nhkl99xw",
+        "title": "Korean BJ dance #58 come closer"
+      },
+      {
+        "source": "youtube",
+        "vid": "8zFKeajI7Dc",
+        "title": "BJ Nana {BJ나나♡} ~ 摩托搖 Motorbike Shake dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "bJCzVgHDnkI",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #1"
+      },
+      {
+        "source": "youtube",
+        "vid": "gILiC_f8DD0",
+        "title": "afreeca dance 韩国美女跳舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "mv4uPjt1Zks",
+        "title": "[AfreecaTV] [하루S2/sol3712] - 오토바이댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "FScNW1LNH50",
+        "title": "[AfreecaTV] [하루S2/sol3712] - 오토바이댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ztg1KuI0b5A",
+        "title": "[AfreecaTV] [하루S2/sol3712] - 오토바이댄스"
+      },
+      {
+        "source": "youtube",
+        "vid": "WPaEaTgjhfk",
+        "title": "bj dance 徐宅宅  250611 Whiplash"
+      },
+      {
+        "source": "youtube",
+        "vid": "8Pavo0qAEww",
+        "title": "BJ김빵귤舞蹈  Afreecatv: flower1023 Gucci Boy | EXID up down | T-ara"
+      },
+      {
+        "source": "youtube",
+        "vid": "PkefQZSijEY",
+        "title": "BJ김빵귤 | dance  Afreeca tv |  flower1023 | Gucci Boy | EXID | up down | T-ara"
+      },
+      {
+        "source": "youtube",
+        "vid": "s9van3BRBDk",
+        "title": "Chinese bj dance 121"
+      },
+      {
+        "source": "youtube",
+        "vid": "_Uu-_IJlWdw",
+        "title": "Korean bj dance jjieun 01"
+      },
+      {
+        "source": "youtube",
+        "vid": "mmgQm0vq_G8",
+        "title": "韓國實況主 겨우디 摩托搖 Korea Bj dance(Ma Baby바비문)"
+      },
+      {
+        "source": "youtube",
+        "vid": "-y-x0f5qTWs",
+        "title": "Chinese BJ Dance Eva 雪兔酱 2019 10 10 23 33 03 614"
+      },
+      {
+        "source": "youtube",
+        "vid": "ANEj4sY7njQ",
+        "title": "Best BJ Dance - EDM Hot BJ Dance #26"
+      },
+      {
+        "source": "youtube",
+        "vid": "7mQtSHeaWEc",
+        "title": "berry3014 dance afreeca 4"
+      },
+      {
+        "source": "youtube",
+        "vid": "hS4HoFuMn1E",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "VRx3vgWdKzk",
+        "title": "KBJ Dance | BJ 소은-askl12349 그릴래영"
+      },
+      {
+        "source": "youtube",
+        "vid": "L1g5Aur7YoY",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance #28"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ob4jBKbrp_c",
+        "title": "afreeca韩国女主播金高恩直播间录制舞蹈4 舞蹈视频 搜狐视频   Google Chrome 2022 07 02 00 46 19"
+      },
+      {
+        "source": "youtube",
+        "vid": "x-WKq-5kju0",
+        "title": "korean bj dance #2"
+      },
+      {
+        "source": "youtube",
+        "vid": "hlh9PvsSYzs",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "RLsoqBmY4rA",
+        "title": "New korean bj dance video. #bjnari #koreanbjdance #bjdance #koreanbj"
+      },
+      {
+        "source": "youtube",
+        "vid": "Q1_5WLk38mk",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "OA80bL54X_4",
+        "title": "BJ Jippi {G지삐♥} ~ 摩托搖 Motorbike Shake dance 7"
+      },
+      {
+        "source": "youtube",
+        "vid": "G5DHEQHYzSM",
+        "title": "New Korean bj dance video. #koreanbj #koreanbjdance #bjdance #bjnari"
+      },
+      {
+        "source": "youtube",
+        "vid": "f-l6rymQM4k",
+        "title": "New korean bj dance video. #bjnari #koreanbjdance #koreanbj #bjdance"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZOJEDe10Cus",
+        "title": "korean bj dance5 6233334913412632236"
+      },
+      {
+        "source": "youtube",
+        "vid": "WSwcmeIzbdc",
+        "title": "zkzk9885 20230929 Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "PilYIxWiguY",
+        "title": "bj dance 南妹儿 251217 Go Down Deh"
+      },
+      {
+        "source": "youtube",
+        "vid": "jAKD0-PaJDY",
+        "title": "Girl xinh bigo BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "h-QqCSrPYH8",
+        "title": "Asian dance cover🔥 BJ 고라니율 (golaniyule0)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Vx8tCwUfMTQ",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "_fRmAdr5r_U",
+        "title": "Korean Streamer 바비앙 (gmlwl0202) Dances to 'SHAKE IT' 💃 | Viral Performance 💥"
+      },
+      {
+        "source": "youtube",
+        "vid": "MXkr9eHJieI",
+        "title": "BJ바비앙 (gmlwl0202) - Aalow Aalow - Korea BJ dance afreecatv"
+      },
+      {
+        "source": "youtube",
+        "vid": "lij9lsQGvX8",
+        "title": "지하철을 타고 (Take the Subway) 🚈 | Afreecatv 바비앙 (gmlwl0202) Dance Highlights"
+      },
+      {
+        "source": "youtube",
+        "vid": "5on8j8QKlZU",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "ETVJWVizdco",
+        "title": "korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "laTvovdQYSc",
+        "title": "Korean BJ Dance - BJ Han Jina ( BJ 한지나 ) | BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "7oyMXVL2-ug",
+        "title": "Korean Bj 하루S2 Broke Dress Dance VOD Cut 2021.10.14"
+      },
+      {
+        "source": "youtube",
+        "vid": "UXJoMaeBhmo",
+        "title": "Hot Korean Girl Dancing"
+      },
+      {
+        "source": "youtube",
+        "vid": "2NqYYrnUEdE",
+        "title": "BJ Park Ga Rin on Panda.tv"
+      },
+      {
+        "source": "youtube",
+        "vid": "cgN2ztBM654",
+        "title": "bj goeun pandatv 2201276"
+      },
+      {
+        "source": "youtube",
+        "vid": "DRsixWMf0XI",
+        "title": "AfreecaTV KBJ 유별♥ | @pofo40"
+      },
+      {
+        "source": "youtube",
+        "vid": "GDs6DWzM95I",
+        "title": "Cute Korean Girl Streamer Dancing"
+      },
+      {
+        "source": "youtube",
+        "vid": "9BZScHotooM",
+        "title": "아프리카TV BJ SUMMER FESTIVAL!!"
+      },
+      {
+        "source": "youtube",
+        "vid": "QazNr4Z__YE",
+        "title": "22122021 BJ 하루S2 (Haru S2) - 제로투 Zero Two"
+      },
+      {
+        "source": "youtube",
+        "vid": "lJKnj5DsN9I",
+        "title": "韩国BJ骚舞摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "JWD7qr8pG_U",
+        "title": "KBJ Live Eli05021212 1 2026 (31)"
+      },
+      {
+        "source": "youtube",
+        "vid": "ATgcO5zAgCo",
+        "title": "KBJ Live Eli05021212 1 2026 (41)"
+      },
+      {
+        "source": "youtube",
+        "vid": "_6dbLh95Hug",
+        "title": "🍑【auddk_77】一起跟著深蹲 !"
+      },
+      {
+        "source": "youtube",
+        "vid": "8PIp1rXNchI",
+        "title": "KBJ Auddk_77"
+      },
+      {
+        "source": "youtube",
+        "vid": "SLyR7197huY",
+        "title": "명아츄(auddk_77) - Like U [2025.11.06]"
+      },
+      {
+        "source": "youtube",
+        "vid": "66uo-S7QFLM",
+        "title": "아프리카 여캠 제로투❣"
+      },
+      {
+        "source": "youtube",
+        "vid": "cvuUxb541O0",
+        "title": "KBJ 러아 (smmms2002) 🎈 B.B.B - Leellamarz & TOIL [4K60 ENHANCED]"
+      },
+      {
+        "source": "youtube",
+        "vid": "Se4LbMsCN_Q",
+        "title": "고라니율(golaniyule0) 뜨거운 경찰"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ted2MjBEr3Y",
+        "title": "BJ 러아 (smmms2002) - Just Blow [1080p HD]"
+      },
+      {
+        "source": "youtube",
+        "vid": "K-5gIX15t5I",
+        "title": "smmms2002 也太香2"
+      },
+      {
+        "source": "youtube",
+        "vid": "dVvtJ_QHtvo",
+        "title": "🍑💃【auddk_77】這隻性感小野貓, 那線條, 阿嘶~~"
+      },
+      {
+        "source": "youtube",
+        "vid": "lkmyCAVDA3k",
+        "title": "smmms2002 摩托搖 好白好嫩"
+      },
+      {
+        "source": "youtube",
+        "vid": "FvcT2ih0Yt0",
+        "title": "아프리카 여캠 도아에게 k-pop 걸그룹이 인사를??!"
+      },
+      {
+        "source": "youtube",
+        "vid": "EAuDgPo1xhg",
+        "title": "아프리카 KBJ 여캠 국룰 리액션 모또하야쿠"
+      },
+      {
+        "source": "youtube",
+        "vid": "4hseVgNfBlk",
+        "title": "bks1004 02 11 2024  20 28 1 摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "nD2lwu9U9A4",
+        "title": "BJ YoonSummer {BJ윤여름、} ~ Cardi B I Like It + bomb a drop 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "VMQ784ctrT0",
+        "title": "【고라니율-golaniyule0】我真的是很色ㄟ😍"
+      },
+      {
+        "source": "youtube",
+        "vid": "s9IcpMEq2-o",
+        "title": "BJ햄찡 (gusdk2362) - Anaconda"
+      },
+      {
+        "source": "youtube",
+        "vid": "7O70TuFKMe4",
+        "title": "smmms2002 雷亚 20251118 摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "0e12OjnClcw",
+        "title": "Mooyoo ครอฟเฟิลเจ้าดังจากนครปฐม มาเปิดที่กทม.แล้วรสชาติอร่อยเหมือนกันเป๊ะ 😋🥐💖 #ครอฟเฟิล #croffle"
+      },
+      {
+        "source": "youtube",
+        "vid": "P-kfij_rdqU",
+        "title": "NUNA｜姊語 第三場不是加場，是元・Miu・Mooyoo距離最近的一場"
+      },
+      {
+        "source": "youtube",
+        "vid": "BhNN7UWHRzk",
+        "title": "dlswldus107"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y_C16rIznsI",
+        "title": "Do you want  watch me BJ 햄찡 (gusdk2362) 23624"
+      },
+      {
+        "source": "youtube",
+        "vid": "qi2JlHY5NLQ",
+        "title": "BJ햄찡(gusdk2362) 18724"
+      },
+      {
+        "source": "youtube",
+        "vid": "wKOA2Xrj7Lk",
+        "title": "BJ겨울@rlrlvkvk123BJ WinterBJ 冬天From 아프리카TVAfreecaTV♥"
+      },
+      {
+        "source": "youtube",
+        "vid": "_U5pHcKDPF0",
+        "title": "BJ겨울@rlrlvkvk123BJ WinterBJ 冬天From 아프리카TVAfreecaTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "tf-isUBVHOg",
+        "title": "直播 alswl2208 295769913 서은하♡ 20260722175815 00 23 13 511 00 25 23 130"
+      },
+      {
+        "source": "youtube",
+        "vid": "DTSh1-SyVSY",
+        "title": "韩国女主播 Korea BJ sooplive dlsgk1763 2026 05 29 211548 seg3"
+      },
+      {
+        "source": "youtube",
+        "vid": "VH6qmZEZgIg",
+        "title": "韩国女主播 Korea BJ sooplive dlsgk1763 2026 04 17 205005 seg2"
+      },
+      {
+        "source": "youtube",
+        "vid": "SjfVrRWXyns",
+        "title": "AfreecaTV KBJ 도라미♥ | @navi04"
+      },
+      {
+        "source": "youtube",
+        "vid": "I1w4hOmoj_I",
+        "title": "AfreecaTV KBJ 도라미♥ | @navi04"
+      },
+      {
+        "source": "youtube",
+        "vid": "8i5qcNsqnd8",
+        "title": "KBJ sunaang"
+      },
+      {
+        "source": "youtube",
+        "vid": "1Ps1yxs5u08",
+        "title": "서하빈♡（lindao3o）251231-terminal"
+      },
+      {
+        "source": "youtube",
+        "vid": "DHRxnsWJ3CY",
+        "title": "BJ 깅예솔(yunhee1222)🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "_WwsK9is30k",
+        "title": "Welcome to patreon Korean bj fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "75qfQoocLwE",
+        "title": "BJ 깅예솔(yunhee1222)🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "Q-oRAvHAtsw",
+        "title": "yunhee1222 깅예솔 20241003000142 01 31 52 503 01 34 27 482 seg3"
+      },
+      {
+        "source": "youtube",
+        "vid": "rlaWfFQQsCQ",
+        "title": "B.B.B - BJ 햄찡 (gusdk2362)"
+      },
+      {
+        "source": "youtube",
+        "vid": "F4eOnC1faZ4",
+        "title": "韩国主播dbzala 旗袍叉会不会太高"
+      },
+      {
+        "source": "youtube",
+        "vid": "0VJzXuGZxF0",
+        "title": "🏀🍑💃【auddk_77】這隻貓, 我先抱回家了"
+      },
+      {
+        "source": "youtube",
+        "vid": "JAAXwlbDSnM",
+        "title": "【4K60FPS】BJ gpwl4204 혜지♥️ | I've never wanted to be a chain so much | 我从来没有这么渴望成一根链子"
+      },
+      {
+        "source": "youtube",
+        "vid": "RxlgSqbfotM",
+        "title": "Gpwl4204"
+      },
+      {
+        "source": "youtube",
+        "vid": "d887vmehKsQ",
+        "title": "Gpwl4204"
+      },
+      {
+        "source": "youtube",
+        "vid": "ekxS4rCUyj4",
+        "title": "Gpwl4204"
+      },
+      {
+        "source": "youtube",
+        "vid": "P9gs3B9tjfU",
+        "title": "핑텐♥(pinktension) 24724"
+      },
+      {
+        "source": "youtube",
+        "vid": "v_0z5NlKXLw",
+        "title": "1004ysus 2024/03/23"
+      },
+      {
+        "source": "youtube",
+        "vid": "XxVHeyq4GQ8",
+        "title": "韩国女主播 Korea BJ sooplive dearhal 2026 04 20 201719 seg2"
+      },
+      {
+        "source": "youtube",
+        "vid": "03yh6Ekz2bM",
+        "title": "AfreecaTV KBJ 로즈쨈♡ | @hanny27"
+      },
+      {
+        "source": "youtube",
+        "vid": "U2qkwO5T36E",
+        "title": "HANNY & FRIENDS BY, HANNY27 || Geometry dash 2.205"
+      },
+      {
+        "source": "youtube",
+        "vid": "fIX6HQl-lOw",
+        "title": "daniwell level!! // Nyanco - Hanny27"
+      },
+      {
+        "source": "youtube",
+        "vid": "UJtwwd6VJqg",
+        "title": "HANNY27 BY HANNY27 WIP NO. 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "41dMJWqGKxY",
+        "title": "berry0314 - RAIDER Epiik, DJ RR, SIXTHEMA"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ot77kRhCCLQ",
+        "title": "【KBJ】 gmlsk7541  BJ히또 20240404  BGM：E:ku   TG交流群@Dawang_K"
+      },
+      {
+        "source": "youtube",
+        "vid": "0x7bMhHm3oU",
+        "title": "【KBJ】 gmlsk7541  BJ히또 20240404  BGM：Ahegao&Hold Up   TG交流群@Dawang_K"
+      },
+      {
+        "source": "youtube",
+        "vid": "0BtSd4uEpZY",
+        "title": "[1440p 60fps] sol3712 하루S2 Push Up (Remix)"
+      },
+      {
+        "source": "youtube",
+        "vid": "f_S7my53HzU",
+        "title": "김빵귤(flower1023) - 코카인(kokain 2021)"
+      },
+      {
+        "source": "youtube",
+        "vid": "0oXWqb63ZAQ",
+        "title": "橘子 flower1023 (1) 175G 纯舞 2022-2024 合集"
+      },
+      {
+        "source": "youtube",
+        "vid": "uAPQE9cVQFU",
+        "title": "金邦橘 flower1023 混剪 Calavera 1080p 60fps"
+      },
+      {
+        "source": "youtube",
+        "vid": "sYZz7zn2Hqk",
+        "title": "寸止挑战 Flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "59UWZaMwN24",
+        "title": "BJ김빵귤 flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "TMY_Da_wGUA",
+        "title": "BJ  #徐夕 #채시아 #namuh0926"
+      },
+      {
+        "source": "youtube",
+        "vid": "8QeESo3T-YI",
+        "title": "세계__ world1104 25102024"
+      },
+      {
+        "source": "youtube",
+        "vid": "W1xzV9dO6JM",
+        "title": "Berry0314 (beatberry_314) tells what happened [Full Announcement]"
+      },
+      {
+        "source": "youtube",
+        "vid": "6J815yIGlW4",
+        "title": "【KBJ】 kkok7816  미디♡ 20240419  BGM：오빠달려붕붕  TG交流群@Dawang_K"
+      },
+      {
+        "source": "youtube",
+        "vid": "yujY_lti35k",
+        "title": "【KBJ】 olison  하냥이♥ 20240410  BGM：Be Your Cat   TG交流群@Dawang_K"
+      },
+      {
+        "source": "youtube",
+        "vid": "l6kRWwDAyZI",
+        "title": "애순이  (aesoon_96) - 459"
+      },
+      {
+        "source": "youtube",
+        "vid": "J3kP5nIk4vo",
+        "title": "aesoon_96 christmas stream 25122024"
+      },
+      {
+        "source": "youtube",
+        "vid": "o1QgrNSrZ9o",
+        "title": "애순이  (aesoon_96) - 309"
+      },
+      {
+        "source": "youtube",
+        "vid": "QNxvTc6_hSo",
+        "title": "241024 aesoon_96"
+      },
+      {
+        "source": "youtube",
+        "vid": "fG6Hf3XG7AI",
+        "title": "twitch  aesoon96"
+      },
+      {
+        "source": "youtube",
+        "vid": "NZV0GpRqUY8",
+        "title": "애순이 Aesoon_96 170823 part2"
+      },
+      {
+        "source": "youtube",
+        "vid": "Uqyx99m6Lxc",
+        "title": "[aesoon_96 (애순이)] 2023/10/08 19:02:51 Part2"
+      },
+      {
+        "source": "youtube",
+        "vid": "eQSZvGvcctk",
+        "title": "韩国女主播 Korea BJ uheeeee 2025 08 07 171344 seg3"
+      },
+      {
+        "source": "youtube",
+        "vid": "INBV2nwkRLg",
+        "title": "韩国女主播 Korea BJ uheeeee 2025 08 06 171135 seg3"
+      },
+      {
+        "source": "youtube",
+        "vid": "oTsqyLlLkWQ",
+        "title": "BJ 지현잉 (wk3220) - RAIDER (Original Mix) (4K enhanced)"
+      },
+      {
+        "source": "youtube",
+        "vid": "z5sd2AV-MbI",
+        "title": "✖️超巨乳✖️#大奶牛 #智贤 #지현잉  #wk3220"
+      },
+      {
+        "source": "youtube",
+        "vid": "xY8boWD-E_8",
+        "title": "【8K超巨乳】 #大奶牛 #智贤 #지현잉  #wk3220"
+      },
+      {
+        "source": "youtube",
+        "vid": "zmguJ4urh9A",
+        "title": "wk3220智妍 精壶kokain"
+      },
+      {
+        "source": "youtube",
+        "vid": "wOaYkWwdJKg",
+        "title": "✖️R1超巨乳✖️ #大奶牛 #智贤 #지현잉  #wk3220"
+      },
+      {
+        "source": "youtube",
+        "vid": "CIMyhdqqKII",
+        "title": "정서이_ seoi1016 12.12.24"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ig83Oc_cI6A",
+        "title": "정서이  seoi1016 Dacne   (2026/08/02)"
+      },
+      {
+        "source": "youtube",
+        "vid": "GGJo6xEQ7XM",
+        "title": "🍒 180901 BJ쏘님 Ssonim 尹素婉 - Lip & Hip Up & Down"
+      },
+      {
+        "source": "youtube",
+        "vid": "4LrCbQor6Zg",
+        "title": "BJ 바비앙-♥(babbyang)gmlwl0202  🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "MVC9vUJQphw",
+        "title": "BJ 바비앙-♥(babbyang)gmlwl0202  🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "B_79UmQOPxg",
+        "title": "BJ 바비앙-♥(babbyang)gmlwl0202  🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "z861HIJP7oQ",
+        "title": "1080p30 BJ 바비앙-♥ gmlwl0202 - Compilation Part 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "Gu8DBZNcri4",
+        "title": "BJ 바비앙-♥(babbyang)gmlwl0202  🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "RbBcSHq8dcM",
+        "title": "gmlwl0202 摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "WH4bH7BSTHo",
+        "title": "‍【woohankyung】完整版大尺度，频道【"
+      },
+      {
+        "source": "youtube",
+        "vid": "XahEnuThnks",
+        "title": "WOOHANKYUNG\\RUD9281 2022-2025/9月 最新合集"
+      },
+      {
+        "source": "youtube",
+        "vid": "r8kMsMcpt0M",
+        "title": "🍒 170826 BJ쏘님 Ssonim 尹素婉 - Badkiz 배드키즈 이리로 [18+]"
+      },
+      {
+        "source": "youtube",
+        "vid": "eHotv0_FiNg",
+        "title": "🍒 190127 BJ쏘님 Ssonim 尹素婉 - Up & Down [18+]"
+      },
+      {
+        "source": "youtube",
+        "vid": "tQDrwHIuLBQ",
+        "title": "KBJ | Kokain 2021"
+      },
+      {
+        "source": "youtube",
+        "vid": "Kf1JyCker48",
+        "title": "KBJ | Wiggle Wiggle"
+      },
+      {
+        "source": "youtube",
+        "vid": "WHb_6UX-ji8",
+        "title": "KBJ | BJ Reaction"
+      },
+      {
+        "source": "youtube",
+        "vid": "o8drmjDKljc",
+        "title": "KBJ | BJ Reaction"
+      },
+      {
+        "source": "youtube",
+        "vid": "0IsIdR4GT6I",
+        "title": "🍒 200118 BJ겨울 Gyeoul 冬天 Winter Chocolate Cream"
+      },
+      {
+        "source": "youtube",
+        "vid": "xTi4q_LInHw",
+        "title": "아프리카 TV BJ쏘 헬로비너스   위글위글"
+      },
+      {
+        "source": "youtube",
+        "vid": "AB46NUL15mw",
+        "title": "[여캠 하이레그]꽃사슴 제로투&롤린&보름달"
+      },
+      {
+        "source": "youtube",
+        "vid": "cH-P3adTq2g",
+        "title": "BJ서아 韩国女主播徐雅  KoreanBJ"
+      },
+      {
+        "source": "youtube",
+        "vid": "NbJ0I0Jfu1Y",
+        "title": "BJ尤妮娜231021"
+      },
+      {
+        "source": "youtube",
+        "vid": "c5QboTDfMzg",
+        "title": "BJ黑珍231109 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "mN1pbMzNYbQ",
+        "title": "🍒 190111 BJ아리샤 Alisya - Ma Babe"
+      },
+      {
+        "source": "youtube",
+        "vid": "AqoEArnY1po",
+        "title": "19 BJ  阿丽莎骑马摇抖奶"
+      },
+      {
+        "source": "youtube",
+        "vid": "1Ldu0Axa1Gs",
+        "title": "afreecaTV BJ아리샤 阿丽莎"
+      },
+      {
+        "source": "youtube",
+        "vid": "6xX9bYeMhfE",
+        "title": "BJ冬天"
+      },
+      {
+        "source": "youtube",
+        "vid": "ctGmRbdXTDY",
+        "title": "BJ冬天"
+      },
+      {
+        "source": "youtube",
+        "vid": "fT-bo41LMds",
+        "title": "BJ冬天  抖抖抖"
+      },
+      {
+        "source": "youtube",
+        "vid": "YJ1gZEzhpVQ",
+        "title": "韩国BJ 冬天"
+      },
+      {
+        "source": "youtube",
+        "vid": "kGAi1VCk3_o",
+        "title": "韩国BJ 冬天"
+      },
+      {
+        "source": "youtube",
+        "vid": "SHdaHWvXdCU",
+        "title": "冬天（BJ winter)"
+      },
+      {
+        "source": "youtube",
+        "vid": "TTvdVa3nuvg",
+        "title": "BJ冬天   Red temptation"
+      },
+      {
+        "source": "youtube",
+        "vid": "HgZyfLggZlo",
+        "title": "优尚舞姿夏夏"
+      },
+      {
+        "source": "youtube",
+        "vid": "kdrLGx1izlc",
+        "title": "🍒 190501 BJ안젤라 Angela 趙世熙 - Lip & Hip"
+      },
+      {
+        "source": "youtube",
+        "vid": "K9048MRJcbo",
+        "title": "BJ娜拉"
+      },
+      {
+        "source": "youtube",
+        "vid": "pelQPLqB61I",
+        "title": "jinricp 第二季 S2 第一期 韩宝贝 진리컴퍼니 안녕난예서 裸舞表演 4月29日"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y16qgK-1cPY",
+        "title": "BJ햄찡"
+      },
+      {
+        "source": "youtube",
+        "vid": "pp3Tuz5ZGdU",
+        "title": "网易cc 奶尤 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "xWXshwMVxvA",
+        "title": "小韩妮 哈喽摩托"
+      },
+      {
+        "source": "youtube",
+        "vid": "pMF4lADDFo4",
+        "title": "妮妮宝 摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "wvfuKTl6X0w",
+        "title": "小韩妮 大摆锤"
+      },
+      {
+        "source": "youtube",
+        "vid": "NZXxBMcIj2g",
+        "title": "kbj 摩托摇 #Short"
+      },
+      {
+        "source": "youtube",
+        "vid": "xKad4czQKn4",
+        "title": "BJ쏘님 Korea Ssonim Afreecatv 尹素婉 自制修复 精选合集 2015(1)"
+      },
+      {
+        "source": "youtube",
+        "vid": "7yl0osQtEt0",
+        "title": "🍒 190730 BJ소은 Soeun 朴素恩 - Heart Attack"
+      },
+      {
+        "source": "youtube",
+        "vid": "iQCNUWuO9Nk",
+        "title": "BJ쏘님 Korea Ssonim Afreecatv/SOOP 尹素婉 2025-1-18 精华版 有跳舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "sKPkRmS8hYA",
+        "title": "BJ韩璐"
+      },
+      {
+        "source": "youtube",
+        "vid": "NOf_YVKuBJg",
+        "title": "BJ 韩璐 하루S2 ONE"
+      },
+      {
+        "source": "youtube",
+        "vid": "xdCXqmRUbdA",
+        "title": "BJ韩璐 Hip skirt"
+      },
+      {
+        "source": "youtube",
+        "vid": "McnOXHv0Rms",
+        "title": "虎牙大鱼金米米"
+      },
+      {
+        "source": "youtube",
+        "vid": "BWjeYO92-OE",
+        "title": "BJ쏘님 Korea Ssonim Afreecatv 尹素婉 聚焦 胸部 特写"
+      },
+      {
+        "source": "youtube",
+        "vid": "IefIgxOgUt8",
+        "title": "BJ쏘님 Korea Ssonim Afreecatv 尹素婉 调色版 粉色睡衣 Full On https://space.bilibili.com/3493263937899004"
+      },
+      {
+        "source": "youtube",
+        "vid": "3UXMQEM7Prs",
+        "title": "VW Touran 2, BJ2019 – App-Connect activation - vključitev App-Connect povezave"
+      },
+      {
+        "source": "youtube",
+        "vid": "jdSCtFohRAc",
+        "title": "BJ智媛지삐Jeehyeoun Bounce"
+      },
+      {
+        "source": "youtube",
+        "vid": "lLHDGMaJI_k",
+        "title": "Afreeca Freecs Kiin Montage"
+      },
+      {
+        "source": "youtube",
+        "vid": "RQJ3Idu5Lss",
+        "title": "150723 Afreeca TV Hello Venus UP E01"
+      },
+      {
+        "source": "youtube",
+        "vid": "-TWkFVFYhkY",
+        "title": "Afreeca The Future | Official Visualizer"
+      },
+      {
+        "source": "youtube",
+        "vid": "WlKMYdkoIhU",
+        "title": "[리니지m/Afreeca]19.11.12 AfreecaTv Full Version (Feat.음소거)"
+      },
+      {
+        "source": "youtube",
+        "vid": "wj_d60uPUm4",
+        "title": "Afreeca's Exhaust Guide!"
+      },
+      {
+        "source": "youtube",
+        "vid": "Zl6g6wgqCqM",
+        "title": "afreecatv bj이슬이 211104 01"
+      },
+      {
+        "source": "youtube",
+        "vid": "BYkok90xppU",
+        "title": "Afreeca Duos - $10,000 AOE IV 2v2 Event! Chung kết"
+      },
+      {
+        "source": "youtube",
+        "vid": "qarhCrgeovs",
+        "title": "afreeca 娛樂室 S2-EP09"
+      },
+      {
+        "source": "youtube",
+        "vid": "iI3cLhEGUcE",
+        "title": "AfreecaTV KBJ 백하♥ | @mj0128"
+      },
+      {
+        "source": "youtube",
+        "vid": "pxhpGmxFU34",
+        "title": "두둠칫 두둠칫 춤신춤왕 드레드🕺｜AF Dread&Spirit&Jelly｜Afreeca Freecs Stream Highlights"
+      },
+      {
+        "source": "youtube",
+        "vid": "t36CGttYFLw",
+        "title": "Afreeca Freecs Theme Song｜Black Knight - Break Me Down"
+      },
+      {
+        "source": "youtube",
+        "vid": "eHQindhWLB4",
+        "title": "BJ고라니율-golaniyule0-20240512-3"
+      },
+      {
+        "source": "youtube",
+        "vid": "K4hpnQ8NO1c",
+        "title": "BJ고라니율-golaniyule0_20231227-8"
+      },
+      {
+        "source": "youtube",
+        "vid": "ATNaLX8S7zQ",
+        "title": "고라니율 golaniyule0 2026-01-18"
+      },
+      {
+        "source": "youtube",
+        "vid": "m5u_BeDdH5c",
+        "title": "BJ열매 afreeca tv 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "PChi_WQU1jI",
+        "title": "BJ 지삐 Afreeca TV  230315"
+      },
+      {
+        "source": "youtube",
+        "vid": "5MZBkFs6YP8",
+        "title": "#BJ햄찡 #gusdk2362 #黑珍 #afreecatv"
+      },
+      {
+        "source": "youtube",
+        "vid": "FuE4VB3MBfE",
+        "title": "AfreecaTV KBJ BJ햄찡 | @gusdk2362"
+      },
+      {
+        "source": "youtube",
+        "vid": "a3JO5mgi14A",
+        "title": "AfreecaTV KBJ BJ햄찡 | @gusdk2362 『Aalow Aalow (아로아로)』"
+      },
+      {
+        "source": "youtube",
+        "vid": "uPETGA2LdpQ",
+        "title": "#BJ햄찡 #gusdk2362 #黑珍 #afreecatv"
+      },
+      {
+        "source": "youtube",
+        "vid": "SJdmlydnPtA",
+        "title": "【1080P超清】gusdk2362 韓國女神黑珍  BJ햄찡Afreecatv"
+      },
+      {
+        "source": "youtube",
+        "vid": "7l2jF3GqmbU",
+        "title": "AfreecaTV KBJ 그릴래영 eunyoung1238"
+      },
+      {
+        "source": "youtube",
+        "vid": "J4hTKJ79Ovg",
+        "title": "afreeca韩国女主播韩晶 摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "FqD9gjnGY1g",
+        "title": "AFREECA SPIRIT - Reworked Nunu and Willump Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "yXQDIaUHDsE",
+        "title": "지혜가 선보이는 꿀잼각 리액션!! [afreecaTV]"
+      },
+      {
+        "source": "youtube",
+        "vid": "DwFZJBkKBTk",
+        "title": "\"Afreeca\", clip d'animation par Oscar Aubry"
+      },
+      {
+        "source": "youtube",
+        "vid": "Qg3JQgu0KS8",
+        "title": "afreeca小姐姐 9"
+      },
+      {
+        "source": "youtube",
+        "vid": "zcNLNRhmmNI",
+        "title": "#afreecatv #afreeca 🔥🔥大🐻🔥➕🔥全身抹油🔥➕🔥白内🔥🔥🔥"
+      },
+      {
+        "source": "youtube",
+        "vid": "JnC_0Jy1bTk",
+        "title": "#afreecatv #afreeca #서안     🔥서안🔥  🔥性感内衣🔥➕🔥白衬衫🔥➕🔥抖🐻好白啊🔥"
+      },
+      {
+        "source": "youtube",
+        "vid": "TcYn94ohFx0",
+        "title": "BJ열매 afreeca tv 9"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZkHfGE13eg0",
+        "title": "afreeca小姐姐 8"
+      },
+      {
+        "source": "youtube",
+        "vid": "zGr4UdUIVcw",
+        "title": "Korean BJ[아리샤][阿丽莎][feel0100]라이브 클립210104428706"
+      },
+      {
+        "source": "youtube",
+        "vid": "QhV4mHo-WbQ",
+        "title": "BJ겨울@rlrlvkvk123BJ WinterBJ 冬天From 아프리카TVAfreecaTV♥"
+      },
+      {
+        "source": "youtube",
+        "vid": "G3wuvpCJ56U",
+        "title": "BJ 겨우디(rlrlvkvk123) (冬天) winter 🔥 sooplive - AfreecaTV KoreanBj Fable"
+      },
+      {
+        "source": "youtube",
+        "vid": "2uZqLRdisTA",
+        "title": "afreeca韩国女主播ahrum0912"
+      },
+      {
+        "source": "youtube",
+        "vid": "avgCh84AN70",
+        "title": "BJ열매 afreeca tv 10"
+      },
+      {
+        "source": "youtube",
+        "vid": "GIibVHYTris",
+        "title": "Afreeca 大摆锤2"
+      },
+      {
+        "source": "youtube",
+        "vid": "65guwsuHWCs",
+        "title": "LCK 2021 Quarter-Final - Nongshim RedForce vs Afreeca Freecs Highlights"
+      },
+      {
+        "source": "youtube",
+        "vid": "spW5nuVnsAA",
+        "title": "Scanna - Afreeca !"
+      },
+      {
+        "source": "youtube",
+        "vid": "rkV_LICfFcI",
+        "title": "afreeca19클립ㅗㅜㅑ이거지"
+      },
+      {
+        "source": "youtube",
+        "vid": "6di4FEg_yV0",
+        "title": "afreeca tv 유디直播跳「phut hon」2"
+      },
+      {
+        "source": "youtube",
+        "vid": "4GbdNjnRIIA",
+        "title": "Afreeca TV | be your cat 꾹꾹이"
+      },
+      {
+        "source": "youtube",
+        "vid": "iNwQNzcOuOs",
+        "title": "Afreeca - Gear up Couz (Original Mix)"
+      },
+      {
+        "source": "youtube",
+        "vid": "5afG3KA9cVk",
+        "title": "AfreecaTV BJ徐雅"
+      },
+      {
+        "source": "youtube",
+        "vid": "srPZIV0L1j8",
+        "title": "Afreeca TV 노래하는코트 더크로스 김경현 초대편"
+      },
+      {
+        "source": "youtube",
+        "vid": "jCRsU87MdRI",
+        "title": "afreeca小姐姐 7"
+      },
+      {
+        "source": "youtube",
+        "vid": "VUvsBUCtYuE",
+        "title": "afreeca tv  朵拉 도라미"
+      },
+      {
+        "source": "youtube",
+        "vid": "QswdHBwaTjo",
+        "title": "[플라이 솔랭 매드무비] Afreeca Freecs Fly KR Solo-Rank Montage"
+      },
+      {
+        "source": "youtube",
+        "vid": "usWYc3NJTQ8",
+        "title": "afreeca 娛樂室 - EP07"
+      },
+      {
+        "source": "youtube",
+        "vid": "KLIubczBwyI",
+        "title": "Afreeca TV - BJ ssonim"
+      },
+      {
+        "source": "youtube",
+        "vid": "ON2GNnPKHw0",
+        "title": "Afreeca Freecs Ben - Support: Sett vs Braum - KDA 3/0/16"
+      },
+      {
+        "source": "youtube",
+        "vid": "PFWSFbn2r6o",
+        "title": "요리 보겸] 파오후 라면 : 스팸+계란+떡국+만두(아프리카TV)"
+      },
+      {
+        "source": "youtube",
+        "vid": "9KG6OrQTpoU",
+        "title": "BJ 하루 Afreeca TV"
+      },
+      {
+        "source": "youtube",
+        "vid": "Q2csHGzpt4M",
+        "title": "Afreeca vs T1 - HQ Highlights - LCK Summer 2020 Playoffs"
+      },
+      {
+        "source": "youtube",
+        "vid": "eJjB8B-HppQ",
+        "title": "플레이오프 ROX vs Afreeca Freecs [2020 SKT JUMP 카트라이더 리그 시즌1]"
+      },
+      {
+        "source": "youtube",
+        "vid": "X4IF59La9X4",
+        "title": "afreecatv"
+      },
+      {
+        "source": "youtube",
+        "vid": "pEGR4zFV-hM",
+        "title": "카++ 라이브 8회차 (Afreeca Freecs 장건)"
+      },
+      {
+        "source": "youtube",
+        "vid": "aduN4xTRby8",
+        "title": "Afreeca Crab Guide !"
+      },
+      {
+        "source": "youtube",
+        "vid": "rardXv0PvkY",
+        "title": "150724 Afreeca TV Hello Venus UP E02"
+      },
+      {
+        "source": "youtube",
+        "vid": "NhrEwfKvmNI",
+        "title": "afreeca ballad1 시범"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y88A2c_H-D0",
+        "title": "Afreeca - No Vocals Allowed (Original Mix)"
+      },
+      {
+        "source": "youtube",
+        "vid": "BCJh_-pBdnY",
+        "title": "afreeca娛樂室S2 EP13 精華影片 Part1(來賓:@annie72127)"
+      },
+      {
+        "source": "youtube",
+        "vid": "601ddtKYtFk",
+        "title": "afreecatv이로아"
+      },
+      {
+        "source": "youtube",
+        "vid": "juJmBbKtSeY",
+        "title": "One-to-two fighting guide for eel underwater❤ Sokcho Hackpandi❤ Afreeca Part 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "iUM7qtf-IP4",
+        "title": "AFREECA SPIRIT - Gragas Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "VwTFmowP2ws",
+        "title": "AFREECA SPIRIT - Rumble Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "M6o3gR3_Zko",
+        "title": "[S-VOD Review] Afreeca vs G2 Worlds Day 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "eQ-WMtjkdrw",
+        "title": "AFREECA SPIRIT - Graves Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "9r3F_1_Ku74",
+        "title": "Afreeca"
+      },
+      {
+        "source": "youtube",
+        "vid": "GInLv6lqtQ8",
+        "title": "afreeca tv"
+      },
+      {
+        "source": "youtube",
+        "vid": "cxzx-ao90sI",
+        "title": "afreeca 娛樂室 - EP05"
+      },
+      {
+        "source": "youtube",
+        "vid": "m_2LYFMS8SA",
+        "title": "Korean BJ afreeca tv Dustj199 #6"
+      },
+      {
+        "source": "youtube",
+        "vid": "NSil6Dhn-g8",
+        "title": "🎁첫 QnA를 영어로! First QnA in English!💖[ Auddk_77]"
+      },
+      {
+        "source": "youtube",
+        "vid": "2xrXFjigEyk",
+        "title": "AFREECA SPIRIT - Evelynn Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "r1be3Whl3b8",
+        "title": "Liquid v T1 Map 3 Ascent Afreeca"
+      },
+      {
+        "source": "youtube",
+        "vid": "jhLKTaWbpaI",
+        "title": "하루S2 Haru - 넘버나인 (Club Version) T-ara"
+      },
+      {
+        "source": "youtube",
+        "vid": "3SQHEVDKG_I",
+        "title": "Afreeca TV  BJ 하루S2 Just Blow | Phut Hon | Who's your mama"
+      },
+      {
+        "source": "youtube",
+        "vid": "nEVXofZEY9E",
+        "title": "💥류지아 노템 몸매💥   아프리카TV - Afreeca"
+      },
+      {
+        "source": "youtube",
+        "vid": "rVGpGDCgyHQ",
+        "title": "언더더씨메이크업/Afreeca TV"
+      },
+      {
+        "source": "youtube",
+        "vid": "W8cTsGPy_Sc",
+        "title": "AFREECA SPIRIT - Udyr Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "0KETOVfg5AE",
+        "title": "IWD Reviews C9 VS Afreeca Freecs (All 3 matches)!"
+      },
+      {
+        "source": "youtube",
+        "vid": "u2-Py0FC3B4",
+        "title": "Afreeca Freecs ( AFs ) vs Cloud9 ( C9 ) 3.Maç | Worlds 2018 Çeyrek Final"
+      },
+      {
+        "source": "youtube",
+        "vid": "DAIh6_E2sZk",
+        "title": "Afreeca - Acid Chaos [Psychedelic Visuals]"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z_4eLzehNiw",
+        "title": "AFREECA UCAL - Vladimir Mid Lane"
+      },
+      {
+        "source": "youtube",
+        "vid": "zd0ryyleVog",
+        "title": "AFREECA SPIRIT - Lulu Jungle"
+      },
+      {
+        "source": "youtube",
+        "vid": "J4rw1F1HiMI",
+        "title": "Baisic by Hanny27(Geometry Dash 2.2)"
+      },
+      {
+        "source": "youtube",
+        "vid": "JlamRv_wfSM",
+        "title": "??? by Hanny27 (me) - layout"
+      },
+      {
+        "source": "youtube",
+        "vid": "cAwu6i0APvs",
+        "title": "AFs vs. HLE Игра 1 | Week 1 LCK 2019 | Чемпионат Кореи | Afreeca Freecs против Hanwha Life"
+      },
+      {
+        "source": "youtube",
+        "vid": "9gVkznG7wuY",
+        "title": "아프리카 쌈닭 코트? 남순이? 철구? 그때는 그랬지.."
+      },
+      {
+        "source": "youtube",
+        "vid": "yeKvC_B5j1M",
+        "title": "SB vs. AFs Игра 1 Must See | Week 6 LCK 2019 | Чемпионат Кореи | Sandbox Gaming Afreeca Freecs"
+      },
+      {
+        "source": "youtube",
+        "vid": "3DD6o91VpcU",
+        "title": "개그우먼 김지민 이 쿤티비에?! 대망의 여캠MC서바이벌 최종7인 결승전 FT. 성승헌 허준 김지민 [사전방송] 181214 [1] - KoonTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "x1zPfwX3brA",
+        "title": "[Vietsub] Tham quan gaming house Afreeca Freecs cùng Marin"
+      },
+      {
+        "source": "youtube",
+        "vid": "5t2ngA0vb_M",
+        "title": "Afreeca Freecs  아프리카 프릭스 EJ Montage#1"
+      },
+      {
+        "source": "youtube",
+        "vid": "H-SineDmqp8",
+        "title": "아프리카TV] 아 좀! 빼라니까! 미니샷건!"
+      },
+      {
+        "source": "youtube",
+        "vid": "Nf4OD0wo8y4",
+        "title": "BJ 효카 Afreeca TV   230129"
+      },
+      {
+        "source": "youtube",
+        "vid": "IBwQfOXrnCo",
+        "title": "Afreeca Freecs vs KT Rolster - Mapa 2 - LCK Spring Spring 2016 - Español"
+      },
+      {
+        "source": "youtube",
+        "vid": "qP-jfcS1xhM",
+        "title": "AfreecaTV KBJ 19🚫고혜지-ㅅ-|  @dpqls718 『2 Phút Hơn (KAIZ Remix)』"
+      },
+      {
+        "source": "youtube",
+        "vid": "Zg8UFiOSHdk",
+        "title": "#afreecatv #afreeca #서안     🔥서안🔥  🔥性感内衣🔥➕🔥白衬衫🔥➕🔥抖🐻好白啊🔥爱死了～"
+      },
+      {
+        "source": "youtube",
+        "vid": "Xmm7vKTWMEc",
+        "title": "【afreeca】韩国主播合集8"
+      },
+      {
+        "source": "youtube",
+        "vid": "GTv1AVRoHBQ",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Alone"
+      },
+      {
+        "source": "youtube",
+        "vid": "ta9MTXIMdLA",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Hold up"
+      },
+      {
+        "source": "youtube",
+        "vid": "LiUn8AvWUsE",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Kokain"
+      },
+      {
+        "source": "youtube",
+        "vid": "N_WWJtWFTSk",
+        "title": "[AfreecaTV] [하루S2/sol3712] - LSD"
+      },
+      {
+        "source": "youtube",
+        "vid": "RkGmB8jZLWM",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Daisuki"
+      },
+      {
+        "source": "youtube",
+        "vid": "Nietz5qgoWU",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Be Your Cat"
+      },
+      {
+        "source": "youtube",
+        "vid": "rk4TPX00DSw",
+        "title": "[AfreecaTV] [하루S2/sol3712] - LSD"
+      },
+      {
+        "source": "youtube",
+        "vid": "CCn9HLEyTNk",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Ahegao"
+      },
+      {
+        "source": "youtube",
+        "vid": "LTxGkprbXmw",
+        "title": "AfreecaTV KBJ 하루S2 | @sol3712"
+      },
+      {
+        "source": "youtube",
+        "vid": "RPZhs43oFSI",
+        "title": "[AfreecaTV] [하루S2/sol3712] - Be Your Cat"
+      },
+      {
+        "source": "youtube",
+        "vid": "DJsfMm_xaRc",
+        "title": "ting ting tang tang  BJ김빵귤 | @flower1023 #shorts"
+      },
+      {
+        "source": "youtube",
+        "vid": "pm5dWbifIqM",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "f4mF-48lo90",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "XumI6PynS-Q",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "j4_ouSlr9r0",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "A7fBraTE7Qw",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "srQHT_5oKf4",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "dCxe_audFTg",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "axXfvv8StA4",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "Yx5NeVzbB5Y",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "6VQc71r0glY",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "2SDFIuhDWoY",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "31s0O3IZWA4",
+        "title": "AfreecaTV KBJ BJ김빵귤 | @flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "VQGJUFDeymo",
+        "title": "afreeca娛樂室S2 EP09 精華影片 Part2(來賓: @yulihong22  )"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZL2wSWxc3wY",
+        "title": "KZ vs. AFs Игра 1 | Week 9 LCK 2019 | Чемпионат Кореи | King-Zone DragonX против Afreeca Freecs"
+      },
+      {
+        "source": "youtube",
+        "vid": "fVjLD0Ytemw",
+        "title": "💋 181106 BJ소은 Soeun 朴素恩 - 콩나물 Bean"
+      },
+      {
+        "source": "youtube",
+        "vid": "1w8fm0v40G8",
+        "title": "Afreeca World Invitational #29 - PvZ - MC vs SortOf"
       }
     ],
     "dates": []
