@@ -59,6 +59,15 @@ function HomeContent() {
     if (urlQuery) setInput(urlQuery);
   }, [urlQuery]);
 
+  // 直接打开 /?s=%23BJ 这类标签链接时，跳切片页按标签筛选
+  useEffect(() => {
+    if (urlQuery.startsWith('#')) {
+      const tag = urlQuery.slice(1).trim() || 'BJ';
+      router.replace(`/bj?tag=${encodeURIComponent(tag)}`);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [urlQuery]);
+
   // 源名回显：失败/停用提示里显示友好名称而非裸 key
   const sourceName = (key: string) =>
     customAPIs.find((a) => a.key === key)?.name ??
@@ -127,6 +136,13 @@ function HomeContent() {
     if (!query) {
       toast('请输入搜索内容', 'info');
       inputRef.current?.focus();
+      return;
+    }
+    // 标签搜索：#BJ / #ASMR / #主播名 跳切片页按标签筛选（不依赖点播源）
+    if (query.startsWith('#')) {
+      const tag = query.slice(1).trim() || 'BJ';
+      router.push(`/bj?tag=${encodeURIComponent(tag)}`);
+      searchHistory.record(query);
       return;
     }
     if (selectedSources.length === 0) {
@@ -219,7 +235,7 @@ function HomeContent() {
                 <input
                   ref={inputRef}
                   className="flex-1 min-w-0 pr-2 bg-transparent text-sm text-content placeholder:text-faint focus:outline-none"
-                  placeholder="输入影片名称..."
+                  placeholder="输入影片名称，或 #BJ #ASMR 搜标签..."
                   value={input}
                   maxLength={100}
                   onChange={(e) => {
@@ -268,6 +284,20 @@ function HomeContent() {
                 </button>
               </div>
             </form>
+
+            {/* 热门标签入口：点标签去切片页按标签看 */}
+            <div className="flex flex-wrap justify-center gap-1.5 mt-3">
+              {['BJ', 'ASMR', '未知主播', 'SOOP', 'PandaTV'].map((tg) => (
+                <button
+                  key={tg}
+                  type="button"
+                  onClick={() => router.push(`/bj?tag=${encodeURIComponent(tg)}`)}
+                  className="text-xs px-2.5 py-1 rounded-full bg-chip text-muted border border-line hover:text-content hover:border-accent transition-colors"
+                >
+                  #{tg}
+                </button>
+              ))}
+            </div>
 
             {/* 最近搜索：与输入框无缝拼接；浮层不占文档流，出现/消失不会顶动下方内容 */}
             {searchHistory.visible && (
