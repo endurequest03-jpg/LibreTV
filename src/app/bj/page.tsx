@@ -15,6 +15,7 @@ export default function BjPage() {
   const [tag, setTag] = useState<string>('BJ');
   const [selected, setSelected] = useState<BjStreamer | null>(null);
   const [currentClip, setCurrentClip] = useState<BjClip | null>(null);
+  const [liveClips, setLiveClips] = useState<BjClip[]>([]);
   const playerRef = useRef<HTMLDivElement>(null);
 
   const filtered = useMemo(() => {
@@ -32,6 +33,17 @@ export default function BjPage() {
   const openStreamer = (s: BjStreamer) => {
     setSelected(s);
     setCurrentClip(s.clips[0] ?? null);
+    setLiveClips([]);
+    // 动态源：按主播 ID 实时拉源站搜索补充切片（只引用源站播放）
+    fetch(`/api/bj-clips?id=${encodeURIComponent(s.id)}&name=${encodeURIComponent(s.name)}`)
+      .then((r) => (r.ok ? r.json() : { clips: [] }))
+      .then((d: { clips?: BjClip[] }) => {
+        const have = new Set(s.clips.map((c) => c.vid));
+        const extra = (d.clips ?? []).filter((c) => !have.has(c.vid));
+        setLiveClips(extra);
+        if (!s.clips[0] && extra[0]) setCurrentClip(extra[0]);
+      })
+      .catch(() => {});
     requestAnimationFrame(() => {
       playerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -76,7 +88,7 @@ export default function BjPage() {
                   #{tg}
                 </button>
               ))}
-              <span className="text-xs text-faint">{selected.clips.length} 条切片</span>
+              <span className="text-xs text-faint">{selected.clips.length + liveClips.length} 条切片{liveClips.length > 0 ? `（含源站实时补充 ${liveClips.length} 条）` : ''}</span>
               <div className="ml-auto flex gap-2 text-sm">
                 <button
                   className="text-muted hover:text-content"
@@ -110,7 +122,7 @@ export default function BjPage() {
                   />
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  {selected.clips.map((clip, i) => (
+                  {[...selected.clips, ...liveClips].map((clip, i) => (
                     <button
                       key={clip.source + clip.vid}
                       onClick={() => setCurrentClip(clip)}
