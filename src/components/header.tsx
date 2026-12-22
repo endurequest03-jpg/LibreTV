@@ -25,7 +25,7 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
     const q = text.trim().slice(0, 100);
     if (!q) return;
     searchHistory.close();
-    // 标签搜索：#BJ / #ASMR / #主播名 跳切片页按标签筛选
+    // 标签搜索：#BJ / #主播名 跳切片页按标签筛选
     if (q.startsWith('#')) {
       const tag = q.slice(1).trim() || 'BJ';
       router.push(`/bj?tag=${encodeURIComponent(tag)}`);
@@ -68,7 +68,7 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
                       'rounded-b-none border-accent border-b-line bg-surface-raised focus-visible:ring-0'
                   )}
                   aria-label="æç´¢å½±ç"
-                  placeholder="搜索影片，或 #BJ #ASMR 搜标签..."
+                  placeholder="搜索影片，或 #BJ 搜标签..."
                   value={query}
                   maxLength={100}
                   onChange={(e) => {
