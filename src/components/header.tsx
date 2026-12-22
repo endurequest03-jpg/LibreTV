@@ -132,6 +132,12 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
             </IconButton>
           </nav>
         </div>
+        <div className="border-t border-line">
+          <div className="max-w-6xl mx-auto px-4 py-2 flex gap-2">
+            <Link href="/bj?tag=Yandex" style={{background:'#d32f2f',color:'#fff'}} className="flex-1 text-center px-4 py-2.5 rounded-xl text-base font-bold shrink-0">▶ Yandex 视频（1200条）</Link>
+            <Link href="/bj?tag=BJ" style={{border:'2px solid #d32f2f',color:'#d32f2f'}} className="flex-1 text-center px-4 py-2.5 rounded-xl text-base font-bold shrink-0">BJ 切片</Link>
+          </div>
+        </div>
       </header>
 
       <SourceManagerDrawer open={settingsOpen} onClose={() => setSettingsOpen(false)} />
