@@ -61,8 +61,9 @@ function HomeContent() {
 
   // 直接打开 /?s=%23BJ 这类标签链接时，跳切片页按标签筛选
   useEffect(() => {
-    if (urlQuery.startsWith('#')) {
-      const tag = urlQuery.slice(1).trim() || 'BJ';
+    const bare = urlQuery.replace(/^#+/, '').trim();
+    if (urlQuery.startsWith('#') || /^(yandex|bj)$/i.test(bare)) {
+      const tag = /^yandex$/i.test(bare) ? 'Yandex' : /^bj$/i.test(bare) ? 'BJ' : bare || 'BJ';
       router.replace(`/bj?tag=${encodeURIComponent(tag)}`);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -138,9 +139,10 @@ function HomeContent() {
       inputRef.current?.focus();
       return;
     }
-    // 标签搜索：#BJ / #主播名 跳切片页按标签筛选（不依赖点播源）
-    if (query.startsWith('#')) {
-      const tag = query.slice(1).trim() || 'BJ';
+    // 标签搜索：#BJ / #主播名 跳切片页；裸词 Yandex / BJ（不带#）也跳对应标签页
+    const bare = query.replace(/^#+/, '').trim();
+    if (query.startsWith('#') || /^(yandex|bj)$/i.test(bare)) {
+      const tag = /^yandex$/i.test(bare) ? 'Yandex' : /^bj$/i.test(bare) ? 'BJ' : bare || 'BJ';
       router.push(`/bj?tag=${encodeURIComponent(tag)}`);
       searchHistory.record(query);
       return;
@@ -297,6 +299,26 @@ function HomeContent() {
                   #{tg}
                 </button>
               ))}
+            </div>
+
+            {/* 明显入口卡片：不用搜，点进去直接看 */}
+            <div className="grid grid-cols-2 gap-3 mt-5 w-full">
+              <button
+                type="button"
+                onClick={() => router.push('/bj?tag=Yandex')}
+                className="rounded-2xl bg-accent text-white px-4 py-4 text-left hover:brightness-110 transition"
+              >
+                <span className="block text-lg font-bold">Yandex 视频</span>
+                <span className="block text-xs opacity-90 mt-0.5">Yandex 上搜到的切片 · 1200 条</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => router.push('/bj?tag=BJ')}
+                className="rounded-2xl border-2 border-accent text-accent px-4 py-4 text-left hover:bg-hover transition"
+              >
+                <span className="block text-lg font-bold">BJ 切片</span>
+                <span className="block text-xs opacity-80 mt-0.5">按主播分类 · 全部舞蹈切片</span>
+              </button>
             </div>
 
             {/* 最近搜索：与输入框无缝拼接；浮层不占文档流，出现/消失不会顶动下方内容 */}
