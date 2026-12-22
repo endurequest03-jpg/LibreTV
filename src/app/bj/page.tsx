@@ -3,7 +3,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { Header } from '@/components/header';
 import { SiteFooter } from '@/components/site-footer';
-import { BJ_STREAMERS, type BjStreamer } from '@/lib/bj-data';
+import { BJ_STREAMERS, type BjClip, type BjStreamer } from '@/lib/bj-data';
 import { cn } from '@/lib/utils';
 
 const PLATFORMS = ['全部', 'SOOP', 'PandaTV', 'Twitch', '有切片'] as const;
@@ -14,7 +14,7 @@ export default function BjPage() {
   const [platform, setPlatform] = useState<PlatformFilter>('全部');
   const [tag, setTag] = useState<string>('BJ');
   const [selected, setSelected] = useState<BjStreamer | null>(null);
-  const [currentBvid, setCurrentBvid] = useState<string | null>(null);
+  const [currentClip, setCurrentClip] = useState<BjClip | null>(null);
   const playerRef = useRef<HTMLDivElement>(null);
 
   const filtered = useMemo(() => {
@@ -31,7 +31,7 @@ export default function BjPage() {
 
   const openStreamer = (s: BjStreamer) => {
     setSelected(s);
-    setCurrentBvid(s.clips[0]?.bvid ?? null);
+    setCurrentClip(s.clips[0] ?? null);
     requestAnimationFrame(() => {
       playerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -44,8 +44,8 @@ export default function BjPage() {
         <section>
           <h1 className="text-xl font-bold text-content mb-1.5">BJ 切片</h1>
           <p className="text-sm text-muted leading-relaxed">
-            韩国 BJ 舞蹈直播切片，按主播分类，点开直接看。名单来自 kkakd.com 韩舞归档，
-            切片为 B站公开视频内嵌播放；想下载原资源，去主播的 kkakd 归档页扫码。
+            韩国 BJ 舞蹈直播切片，按主播分类，全部在本页直接播放，不用跳其他网站。
+            点 #BJ 看全部，点主播名标签只看她。
           </p>
         </section>
 
@@ -76,29 +76,13 @@ export default function BjPage() {
                   #{tg}
                 </button>
               ))}
-              <span className="text-xs text-faint">kkakd {selected.archives} 个日期档</span>
+              <span className="text-xs text-faint">{selected.clips.length} 条切片</span>
               <div className="ml-auto flex gap-2 text-sm">
-                <a
-                  className="text-accent hover:underline"
-                  href={`https://kkakd.com/s/${encodeURIComponent(selected.id)}/`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  kkakd 归档（扫码下载）
-                </a>
-                <a
-                  className="text-accent hover:underline"
-                  href={`https://search.bilibili.com/all?keyword=${encodeURIComponent(selected.id)}`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  B站搜更多
-                </a>
                 <button
                   className="text-muted hover:text-content"
                   onClick={() => {
                     setSelected(null);
-                    setCurrentBvid(null);
+                    setCurrentClip(null);
                   }}
                 >
                   关闭
@@ -106,12 +90,18 @@ export default function BjPage() {
               </div>
             </div>
 
-            {currentBvid ? (
+            {currentClip ? (
               <>
                 <div className="relative w-full aspect-video rounded-lg overflow-hidden bg-black">
                   <iframe
-                    key={currentBvid}
-                    src={`https://player.bilibili.com/player.html?bvid=${currentBvid}&autoplay=1&danmaku=0&high_quality=1`}
+                    key={currentClip.source + currentClip.vid}
+                    src={
+                      currentClip.source === 'youtube'
+                        ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&rel=0`
+                        : currentClip.source === 'soop'
+                          ? `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
+                          : `https://player.bilibili.com/player.html?bvid=${currentClip.vid}&autoplay=1&danmaku=0&high_quality=1`
+                    }
                     title={`${selected.name} 舞蹈切片`}
                     className="absolute inset-0 w-full h-full"
                     allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
@@ -122,12 +112,12 @@ export default function BjPage() {
                 <div className="flex flex-wrap gap-2">
                   {selected.clips.map((clip, i) => (
                     <button
-                      key={clip.bvid}
-                      onClick={() => setCurrentBvid(clip.bvid)}
+                      key={clip.source + clip.vid}
+                      onClick={() => setCurrentClip(clip)}
                       title={clip.title}
                       className={cn(
                         'btn btn-sm max-w-full truncate',
-                        clip.bvid === currentBvid ? 'btn-primary' : 'btn-ghost'
+                        clip.vid === currentClip.vid && clip.source === currentClip.source ? 'btn-primary' : 'btn-ghost'
                       )}
                     >
                       {i + 1}. {clip.title}
@@ -136,31 +126,19 @@ export default function BjPage() {
                 </div>
               </>
             ) : (
-              <p className="text-sm text-muted">
-                这位主播暂时没有收录到可内嵌播放的切片，可以点上面的「B站搜更多」或去 kkakd
-                归档页扫码看原资源。
-              </p>
+              <p className="text-sm text-muted">这位主播的切片补充中，过段时间再来看看。</p>
             )}
 
             {selected.dates.length > 0 && (
               <div>
                 <h3 className="text-sm font-semibold text-content mb-2">
-                  全部日期档（{selected.dates.length}）
-                  <span className="ml-2 text-xs font-normal text-faint">
-                    点日期去 kkakd 该日档页，扫码夸克看/下载原资源
-                  </span>
+                  直播日期（{selected.dates.length}）
                 </h3>
                 <div className="flex flex-wrap gap-1.5">
                   {selected.dates.map((d) => (
-                    <a
-                      key={d}
-                      href={`https://kkakd.com/s/${encodeURIComponent(selected.id)}/${d}/`}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="chip bg-chip text-muted hover:bg-hover hover:text-content border border-line"
-                    >
+                    <span key={d} className="chip bg-chip text-muted border border-line">
                       {d}
-                    </a>
+                    </span>
                   ))}
                 </div>
               </div>
@@ -210,6 +188,20 @@ export default function BjPage() {
                   : 'border-line bg-surface-raised/60'
               )}
             >
+              {s.avatar ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={s.avatar}
+                  alt={s.name}
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                  className="w-full aspect-square object-cover rounded-lg mb-2 bg-hover"
+                />
+              ) : (
+                <div className="w-full aspect-square rounded-lg mb-2 bg-hover flex items-center justify-center text-3xl font-bold text-muted">
+                  {s.name.slice(0, 1)}
+                </div>
+              )}
               <div className="flex items-center gap-1.5">
                 <span className="font-semibold text-content truncate">{s.name}</span>
                 <span className="text-[11px] px-1.5 py-0.5 rounded-full bg-hover text-muted shrink-0">
@@ -228,9 +220,8 @@ export default function BjPage() {
                 {s.clips.length > 0 ? (
                   <span className="text-accent">{s.clips.length} 条切片</span>
                 ) : (
-                  <span>暂无切片</span>
+                  <span>切片补充中</span>
                 )}
-                <span className="text-faint"> · {s.archives} 档</span>
               </div>
             </button>
           ))}
