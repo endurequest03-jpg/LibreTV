@@ -1,13 +1,15 @@
 /**
  * BJ 切片数据：主播名单来自 kkakd.com 韩舞归档（ID / 中文名 / 平台 / 日期档）。
- * 切片全部站内内嵌播放，来源 bilibili / youtube / soop 官网 VOD，
- * 页面不留任何外站跳转链接。avatar 为主播本人照片（SOOP 官方头像等），
- * 空字符串时页面用首字母占位。更新方法：改 BJ_STREAMERS 数组后重新部署。
+ * 切片全部站内内嵌播放，来源 youtube / soop 官网 VOD（B站切片因打码已全部移除），
+ * 页面不留任何外站跳转链接。avatar 为主播本人真人照片（kkakd 主播封面等），
+ * 空字符串时页面用首字母占位。tags 可覆盖默认标签 ['BJ', 主播名, 平台]，
+ * ASMR 合集为独立分类，只带 #ASMR/#合集，不挂在 #BJ 下。
+ * 更新方法：改 BJ_STREAMERS 数组后重新部署。
  */
 
 export interface BjClip {
-  source: 'bilibili' | 'youtube' | 'soop';
-  /** bilibili=BV号，youtube=视频ID，soop=VOD数字ID */
+  source: 'youtube' | 'soop';
+  /** youtube=视频ID，soop=VOD数字ID */
   vid: string;
   title: string;
 }
@@ -20,6 +22,8 @@ export interface BjStreamer {
   avatar: string;
   clips: BjClip[];
   dates: string[];
+  /** 覆盖默认标签；不填则为 ['BJ', name, platform] */
+  tags?: string[];
 }
 
 export const BJ_STREAMERS: BjStreamer[] = [
@@ -30,54 +34,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 15,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1b1vhBdEaw",
-        "title": "BJ巴卡斯 bks1004 【可甜可咸】"
+        "source": "youtube",
+        "vid": "9WeR-GuCf0E",
+        "title": "#帕卡 #bks1004 手动摇乳抖胸@@bigboobs1192"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1UN856cE4D",
-        "title": "soop bks1004 바카스 巴卡斯 0818 44min"
+        "source": "youtube",
+        "vid": "GJ076f0WW8c",
+        "title": "bks1004 20260911"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1sejg6mExh",
-        "title": "BJ巴卡斯 bks1004 021"
+        "source": "youtube",
+        "vid": "FiRh1sAjZPk",
+        "title": "#KR #bks1004 #Afreeca  短舞 Q弹 #黄豆芽"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1VqvhBwEEZ",
-        "title": "BJ巴卡斯 bks1004 017"
+        "source": "youtube",
+        "vid": "C1YyFWRg6nU",
+        "title": "바카스(bks1004) 261125 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1uVCTzfE7z",
-        "title": "bks1004"
+        "source": "youtube",
+        "vid": "zKS5190yuVE",
+        "title": "KBJ Korean BJ #soop #bks1004 #帕卡 #2026 #zexgem"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1r5J56ZELP",
-        "title": "bks1004"
+        "source": "youtube",
+        "vid": "Fhjqvilw8Cs",
+        "title": "bks1004 20260904 P3"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1gnUyz7EtZ",
-        "title": "bks1004 巴卡斯 合集整理完毕 12-18 38m"
+        "source": "youtube",
+        "vid": "QR4K0mEBgPI",
+        "title": "BJ ( bks1004 ) - Daisuki  X  pocket locket  [ 4K ]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1aJCiz7EXi",
-        "title": "bks1004 帕卡"
+        "source": "youtube",
+        "vid": "oHclF0sTqD4",
+        "title": "Korean BJ bks1004"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1a57G6AExx",
-        "title": "韩国女主播热舞 巴卡斯 bks1004黄豆芽 바카스  (15)"
+        "source": "youtube",
+        "vid": "yiMdXc3pK4w",
+        "title": "BJ ( bks1004 ) - WAP  (feat. Megan Thee Stallion)  [ 4K ]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1jaUSBsE7D",
-        "title": "KBJ Korean BJ bks1004 2025.08.02-2"
+        "source": "youtube",
+        "vid": "pAVviimEkas",
+        "title": "韩国主播热舞 #巴卡斯 #바카스♥️ #bks1004"
+      },
+      {
+        "source": "youtube",
+        "vid": "jCYTs7ppeNg",
+        "title": "bks1004 259887424 바카스♥ 20240324200451 1 12 大摆锤"
+      },
+      {
+        "source": "youtube",
+        "vid": "xAr9GCDa2IA",
+        "title": "Korean BJ Dance BJ bks1004 바카스♥ | AfreecaTV PandaTV | sexy bj dance"
       }
     ],
     "dates": [
@@ -97,7 +111,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/bk/bks1004/bks1004.jpg"
+    "avatar": "https://kkakd.com/media/images/edd693743f88ec37665802af.jpg"
   },
   {
     "id": "20000song",
@@ -105,41 +119,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 13,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1N9K16xEUK",
-        "title": "【20000song -白万颂】粉"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ZGCQB7EoJ",
-        "title": "女主播(20000song)紧身牛仔裤热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1qM4m1d7Ng",
-        "title": "2024.05.08李文松 20000song"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Ci421X7rr",
-        "title": "2024.05.13李文松 20000song"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV17XVZ6FEtk",
-        "title": "20000song_20230723"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1WT8y63EB9",
-        "title": "【20000song-百万颂】⭐⭐⭐ 涩 0821  11min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1YstD6KEUL",
-        "title": "【20000song-百万颂】看了之后学会吐丝了   0902  31min"
-      },
       {
         "source": "youtube",
         "vid": "HZyIFArLxw4",
@@ -154,6 +133,41 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "geMRB1dVeLc",
         "title": "20000song 20261001"
+      },
+      {
+        "source": "youtube",
+        "vid": "_LZWrtCpkcg",
+        "title": "Www.20000song.com"
+      },
+      {
+        "source": "youtube",
+        "vid": "phLBDmkS5DM",
+        "title": "2023 08 29 22 00 22   20000song    Korean BJ Video   SKBJ"
+      },
+      {
+        "source": "youtube",
+        "vid": "T2TKXJoZQnw",
+        "title": "Dj shivam sunaya KONCH 9455729795 zip 20000song ki zip fast dens"
+      },
+      {
+        "source": "youtube",
+        "vid": "HfuRuZlSuf8",
+        "title": "백만송(20000song) dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "SvAUPDLD3nI",
+        "title": "Dance Cut 20000song   2026 04 09"
+      },
+      {
+        "source": "youtube",
+        "vid": "6LNVn822YD8",
+        "title": "KBJ 20000song"
+      },
+      {
+        "source": "youtube",
+        "vid": "ocSo-2KqNJk",
+        "title": "2023 09 24 00 02 56   20000song   BJ 이만송   SKBJ"
       }
     ],
     "dates": [
@@ -171,7 +185,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/20/20000song/20000song.jpg"
+    "avatar": "https://kkakd.com/media/images/e2b14979677325876b29ff61.webp"
   },
   {
     "id": "dbstmf3497",
@@ -180,54 +194,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 13,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1wm1FBnE4W",
-        "title": "尹瑟 dbstmf3497"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1wX6ZBeEuj",
-        "title": "dbstmf3497 尹瑟 2026-01-06 纯舞蹈剪辑"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xCYQ66Eer",
-        "title": "dbstmf3497 260806"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1mBC9BMEhe",
-        "title": "dbstmf3497 尹瑟 2025-11-15"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1WSUuz6EgQ",
-        "title": "dbstmf3497 20261215 合集"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1AsUBznEAP",
-        "title": "dbstmf3497_2026-08-15"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1bFSKz3EmF",
-        "title": "徐允瑟 dbstmf3497 韩国女主播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV17qRfBeEJV",
+        "source": "youtube",
+        "vid": "kvQbOqbjxbc",
         "title": "dbstmf3497"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ETLL6mEJN",
+        "source": "youtube",
+        "vid": "xgq8EgVbkto",
+        "title": "KBJ 서윤슬 dbstmf3497 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "9usifi3j-cY",
+        "title": "KBJ 서윤슬 dbstmf3497 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "GyrCKyZobc0",
         "title": "dbstmf3497"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1TXHY6aEkY",
-        "title": "Soop dbstmf3497"
+        "source": "youtube",
+        "vid": "Jhji8mDl42s",
+        "title": "【Seoyunseul♡-dbstmf3497】The Charm of Korea👀"
+      },
+      {
+        "source": "youtube",
+        "vid": "ubBXv0wHTQo",
+        "title": "KBJ BEST - dbstmf3497 Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "RfCXqSPM_uE",
+        "title": "KBJ 서윤슬 dbstmf3497 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "QOOuUXO8ac8",
+        "title": "KBJ 서윤슬 dbstmf3497 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "RoN7xKjf8PI",
+        "title": "BJ서윤슬@ (dbstmf3497) - Sexy Twerking Dance 트워킹 [1080p HD]"
+      },
+      {
+        "source": "youtube",
+        "vid": "LRoNRuxGQAc",
+        "title": "KBJ 서윤슬 dbstmf3497 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "JKvHRt7UswQ",
+        "title": "KBJ Seoyunseul dbstmf3497 Female Streamer Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "T7ieM1UkmU0",
+        "title": "BJ서윤슬@ (dbstmf3497) - Sexy Dance E:ku 이쿠욧"
       }
     ],
     "dates": [
@@ -245,7 +269,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/db/dbstmf3497/dbstmf3497.jpg"
+    "avatar": "https://kkakd.com/media/images/68860229b0979964a4e10786.jpg"
   },
   {
     "id": "m0m099",
@@ -254,54 +278,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 12,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1N8hk6rEvm",
-        "title": "【m0m099 -世妍】Q弹 0921 19min"
+        "source": "youtube",
+        "vid": "8jDIytaRPOc",
+        "title": "M0M099"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EjaLzzE5n",
-        "title": "【Korean BJ】m0m099_世妍 과즙세연 若隐若现的朦胧美"
+        "source": "youtube",
+        "vid": "4TdyneVmxIo",
+        "title": "果汁世妍的顔值逆襲之路｜Jellyya"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZYTd6kEqq",
-        "title": "【m0m099-世妍】黑丝大长腿"
+        "source": "youtube",
+        "vid": "st3-08cm8V4",
+        "title": "曾2年內「抖內果汁世妍16億」！ 最近金額變少就慘遭封鎖粉絲心碎哭了｜小娛樂"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xrpGzpEFa",
-        "title": "【非完整片段】果汁世妍(m0m099) - 250908"
+        "source": "youtube",
+        "vid": "DydgZZro21M",
+        "title": "闵熙珍 方时赫 JYP 果汁世妍万圣节舞蹈 aespa《Next Level》 방시혁 민희진 jyp Juice Seyeon Halloween"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16KUqzCEmf",
-        "title": "【性感】果汁世妍(m0m099) - 26年9月21日（直播片段）"
+        "source": "youtube",
+        "vid": "FrDaltZjE-k",
+        "title": "【抖音 - 世妍 - 合集EP7】追气质奶茶店小姐姐 - 世妍 #抖音小姐姐  #抖音合集 #抖音搞笑 #抖音短视频"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Lj4HzKEcP",
-        "title": "m0m099 果汁 混剪"
+        "source": "youtube",
+        "vid": "YtnxbYVtDo0",
+        "title": "【抖音 - 世妍 - 合集EP8】追气质奶茶店小姐姐 - 世妍 #抖音小姐姐  #抖音合集 #抖音搞笑 #抖音短视频"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ryC4zuENJ",
-        "title": "Soop 果汁世妍 1209"
+        "source": "youtube",
+        "vid": "2rcgDfFfUUM",
+        "title": "【抖音 - 世妍 - 合集EP5】追气质奶茶店小姐姐 - 世妍 #抖音小姐姐  #抖音合集 #抖音搞笑 #抖音短视频"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1RAmRz1Ejd",
-        "title": "m0m099 水果 世妍 12-13"
+        "source": "youtube",
+        "vid": "MgnbkcDW5PE",
+        "title": "【抖音 - 世妍 - 合集EP4】追气质奶茶店小姐姐 - 世妍 #抖音小姐姐  #抖音合集 #抖音搞笑 #抖音短视频"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZM466VE4k",
-        "title": "【性感超短裙】果汁世妍(m0m099) - 26年08月11日（直播片段）"
+        "source": "youtube",
+        "vid": "okmAcfQDJfM",
+        "title": "【抖音 - 世妍 - 合集EP6】追气质奶茶店小姐姐 - 世妍 #抖音小姐姐  #抖音合集 #抖音搞笑 #抖音短视频"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13Eba6HEDV",
-        "title": "m0m099"
+        "source": "youtube",
+        "vid": "mfkLh5necFw",
+        "title": "【抖音 - 世妍 - 合集EP9】追气质奶茶店小姐姐 - 世妍 #抖音小姐姐  #抖音合集 #抖音搞笑 #抖音短视频"
       }
     ],
     "dates": [
@@ -318,7 +342,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/m0/m0m099/m0m099.jpg"
+    "avatar": "https://kkakd.com/media/images/396861d30a683cd0b35dbb04.jpg"
   },
   {
     "id": "mj0128",
@@ -327,54 +351,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 12,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1tJwKzDEfu",
-        "title": "白河_mj0128"
+        "source": "youtube",
+        "vid": "JRREysYpciU",
+        "title": "SOOP 백하 mj0128 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13QoNBGEhX",
-        "title": "【性感热裤】白河(mj0128) - 25年12月29日【非完整剪辑片段】"
+        "source": "youtube",
+        "vid": "eXUvhLbL7PI",
+        "title": "KBJ 백하 mj0128 여캠 Highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1f4v9BTEaY",
-        "title": "mj0128"
+        "source": "youtube",
+        "vid": "bww1FZJg-zY",
+        "title": "Is That Look Part of the Choreography? | 4K Dance | mj0128"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16aUQBAEsH",
-        "title": "SOOP 白河 백하♥-mj0128_2025-11-23-02"
+        "source": "youtube",
+        "vid": "ikjd4ds6tDQ",
+        "title": "BJ 백하 mj0128 167242323"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1RjmyBKEhG",
-        "title": "mj0128"
+        "source": "youtube",
+        "vid": "r7zDi1TRTKg",
+        "title": "漫游北京潮白河，体会繁华中的静谧舒逸。"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1pY7W6SEHh",
-        "title": "mj0128 2026-06-22 19-42-33 ~ 2026-06-23 01-48-27...6"
+        "source": "youtube",
+        "vid": "nOrx5C6u7Z4",
+        "title": "沈佳高铁沈阳至白河段开通运营 北京至长白山最快约4个半小时"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1LL786xEkm",
-        "title": "백하♥-mj0128_2026-06-25_08-25-38_000"
+        "source": "youtube",
+        "vid": "TRNIC2TyFig",
+        "title": "白河景點-萬里長城文化主題館(我在萬里長城想著您)-跟著阿桃阿嬤去七淘(旅遊篇)∣旅遊∣美食∣生活∣#阿萍阿裕玩樂誌#台南旅遊 #台南景點 #萬里長城"
       },
       {
-        "source": "bilibili",
-        "vid": "BV15YrmBhEiz",
-        "title": "mj0128 巴卡 01"
+        "source": "youtube",
+        "vid": "C8h-gMgCZ3g",
+        "title": "北京白河攀岩 Beijing Baihe Rock Climbing"
       },
       {
-        "source": "bilibili",
-        "vid": "BV15Q1jBQE7o",
-        "title": "#백하 #巴卡  #mj0128  搬运"
+        "source": "youtube",
+        "vid": "Gs1fdQS3RQU",
+        "title": "北京周边自驾游——白河湾大峡谷"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1AmYK63EYQ",
-        "title": "mj0128 大摆锤"
+        "source": "youtube",
+        "vid": "8jE-wWLAXd4",
+        "title": "北京白河湾，35人团建170元管吃管住三顿饭，露营趟水钓鱼团建！"
       }
     ],
     "dates": [
@@ -391,7 +415,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/mj/mj0128/mj0128.jpg"
+    "avatar": "https://kkakd.com/media/images/fa7a9669614815524fd3dcdb.jpg"
   },
   {
     "id": "dleh0824",
@@ -400,54 +424,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 11,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1gw4m1q7cp",
-        "title": "BJ塔妮2403077"
+        "source": "youtube",
+        "vid": "NE8KYsEKuF4",
+        "title": "타니(dleh0824) 261124 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV14m42157oz",
-        "title": "BJ塔妮24022710"
+        "source": "youtube",
+        "vid": "3zG8PONUPHA",
+        "title": "SOOP dleh0824 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1aZ421p7Di",
-        "title": "BJ塔妮2403071"
+        "source": "youtube",
+        "vid": "Iamke67xDyY",
+        "title": "SOOP dleh0824 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1i6p2erE5S",
-        "title": "BJ塔妮5"
+        "source": "youtube",
+        "vid": "oT4BqbCYo1g",
+        "title": "韩国 主播 kbj dance 热舞 黑丝（bj dleh0824 )"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1aMTY6aEK4",
-        "title": "dleh0824 塔尼"
+        "source": "youtube",
+        "vid": "2eb9yZCughM",
+        "title": "dleh0824 妩媚身材,热舞, sooplive bj"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1BEf8BZELd",
-        "title": "dleh0824"
+        "source": "youtube",
+        "vid": "gZJfxPbN6yQ",
+        "title": "韩国 主播 kbj dance 热舞 黑丝 （bj dleh0824 )"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1u2fVBvEVi",
-        "title": "dleh0824"
+        "source": "youtube",
+        "vid": "8YoZ34oCCQs",
+        "title": "🔥    塔妮  流行舞蹈、青春、活力、韵律#热舞#hotdance#绅士"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1wFyYztERh",
-        "title": "dleh0824-20261119"
+        "source": "youtube",
+        "vid": "LeOq_z-txrg",
+        "title": "塔妮 黑丝 热舞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13kfVBMEWf",
-        "title": "dleh0824"
+        "source": "youtube",
+        "vid": "ekNZNDNvz3U",
+        "title": "2020小羊愛妮-卡洛塔妮洗手舞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1HwfABREaG",
-        "title": "dleh0824"
+        "source": "youtube",
+        "vid": "n1UBf1T32Yw",
+        "title": "「艾爾登法環｜本體」塔妮絲支線—最新版本（鱗片套裝、熔岩球、克雷普的小瓶子、黑鍵木樁、蛇骨刀、霍斯勞花瓣鞭、霍斯勞套裝、掠奪浮雕墜飾、大蛇狩獵矛、拉卡德的大盧恩"
       }
     ],
     "dates": [
@@ -463,7 +487,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-02"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/dl/dleh0824/dleh0824.jpg"
+    "avatar": "https://kkakd.com/media/images/1b15da8db60dbbe144499af6.jpg"
   },
   {
     "id": "golaniyule0",
@@ -472,54 +496,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 11,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV17oHs6oEvm",
-        "title": "【性感可爱】狗兰(golaniyule0) - 26年10月03日（剪辑片段）"
+        "source": "youtube",
+        "vid": "StFBGvdmACo",
+        "title": "golaniyule0 2026 12 10"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1WzvCBEEyK",
-        "title": "韩舞BJ golaniyule0 狗兰qxr16(1)"
+        "source": "youtube",
+        "vid": "Tv-AY6nA-sM",
+        "title": "BJ 고라니율(golaniyule0)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV114Vg6rEj2",
-        "title": "【可爱】 狗兰(golaniyule0) - 26年06月03日"
+        "source": "youtube",
+        "vid": "oCsKH1YAERw",
+        "title": "BJ 고라니율 golaniyule0 [Enhanced HD]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xhER6LEoB",
-        "title": "golaniyule0狗兰 610"
+        "source": "youtube",
+        "vid": "puc5uw_O7v0",
+        "title": "golaniyule0   2026 12 19"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1y8qMBsEs7",
-        "title": "狗兰 goulanyule驾驶员视角ksdh"
+        "source": "youtube",
+        "vid": "vl0q48K3LxE",
+        "title": "ダンス 崇韓 golaniyule0様 Teemo Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1fMUxzkE3u",
-        "title": "golaniyule0直播"
+        "source": "youtube",
+        "vid": "xWmz1RTbTOQ",
+        "title": "kbj golaniyule0 2026 11 04 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1gRYT6sEbj",
-        "title": "狗兰粉丝房最新录制"
+        "source": "youtube",
+        "vid": "G3eZplK860Y",
+        "title": "BJ 고라니율 golaniyule0 - Bemax - Ahegao [4K ENHANCED]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13VUhz1EFJ",
-        "title": "golaniyule0 这期无敌"
+        "source": "youtube",
+        "vid": "gOXmYnd9Xaw",
+        "title": "BJ 고라니율 golaniyule0 [Enhanced HD]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Aw1Ez9EXE",
-        "title": "golaniyule0狗兰 1121"
+        "source": "youtube",
+        "vid": "jr2AljYCc-I",
+        "title": "golaniyule0 2026 12 05"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1qKmfzFE5t",
-        "title": "【4K60】고라니율(golaniyule0) ⚡ Terminal Rangers — Epiik, SixThema & Arkins 20261213"
+        "source": "youtube",
+        "vid": "WkpaMuFI9dk",
+        "title": "golaniyule0 2026 12 11"
+      },
+      {
+        "source": "youtube",
+        "vid": "YuPk3nakOeQ",
+        "title": "Bow Chi Bow dance by golaniyule0 shake butt"
+      },
+      {
+        "source": "youtube",
+        "vid": "TxbXh3mwNRc",
+        "title": "狗兰 고라니율 golaniyule0 260504"
       }
     ],
     "dates": [
@@ -535,7 +569,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/go/golaniyule0/golaniyule0.jpg"
+    "avatar": "https://kkakd.com/media/images/5357952e4fdcad8554314407.webp"
   },
   {
     "id": "youji5luv",
@@ -544,54 +578,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 9,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV158Yy6TEs1",
-        "title": "韩国女主播유지민©SOOP🐰🐰youji5luv（最新）"
+        "source": "youtube",
+        "vid": "8oZzmRQj9k4",
+        "title": "【北京星舞团】柳智敏 认哥 Bola Rebola原版编舞镜面分解，慢速教学，喜欢的可以一起学起来哦！"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1RpkVBAEap",
-        "title": "youji5luv 2025-01-22"
+        "source": "youtube",
+        "vid": "RPT5aRTVRVU",
+        "title": "NANCY甜甜老师💫MV DANCE课堂视频 🎵：KARINA（aespa） - UP#SDT_Dance #舞蹈课堂随拍 #dancecover #柳智敏 #"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1H2c6zTEUE",
-        "title": "youji5luv 2025-01-23"
+        "source": "youtube",
+        "vid": "SvXoQIGFmY0",
+        "title": "最完美的表演#一键换装#柳智敏#宁艺卓#金玟庭"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1u3iEBsEE2",
-        "title": "youji5luv 2024-12-23"
+        "source": "youtube",
+        "vid": "b_-F638vkpw",
+        "title": "kpop路演 | 2024-10-19 | 柳智敏－Up #广州k-pop#VIL PARTYx圆周率xNeocode"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1uxH3zDERW",
-        "title": "youji5luv_2025-09-01"
+        "source": "youtube",
+        "vid": "_3p7nQdajB4",
+        "title": "【陆璐】柳智敏《Bola Rebola》超详细教学"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1uiWN64EfB",
-        "title": "youji5luv_2025-03-23"
+        "source": "youtube",
+        "vid": "o-OHPGUAh04",
+        "title": "子瑜喜訊舒華捐款，一個藤上6個瓜！金採源生日送花圈，柳智敏或將缺席台灣？ SEVENTEEN北京取消變喜訊，kpop大瓜不斷真變天"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xax4ziE4d",
-        "title": "youji5luv_2025-09-01"
+        "source": "youtube",
+        "vid": "0-c1C8TJSsA",
+        "title": "中韩女星齐聚米兰：孟子义碰上韩流女神柳智敏，没对比就没有伤害"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1JqiCBCETC",
-        "title": "youji5luv 2024-12-29"
+        "source": "youtube",
+        "vid": "vT_piBYJaOo",
+        "title": "柳智敏：身材十足好，绝美性感，舞姿吸人"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1kb3t6jExR",
-        "title": "柳智敏 youji5luv"
+        "source": "youtube",
+        "vid": "QPll8Kq_PPs",
+        "title": "中文十级的柳智敏 #aespa #karina"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Hh7y6rEy6",
-        "title": "youji5luv"
+        "source": "youtube",
+        "vid": "sjfgzsMJkoo",
+        "title": "【帅飞   狼崽编发4K直拍】柳智敏9 2日本TGC BLACK MAMBA 4K直拍   9 2日本TGC BM 4K"
       }
     ],
     "dates": [
@@ -605,7 +639,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/yo/youji5luv/youji5luv.jpg"
+    "avatar": "https://kkakd.com/media/images/024f2db1c8c234716f6348c8.webp"
   },
   {
     "id": "gusdk2362",
@@ -614,54 +648,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 8,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1iEduB4EY9",
-        "title": "[AfreevaTV Live] BJ햄찡 黑珍 (gusdk2362) Bj Dance"
+        "source": "youtube",
+        "vid": "9ve1nyG7xAs",
+        "title": "KBJ BJ햄찡 [gusdk2362] • [AfreecaTV | SOOP] • korean bj sexy dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18juB6EELN",
+        "source": "youtube",
+        "vid": "iPC-MYavn84",
+        "title": "BJ햄찡 (gusdk2362) Dance #27"
+      },
+      {
+        "source": "youtube",
+        "vid": "tcdttrn9QSs",
+        "title": "KoreanBJ Afreecatv VOD 15 Korean BJ햄찡 gusdk2362 Sexy Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "Pxk9Vj6pEEE",
+        "title": "BJ햄찡 (gusdk2362) Dance #22"
+      },
+      {
+        "source": "youtube",
+        "vid": "9pLPDT6BTaw",
+        "title": "\"DDD\" - Dance Highlights by SOOP streamer BJ햄찡 (gusdk2362)! 🎶"
+      },
+      {
+        "source": "youtube",
+        "vid": "LJoaY0aDgVA",
+        "title": "Korean BJ햄찡 (gusdk2362) 💗 - 덜덜덜(DDD) Cover"
+      },
+      {
+        "source": "youtube",
+        "vid": "aaeauTAB_0Q",
+        "title": "BJ햄찡 (gusdk2362) TT Dance _ Korean BJ Oct 5th"
+      },
+      {
+        "source": "youtube",
+        "vid": "q5aKnOkPtCk",
+        "title": "[SOOPLive] BJ 햄찡 (gusdk2362) Bj Dance #2"
+      },
+      {
+        "source": "youtube",
+        "vid": "eXge4E8zsko",
         "title": "[AfreevaTV Live] SOOP BJ햄찡 黑珍 (gusdk2362) Bj Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12S9ZBkEir",
-        "title": "[AfreevaTV Live] BJ햄찡 黑珍 (gusdk2362) Bj Dance"
+        "source": "youtube",
+        "vid": "YmN8guRoVdI",
+        "title": "啊~BJ gusdk2362 #黑珍"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1WEovBjEBm",
-        "title": "[AfreevaTV Live] BJ햄찡 黑珍 (gusdk2362) Bj Dance 3"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV11cUTzvEUc",
-        "title": "SOOP gusdk2362 黑珍89"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1GkN869E9H",
+        "source": "youtube",
+        "vid": "UbgCrRnnJgs",
         "title": "[AfreevaTV Live] SOOP BJ햄찡 黑珍 (gusdk2362) Bj Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1gAdPBAEEj",
-        "title": "BJ黑珍"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ntsQ6GETr",
-        "title": "[AfreevaTV Live] SOOP BJ햄찡 黑珍 (gusdk2362) Bj Dance"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1KaykztEdy",
-        "title": "黑珍 gusdk2362 11-15"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1U6pc6GEf2",
-        "title": "黑珍摩托摇 [AfreevaTV Live] SOOP BJ햄찡  (gusdk2362) Bj Dance"
+        "source": "youtube",
+        "vid": "paDmMpoAz5I",
+        "title": "Korean BJ sexy dance | BJ햄찡Haemjjing(gusdk2362)黑珍 (14)"
       }
     ],
     "dates": [
@@ -674,7 +718,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-02"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/gu/gusdk2362/gusdk2362.jpg"
+    "avatar": "https://kkakd.com/media/images/d2c390e08a4f705a0ffcae41.jpg"
   },
   {
     "id": "smmms2002",
@@ -683,54 +727,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 8,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1iRjc6GEYU",
-        "title": "【smmms2002-乐雅】摩托摇"
+        "source": "youtube",
+        "vid": "FCLJoVj3D5U",
+        "title": "러아(smmms2002) 261208 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1igjg6PE9Z",
-        "title": "【smmms2002-乐雅】诱人 20min"
+        "source": "youtube",
+        "vid": "7u8FaM-GGaw",
+        "title": "kbj smmms2002-2026-10-21-5"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1wn1bBaEu6",
-        "title": "乐儿 smmms2002 2025-04-13 纯舞蹈剪辑"
+        "source": "youtube",
+        "vid": "cuRvGn5awcU",
+        "title": "KBJ BEST - smmms2002 Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1bXH5zfESx",
-        "title": "乐儿 smmms2002 2025-09-16_00-09"
+        "source": "youtube",
+        "vid": "bZ-VYTnsCyw",
+        "title": "러아♡(smmms2002) booty bounce"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1pYUYzzEXk",
-        "title": "smmms2002，很顶！"
+        "source": "youtube",
+        "vid": "MpNEQ4bxt4U",
+        "title": "KBJ 러아 (smmms2002) 🎈 Booty Bounce [4K60 ENHANCED]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1UAUpzJEia",
-        "title": "性感短裙 - smmms2002 - 261214直播剪辑"
+        "source": "youtube",
+        "vid": "FX-3LPbRx2E",
+        "title": "kbj smmms2002-2026-10-21-4"
       },
       {
-        "source": "bilibili",
-        "vid": "BV153UyzWEQn",
-        "title": "smmms2002_2025-01-06"
+        "source": "youtube",
+        "vid": "cD0Xmu-pQfE",
+        "title": "【smmms2002】 可爱女友的手冲教学 /热舞合集/抖胸合集/afreecatv/bj乐啊"
       },
       {
-        "source": "bilibili",
-        "vid": "BV152SAzGEef",
-        "title": "smmms2002_2024-11-21"
+        "source": "youtube",
+        "vid": "d3K8DRGoRLc",
+        "title": "KBJ | BJ 러아 smmms2002 | Ep. 52"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1FGkozSEm9",
-        "title": "smmms2002 拉雅 12-7 终于开播了"
+        "source": "youtube",
+        "vid": "iLQDc364WPQ",
+        "title": "kbj smmms2002 2026 04 20 6"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1bbCiz3EKN",
-        "title": "smmms2002 拉雅 12-8"
+        "source": "youtube",
+        "vid": "GN3EBLu8NT0",
+        "title": "KBJ | BJ 러아 smmms2002 | Ep. 104"
+      },
+      {
+        "source": "youtube",
+        "vid": "x5f83j7GgKI",
+        "title": "KBJ 러아 (smmms2002) 🎈 Camel by Camel [4K60 ENHANCED]"
+      },
+      {
+        "source": "youtube",
+        "vid": "4ayw7Mqie2o",
+        "title": "KBJ 러아 smmms2002  여캠 Highlight"
       }
     ],
     "dates": [
@@ -743,7 +797,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-08",
       "2026-12-07"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/sm/smmms2002/smmms2002.jpg"
+    "avatar": "https://kkakd.com/media/images/69fbbcf9dc709f9ef9e5abf6.jpg"
   },
   {
     "id": "eunyoung1238",
@@ -752,54 +806,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 18,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV137SrBdEp8",
-        "title": "Lei Ying eunyoung1238 black lace"
+        "source": "youtube",
+        "vid": "jeGmhdFv1hY",
+        "title": "kbj eunyoung1238 model bikini sexy dance vlog"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1h3Jw6GEZe",
-        "title": "【eunyoung1238-雷颖】这也太涩了吧"
+        "source": "youtube",
+        "vid": "uYOSqVKZVLU",
+        "title": "BJ 그릴래영 (eunyoung1238) Dance Highlight | SOOP"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ugCEBrEhF",
-        "title": "主播雷颖直播热舞"
+        "source": "youtube",
+        "vid": "SDxWlkI_aS4",
+        "title": "그릴래영 (eunyoung1238) Dance Compilation 2026-07-17"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1MdScztEWd",
-        "title": "雷颖 eunyoung1238 20261220"
+        "source": "youtube",
+        "vid": "yHE9it-XMzM",
+        "title": "그릴래영 (eunyoung1238) Dance Compilation 2026-06-09"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12xHt6yEz7",
-        "title": "eunyoung1238 直播时大走光，事后连说4次西巴后悔不已"
+        "source": "youtube",
+        "vid": "u4LBfMueZps",
+        "title": "EUNYOUNG1238 Korean Models' Hot Dance Highlights | Part09"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mrkszzEqE",
-        "title": "【性感豹纹内衣】雷颖(eunyoung1238) - 26年12月1日（直播片段）"
+        "source": "youtube",
+        "vid": "fTngAuYbblk",
+        "title": "eunyoung1238 07/10/2026 02 0009"
       },
       {
-        "source": "bilibili",
-        "vid": "BV132U4ziEhY",
-        "title": "2026-12-14eunyoung1238 雷颖 12-018"
+        "source": "youtube",
+        "vid": "AfshajnJKTs",
+        "title": "그릴래영 (eunyoung1238) Dance Compilation 2026-06-07"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1hdgZz4Eu8",
-        "title": "【eunyoung1238】2025-06-28"
+        "source": "youtube",
+        "vid": "jCYYdS-kLOg",
+        "title": "EUNYOUNG1238 Korean Models Hot 🥵 Dance Highlights | EUNYOUNG1238 Korean Models H"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1WNSwzHEeJ",
-        "title": "eunyoung1238 雷颖 12-20 42m"
+        "source": "youtube",
+        "vid": "yEC725WjbYs",
+        "title": "Korean Dance Compilation Eunyoung1238"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1yNCJzXExq",
-        "title": "eunyoung1238 雷颖 12-08 128m"
+        "source": "youtube",
+        "vid": "OkHlfd7cNyk",
+        "title": "그릴래영 (eunyoung1238) Dance Compilation 2026-06-10"
+      },
+      {
+        "source": "youtube",
+        "vid": "Zqc8AlEug00",
+        "title": "그릴래영(eunyoung1238) 261204 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "qphc-PRb0K4",
+        "title": "그릴래영 (eunyoung1238)"
       }
     ],
     "dates": [
@@ -822,7 +886,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/eu/eunyoung1238/eunyoung1238.jpg"
+    "avatar": "https://kkakd.com/media/images/346c138c5fb876aa6394ebb9.jpg"
   },
   {
     "id": "eli05021212",
@@ -831,54 +895,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 3,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1Xs421A7L5",
-        "title": "韩宝贝jinricp第二季第一期艾琳ELi个人直播秀"
+        "source": "youtube",
+        "vid": "Pm1U8KqLzcM",
+        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 06 4"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1va4y1Q7j1",
-        "title": "活泼的主播dnfdjssl2548 eli05021212"
+        "source": "youtube",
+        "vid": "CJ760a7DZgw",
+        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 16 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1fC4y127bw",
-        "title": "好漂亮啊dnfdjssl2548 eli05021212-20230630"
+        "source": "youtube",
+        "vid": "548MdLEsGYI",
+        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 02 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1bXEq6TE7b",
-        "title": "Eli 韩国bj艾莉 这也太可爱了吧"
+        "source": "youtube",
+        "vid": "RjExjQIpX5A",
+        "title": "【性感熱舞】斗鱼   Alice艾莉思  2019 09 20 6"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Uen8zPEMV",
-        "title": "eli05021212_20250815非完整版"
+        "source": "youtube",
+        "vid": "8XIs49PXfEk",
+        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 17 3"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1SYyAzpE2U",
-        "title": "【eli05021212-艾莉】纯欲   1211"
+        "source": "youtube",
+        "vid": "aZERne9qqVE",
+        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 08 30 12"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1bb1DzsEiJ",
-        "title": "【eli05021212-艾莉】我承认我彻底心动了   1129"
+        "source": "youtube",
+        "vid": "OTKZl6rzYKA",
+        "title": "艾莉絲-No.146_香肩短裙性感熱舞_超級大頭目_20081230.mp4"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1g2UPzMEvf",
-        "title": "韩国BJ eli05021212艾利 2026121403"
+        "source": "youtube",
+        "vid": "CoqgPdIK0-M",
+        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 18 4"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16hjbzkEvt",
-        "title": "艾莉eli05021212"
+        "source": "youtube",
+        "vid": "Ka0yNnSHHUw",
+        "title": "090711 週日大精采 － 艾莉絲熱舞  一刀未剪"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ESuk6GEE2",
-        "title": "eli05021212艾莉合集！还想看谁评论区留言！"
+        "source": "youtube",
+        "vid": "kJqH-eQ2J9w",
+        "title": "20120606 第16屆世新熱舞期末舞展【艾莉絲夢遊之境】- Hiphop老人+陳涵舞"
       }
     ],
     "dates": [
@@ -886,7 +950,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-07",
       "2026-12-02"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/6d81250f45df2bc1d67c3210.jpg"
   },
   {
     "id": "mooyoo",
@@ -895,54 +959,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 10,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1YV21BPEXf",
-        "title": "13（김우유mooyoo）韩国BJ热舞直播4k修复"
+        "source": "youtube",
+        "vid": "tAIp3krpMAc",
+        "title": "Yumwunsen glass noodles salad with mooyoo  (pork sausage)and chicken"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1j5yqByEmJ",
-        "title": "김우유mooyoo(milkkim123) 直播片段"
+        "source": "youtube",
+        "vid": "agDH7qtDtxY",
+        "title": "[ENG SUB] BANGKOK VLOG III: CAFE HOPPING (Bubble in the Forest, MooYoo Rosehouse"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1h3sxzME8u",
-        "title": "김우유mooyoo(milkkim123) 直播片段"
+        "source": "youtube",
+        "vid": "Q7bHn2IP6PQ",
+        "title": "master mooyoo"
       },
       {
-        "source": "bilibili",
-        "vid": "BV19NSjBoExZ",
-        "title": "mooyoo 第六期"
+        "source": "youtube",
+        "vid": "PhHRHje8Xnw",
+        "title": "🔴FILIPINO STORE TOUR @ MOOYOO"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1LazdBjEnp",
-        "title": "김우유mooyoo sooplive ( Sugar On My Tongue · Tyler, The Creator )"
+        "source": "youtube",
+        "vid": "RkyxT-miMWk",
+        "title": "Mooyoo Tumee"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1BV27B8E7W",
-        "title": "Korea bj mooyoo 1121"
+        "source": "youtube",
+        "vid": "XOIrgFmsLc4",
+        "title": "MooYooคาเฟ่นครปฐม ครัวซองต์หอมเนย #ครอบครัวคีตะ #114"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1vgmJBPEXT",
-        "title": "Korea bj mooyoo 1202"
+        "source": "youtube",
+        "vid": "bQgJUqzWXG4",
+        "title": "MooYoo ลงทุน 100 ล้าน นครปฐม l Kongstory"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZAWyzaEuj",
-        "title": "김우유mooyoo(milkkim123) 踩单车"
+        "source": "youtube",
+        "vid": "u7x5GrwdnYM",
+        "title": "KBJ | Korean BJ Dance | BJ김우유mooyoo(milkkim123) 內衣褲披白色罩衫"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1PVFMz2EMj",
-        "title": "mooyoo一展歌喉，记得要看完哦"
+        "source": "youtube",
+        "vid": "ov16HFKx8og",
+        "title": "KBJs dance (mooyoo)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV15PoEBQEdn",
-        "title": "[김우유mooyoo].[20260405223658].mp4_20260424_234756"
+        "source": "youtube",
+        "vid": "M2w9TUH96RQ",
+        "title": "Jinniu Nai (김우유 Mooyoo) – Sensual Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "AHS_-xcnBEU",
+        "title": "mooyoo"
+      },
+      {
+        "source": "youtube",
+        "vid": "U_1wpXfKqoI",
+        "title": "Mooyoo MilkKim — Whistle Dance"
       }
     ],
     "dates": [
@@ -957,7 +1031,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/075ad3cc5a27cd7fd3deb022.jpg"
   },
   {
     "id": "dlswldus107",
@@ -966,54 +1040,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 9,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1v5BtBcEvp",
-        "title": "dlswldus107 智妍 20251217 开火车"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1CBgx6BEw4",
-        "title": "dlswldus107 260722"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1TeVN6aEiZ",
-        "title": "乔智妍"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1nj4q63EJg",
-        "title": "dlswldus107_20260923"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1qhLt6SESn",
-        "title": "仁智妍 dlswldus107"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1wgs16hE7A",
-        "title": "#仁知渊 #dlswldus107 2026-11-07"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1JqdcBGEjz",
-        "title": "乔智妍 dlswldus107"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1vZc6zfEvi",
-        "title": "[dlswldus107]自制去水印处理3-12(2)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1pyK56cEme",
-        "title": "KBJ「乔智妍-dlswldus107」젼지연"
-      },
-      {
         "source": "youtube",
         "vid": "1CkoDcarwsY",
         "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 8 19 1170〉"
+      },
+      {
+        "source": "youtube",
+        "vid": "KOWg4TYe-p8",
+        "title": "KBJ 인지연 dlswldus107 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "9d5JkTBGDQ8",
+        "title": "KBJ 인지연 dlswldus107 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "BGOMMlK8Ijc",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 9 15  알려줄게 feat  설지안〉"
+      },
+      {
+        "source": "youtube",
+        "vid": "3ZMfuX1_9gI",
+        "title": "dlswldus107 26.11.11"
+      },
+      {
+        "source": "youtube",
+        "vid": "6aNB9fMuHYI",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 8 19  SUN OR SUCK〉"
+      },
+      {
+        "source": "youtube",
+        "vid": "DqROiuAc0L8",
+        "title": "【色狗嗅韓妞】KBJ｜防禦力全面歸零！dlswldus107 火辣高腰丹寧短褲配吊帶，重力壓迫炸裂！極致視角直擊魅力暴走瞬間！ #SOOPTV #KBJ #so"
+      },
+      {
+        "source": "youtube",
+        "vid": "e-J63iOl7pk",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 8 19〉"
+      },
+      {
+        "source": "youtube",
+        "vid": "wNXVGxkfnNI",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 9 15  EDM〉"
+      },
+      {
+        "source": "youtube",
+        "vid": "oyz633gJg74",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 8 20〉"
+      },
+      {
+        "source": "youtube",
+        "vid": "UmheiP6eAzA",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 8 19  Supernova Love Grav"
+      },
+      {
+        "source": "youtube",
+        "vid": "R2s-s5S3PtA",
+        "title": "《4K》  KBJ dlswldus107 인지연JYEON dance   〈Live Date 2026 8 19 10910〉"
       }
     ],
     "dates": [
@@ -1027,7 +1111,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/dl/dlswldus107/dlswldus107.jpg"
+    "avatar": "https://kkakd.com/media/images/c0fb75f8be7c77e5f60143e6.jpg"
   },
   {
     "id": "crazycatsss",
@@ -1036,54 +1120,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 8,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1FK5R6ZEwo",
-        "title": "crazycatsss"
+        "source": "youtube",
+        "vid": "0V7JQ4FOJaE",
+        "title": "재희(crazycatsss) 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Rfk1BZEZ9",
-        "title": "在熙 crazycatsss 2025-11-10"
+        "source": "youtube",
+        "vid": "kApKi4FpksU",
+        "title": "재희(crazycatsss) 3"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1wz421h79V",
-        "title": "BJ crazycatsss 在熙"
+        "source": "youtube",
+        "vid": "Tr1SGWuRLRM",
+        "title": "【色狗嗅韓妞】KBJ｜Crazycatsss 極致黑網誘惑！戰袍快撐不住了，這尺度真的能播嗎？"
       },
       {
-        "source": "bilibili",
-        "vid": "BV137421Z72d",
-        "title": "【韩国AF主播】在熙热舞156"
+        "source": "youtube",
+        "vid": "QzwRpADQCHU",
+        "title": "재희(crazycatsss) 4"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1iF1YBhEnB",
-        "title": "在熙"
+        "source": "youtube",
+        "vid": "wCN218XcreU",
+        "title": "재희(crazycatsss) 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mohm6tEHG",
-        "title": "BJ crazycatsss"
+        "source": "youtube",
+        "vid": "8xU_iRWkyss",
+        "title": "【色狗嗅韓妞】KBJ｜crazycatsss 黑色綁帶極限勒肉！深V溢出感挑戰防禦力直接歸零 #SOOPTV #KBJ #sooplive #BJ #soop "
       },
       {
-        "source": "bilibili",
-        "vid": "BV1vi421a7m7",
-        "title": "BJ crazycatsss 杰希"
+        "source": "youtube",
+        "vid": "m2QU_3rlnLw",
+        "title": "KBJ Dance crazycatsss #01 | what took you so long (STAGE)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1YJ89zPE5o",
-        "title": "在熙_5"
+        "source": "youtube",
+        "vid": "BJRbLVsh7Bw",
+        "title": "【色狗嗅韓妞】KBJ｜Crazycatsss 緊身透光平口裙！咬指挑逗X肉感暴走，視覺重力壓迫防禦力直接歸零！"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mBvmBvEV9",
-        "title": "BJ在熙 crazycatsss 003  三连发"
+        "source": "youtube",
+        "vid": "tGmqfIRfOkM",
+        "title": "【色狗嗅韓妞】KBJ｜crazycatsss 紅色馬甲極限誘惑！窒息式「重力擠壓」視角，這波誠意色狗看到命都沒了！"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xmWnz5EBd",
-        "title": "在熙 crazycatsss 04"
+        "source": "youtube",
+        "vid": "cEif3SuKzvw",
+        "title": "【色狗嗅韓妞】KBJ｜crazycatsss 極限修身舞台熱舞套裝！誠意滿滿！舞蹈節奏與畫面張力同步飆破極限！ #SOOPTV #KBJ #sooplive #"
+      },
+      {
+        "source": "youtube",
+        "vid": "gui8VLLicFY",
+        "title": "【色狗嗅韓妞】KBJ｜crazycatsss 貓耳抹胸極限重力壓迫！超兇巨乳狂野托胸溢出感炸裂、防禦力歸零快走光懸念解禁！ #SOOPTV #KBJ #soop"
+      },
+      {
+        "source": "youtube",
+        "vid": "VJ9IrhG9gXY",
+        "title": "【色狗嗅韓妞】KBJ｜crazycatsss 黃色交叉掛脖露胸戰袍重力壓迫炸裂！超兇雙峰水滴鏤空溢出、貓耳扭腰險走光懸念解禁！ #SOOPTV #KBJ #so"
       }
     ],
     "dates": [
@@ -1096,7 +1190,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/cr/crazycatsss/crazycatsss.jpg"
+    "avatar": "https://kkakd.com/media/images/0b6e3e4dcebc9071f1ccb4c8.jpg"
   },
   {
     "id": "feel0100",
@@ -1105,54 +1199,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 8,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV16x4y1W7z1",
-        "title": "2024.05.14艾丽莎 feel0100"
+        "source": "youtube",
+        "vid": "COBTsPvS53k",
+        "title": "feel0100  海量主播录屏 请看简介，会员裙尺度更大更多，韩国主播都有录屏更新，"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1BenMz9Eqi",
-        "title": "아리샤-feel0100"
+        "source": "youtube",
+        "vid": "_DXl23_QVqs",
+        "title": "feel0100  海量主播录屏 请看简介，会员裙尺度更大更多，韩国主播都有录屏更新，"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1jK9eBRE3C",
-        "title": "BJ  feel0100"
+        "source": "youtube",
+        "vid": "ilWLAi0xp4w",
+        "title": "feel0100"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mXx56WEn1",
-        "title": "아리샤♥-feel0100_2026-10-27_14-56-01_000"
+        "source": "youtube",
+        "vid": "mj3zx4PMdLE",
+        "title": "feel0100  海量主播录屏 请看简介，会员裙尺度更大更多，韩国主播都有录屏更新，"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Fy4y1r78e",
-        "title": "afreecatv韩国女主播阿丽莎直播间录制舞蹈4_性感857"
+        "source": "youtube",
+        "vid": "evzhO-ltRoU",
+        "title": "feel0100"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12Hgg6NEfn",
-        "title": "soop  feel0100  아리샤  阿丽莎 0814  32min"
+        "source": "youtube",
+        "vid": "vapfcKaG23Q",
+        "title": "feel0100"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1hk5M62EhM",
-        "title": "【feel0100-阿丽莎】金色攻速装"
+        "source": "youtube",
+        "vid": "7VW-SM61T2Y",
+        "title": "feel0100  海量主播录屏 请看简介，会员裙尺度更大更多，韩国主播都有录屏更新，"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1psME67Emg",
-        "title": "feel0100_ 아리샤 20260625234724_2"
+        "source": "youtube",
+        "vid": "u7xhh5hbPwA",
+        "title": "Korean BJ sexy dance | BJ아리샤阿丽莎Arisha(feel0100) 3"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1JCQGBAENW",
-        "title": "BJ阿丽莎（8）"
+        "source": "youtube",
+        "vid": "62SJtgeHleo",
+        "title": "kbj feel0100 - l1nk in b1o"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1HVgw6BEem",
-        "title": "【feel0100-阿丽莎】⭐⭐⭐ 涩    0813"
+        "source": "youtube",
+        "vid": "ux9To9DNgtM",
+        "title": "Korean BJ sexy dance | BJ아리샤阿丽莎Arisha(feel0100) 6"
+      },
+      {
+        "source": "youtube",
+        "vid": "t5-Z5gVCbyE",
+        "title": "feel0100  海量主播录屏 请看简介，会员裙尺度更大更多，韩国主播都有录屏更新，"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZkVZv_8ebjw",
+        "title": "Korean BJ sexy dance | BJ아리샤阿丽莎Arisha(feel0100) 22"
       }
     ],
     "dates": [
@@ -1165,7 +1269,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-09",
       "2026-12-06"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/fe/feel0100/feel0100.jpg"
+    "avatar": "https://kkakd.com/media/images/2ec2e58082f5188ba0521b0a.jpg"
   },
   {
     "id": "rlrlvkvk123",
@@ -1173,26 +1277,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 8,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1WXSkBDEBL",
-        "title": "【rlrlvkvk123 冬天】高质量韩国女主播 bj 热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1NxQuYBEJv",
-        "title": "冬天 kyul365 20250127"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1a5W76FEML",
-        "title": "一条封神说不上 但是韩国主播冬天靠这个舞蹈也获得资源了"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xmMg68Ehr",
-        "title": "soop rlrlvkvk123 2026-07-05 213756"
-      },
       {
         "source": "youtube",
         "vid": "q4_G7SZMO10",
@@ -1222,6 +1306,36 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "6noDC3LVaEk",
         "title": "rlrlvkvk123 20260728"
+      },
+      {
+        "source": "youtube",
+        "vid": "fJu4aRrJaGo",
+        "title": "BJ 겨우디 (rlrlvkvk123) - Booty Bounce Twerking 트워킹"
+      },
+      {
+        "source": "youtube",
+        "vid": "9iUzEEhvvpE",
+        "title": "rlrlvkvk123 20260502"
+      },
+      {
+        "source": "youtube",
+        "vid": "-716d7MfCUw",
+        "title": "【色狗嗅韓妞】KBJ｜rlrlvkvk123 暗黑惡魔裝極限釋放，這深V皮衣根本是視覺核彈！"
+      },
+      {
+        "source": "youtube",
+        "vid": "M4X8frCum50",
+        "title": "rlrlvkvk123 20260922"
+      },
+      {
+        "source": "youtube",
+        "vid": "NHCme7CVyRw",
+        "title": "rlrlvkvk123 20260629"
+      },
+      {
+        "source": "youtube",
+        "vid": "nwYs5-0bCVI",
+        "title": "rlrlvkvk123  Winter kyul365 冬天 ·  五木花叢 [ soop - twitch - Dance - AfreecTV - KBJ "
       }
     ],
     "dates": [
@@ -1234,7 +1348,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-02"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/rl/rlrlvkvk123/rlrlvkvk123.jpg"
+    "avatar": "https://kkakd.com/media/images/c3f4108119e2179f0bd79bd1.jpg"
   },
   {
     "id": "yuriyuri413",
@@ -1243,54 +1357,24 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 15,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1yvLf67ExC",
-        "title": "Panda主包 夏悦 yuriyuri413"
+        "source": "youtube",
+        "vid": "6J8GqMBHBGk",
+        "title": "【色狗嗅韓妞】KBJ｜頂級視覺壓迫感！yuriyuri413 惹火網紗拼接深V熱舞服熱舞，身段極致舒展！每一個卡點重音都撼動全場！ #SOOPTV #KBJ #"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1a6Nt67EGg",
-        "title": "【yuriyuri413-夏律】白"
+        "source": "youtube",
+        "vid": "bjHj5LBdHF4",
+        "title": "【オリジナル曲】君にだけ、素直じゃない。／夏律【恋愛バラード・Full MV】"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1qNbE6XEUf",
-        "title": "她笑得好甜   Pandatv  yuriyuri413  하율  夏律  0905  21min"
+        "source": "youtube",
+        "vid": "0ENQgv_0XWY",
+        "title": "GCCCG   金夏律所 法律讲座掠影  4月15日"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Jv3q6PEug",
-        "title": "Pandatv  yuriyuri413  하율  夏律"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1BFZLBQEqV",
-        "title": "[yuriyuri413]自制去水印处理2-14(2)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1qwZLBJEjn",
-        "title": "[yuriyuri413]自制去水印处理2-14"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV14KF6zrEFP",
-        "title": "[yuriyuri413]自制去水印处理2-6（3）"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1MAF6zCE4G",
-        "title": "[yuriyuri413]自制去水印处理2-6"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV11k896MEB2",
-        "title": "Pandatv  yuriyuri413  하율  夏律  0825  25min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1oSGB6iEeN",
-        "title": "【yuriyuri413 -夏律】呼之欲出"
+        "source": "youtube",
+        "vid": "ZPm3PggZ9C0",
+        "title": "我與我家的GPT 夏律一合作的影片。"
       }
     ],
     "dates": [
@@ -1310,7 +1394,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-02"
     ],
-    "avatar": "https://media.streamarchive.io/liverecorder-pandalive/pandalive/yuriyuri413/2026-08-18_00-02-34/preview.jpg"
+    "avatar": "https://kkakd.com/media/images/0f2331be93e8e4313f18891f.webp"
   },
   {
     "id": "alswl2208",
@@ -1319,54 +1403,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 11,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1rVjz6REDJ",
-        "title": "闵智有"
+        "source": "youtube",
+        "vid": "qY8WRMBW3aw",
+        "title": "민지유(alswl2208) 261207 dance highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1jwnJ6KEo9",
-        "title": "alswl2208"
+        "source": "youtube",
+        "vid": "hlM4UOpTu6E",
+        "title": "민지유(alswl2208) 261009 dance highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mGRFB2E4j",
-        "title": "BJ   alswl2208"
+        "source": "youtube",
+        "vid": "R5yRyhhhs4M",
+        "title": "alswl2208    2026 09 17"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1phkZzxEg7",
-        "title": "#alswl2208  2026-12-06  直播切片"
+        "source": "youtube",
+        "vid": "ipmlHHq2uow",
+        "title": "민지유(alswl2208) 261208 dance highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1e24bzZEf9",
-        "title": "闵智有 민지유 alswl2208 25091103"
+        "source": "youtube",
+        "vid": "IxEGg4Sp1dc",
+        "title": "white top with black accents - alswl2208"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1dFt66kEYq",
-        "title": "符合原著   soop  alswl2208  민지유  闵智有  0904  22min"
+        "source": "youtube",
+        "vid": "C-92-1vLZ7Y",
+        "title": "야시시 - NS Yoon-G | dance by alswl2208"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1yuxvzWEjM",
-        "title": "闵智有 민지유 alswl2208 25092503"
+        "source": "youtube",
+        "vid": "hGSEcKFA2u4",
+        "title": "민지유 (alswl2208)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Fc4HzjEY3",
-        "title": "闵智有 민지유 alswl2208 25090110"
+        "source": "youtube",
+        "vid": "cx0H9j4TF0U",
+        "title": "민지유(alswl2208) 261116 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1GdvrBfEpb",
-        "title": "【alswl2208 纪玉敏】高质量 韩国 女主播 bj 热舞"
+        "source": "youtube",
+        "vid": "GAgG2KI5dNo",
+        "title": "直播 alswl2208 296970243 서은하♡ 20260908170236 cut merged 1788878129344"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Wb4bzgE7K",
-        "title": "闵智有 민지유 alswl2208 25090701"
+        "source": "youtube",
+        "vid": "AVk6ZTA8ylI",
+        "title": "直播 alswl2208 295695415 서은하♡ 20260719193353 00 53 36 863 00 57 34 049"
+      },
+      {
+        "source": "youtube",
+        "vid": "VPtTpL15uls",
+        "title": "Tight Blue Dress - alswl2208"
+      },
+      {
+        "source": "youtube",
+        "vid": "-uyX01kyM-g",
+        "title": "kbj 민지유 alswl2208 sexydance"
       }
     ],
     "dates": [
@@ -1382,7 +1476,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/al/alswl2208/alswl2208.jpg"
+    "avatar": "https://kkakd.com/media/images/0bd3f26760156b20693f2aef.jpg"
   },
   {
     "id": "dlsgk1763",
@@ -1390,46 +1484,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 11,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1vjD7BAEnm",
-        "title": "尤妮娜_dlsgk1763"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1741iz8E8a",
-        "title": "dLsgk1763"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1g8pM6NE7s",
-        "title": "dlsgk1763"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV193eK6ZEVr",
-        "title": "【dlsgk1763 -尤尼娜】烧烧的  0916 24min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1apeH6iE6X",
-        "title": "烧烧的  soop  dlsgk1763  유니나  尤尼娜  0915 18min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1kpoxBQExs",
-        "title": "尤尼娜 完 整 版 看 小 店"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1dJSFzAE3L",
-        "title": "尤尼娜 유니나 dlsgk1763 20261119-03"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1EZUaBCEAN",
-        "title": "dlsgk1763 尤尼娜 07"
-      },
       {
         "source": "youtube",
         "vid": "SVsrBZ97NuY",
@@ -1439,6 +1493,56 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "FJCxXVNnyJ4",
         "title": "dlsgk1763 20260924"
+      },
+      {
+        "source": "youtube",
+        "vid": "mcFydsfAeGo",
+        "title": "dlsgk1763 20261007"
+      },
+      {
+        "source": "youtube",
+        "vid": "ai7rfAxgqfo",
+        "title": "dlsgk1763 20260618"
+      },
+      {
+        "source": "youtube",
+        "vid": "Mx4jS87TA4Q",
+        "title": "BJ 유니나♥ dlsgk1763 - 20251225"
+      },
+      {
+        "source": "youtube",
+        "vid": "C_EMGbMW0Y8",
+        "title": "dlsgk1763 20261002"
+      },
+      {
+        "source": "youtube",
+        "vid": "jEnt6ZFXAd4",
+        "title": "SOOP 유니나 dlsgk1763"
+      },
+      {
+        "source": "youtube",
+        "vid": "b0nzm54fz24",
+        "title": "dlsgk1763 20260921"
+      },
+      {
+        "source": "youtube",
+        "vid": "kokwFAFLppQ",
+        "title": "유니나♥ dlsgk1763 Party Train  2024-10-17"
+      },
+      {
+        "source": "youtube",
+        "vid": "zrtlsD3aiMo",
+        "title": "【KBJ】 dlsgk1763  유니나♥ 20240424   BGM：superstar  TG交流群@Dawang_K"
+      },
+      {
+        "source": "youtube",
+        "vid": "WwpxA17rChU",
+        "title": "BJ 유니나♥ dlsgk1763 - 250128"
+      },
+      {
+        "source": "youtube",
+        "vid": "hKxiyDymCx0",
+        "title": "dlsgk1763 20261001"
       }
     ],
     "dates": [
@@ -1454,7 +1558,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/dl/dlsgk1763/dlsgk1763.jpg"
+    "avatar": "https://kkakd.com/media/images/882a7a4c7954d4aabb403fb8.webp"
   },
   {
     "id": "navi04",
@@ -1462,41 +1566,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 10,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1E1tG6MEkZ",
-        "title": "太太，你也不想被你丈夫知道吧 soop navi04 류안 朵拉米 0901 42min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1535z6uEzM",
-        "title": "【navi04 -朵拉米】QQ弹弹"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV17k5A6GEY8",
-        "title": "【navi04-朵拉米】7 8 5"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ubMB6jEwh",
-        "title": "【navi04-朵拉米】涩"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1iaWiz6EFE",
-        "title": "navi04 (3)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1JktG6gEe1",
-        "title": "【navi04-朵拉米】太太，你也不想~~   0901  42min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1MuY56uEvK",
-        "title": "2026-09-08_02-00-47-navi04"
-      },
       {
         "source": "youtube",
         "vid": "ZueY7u2vFo4",
@@ -1511,6 +1580,51 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "nvXhxUtPFZQ",
         "title": "navi04 20240627"
+      },
+      {
+        "source": "youtube",
+        "vid": "y5lPlr3qC-0",
+        "title": "KBJ  도라미   navi04  朵拉米    Sexy bandeau dresst 吊带短裙巨乳诱惑 260324"
+      },
+      {
+        "source": "youtube",
+        "vid": "aXZWKxOLbZo",
+        "title": "류안(navi04) 261115 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "sFVyYp0SVxY",
+        "title": "navi04"
+      },
+      {
+        "source": "youtube",
+        "vid": "B7LXAqWGRVg",
+        "title": "【도라미/混剪】Superstar (ANAKIN Bootleg) ~｜Dolami navi04 朵拉 也拉米｜韩国BJ AfreecaTV｜性感热舞 Se"
+      },
+      {
+        "source": "youtube",
+        "vid": "53KH5FARGaw",
+        "title": "Korean BJ Navi04 BJ 朵拉 Dancing in White Shorts UnderB0b"
+      },
+      {
+        "source": "youtube",
+        "vid": "RUIsyxV63s0",
+        "title": "【도라미/混剪】跳个科目三~｜一笑江湖｜Dolami navi04 也拉米｜韩国BJ AfreecaTV｜性感热舞 Sexy Dance｜ViewingCat"
+      },
+      {
+        "source": "youtube",
+        "vid": "sFn1wz4xAXU",
+        "title": "【도라미/混剪】Gambare Gambare Senpai ~｜Dolami navi04 朵拉 也拉米｜韩国BJ AfreecaTV｜性感热舞 Sexy D"
+      },
+      {
+        "source": "youtube",
+        "vid": "-muHVMi0iZY",
+        "title": "navi04 普拉米 ·  五木花叢 [ soop - twitch - Dance - AfreecTV - KBJ ]"
+      },
+      {
+        "source": "youtube",
+        "vid": "gBAJLhaSKR0",
+        "title": "AfreecaTV KBJ 도라미♥ | @navi04"
       }
     ],
     "dates": [
@@ -1525,7 +1639,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-03"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/na/navi04/navi04.jpg"
+    "avatar": "https://kkakd.com/media/images/25a463f72229c168a327e7fb.jpg"
   },
   {
     "id": "sunaang",
@@ -1533,11 +1647,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 9,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV12LKf6ZEzd",
-        "title": "Sunaang-Zone Ankha (Original)"
-      },
       {
         "source": "youtube",
         "vid": "EiGPN4QYHiY",
@@ -1582,6 +1691,21 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "YRPqUyaGwMQ",
         "title": "sunaang 2026 06 30 8"
+      },
+      {
+        "source": "youtube",
+        "vid": "0sUWobI_5Og",
+        "title": "Triplog/ Visit to Iceland!!,얼음의 땅- 아이슬란드 여행기 [SUNAANG 수냥]"
+      },
+      {
+        "source": "youtube",
+        "vid": "f95yj2T17H8",
+        "title": "SOOP 서나앙 sunaang dance 하이라이트 6"
+      },
+      {
+        "source": "youtube",
+        "vid": "3dPGwpDbUy0",
+        "title": "SOOP 서나앙 sunaang dance 하이라이트 4"
       }
     ],
     "dates": [
@@ -1595,7 +1719,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-03"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/su/sunaang/sunaang.jpg"
+    "avatar": "https://kkakd.com/media/images/685a5f95f965d03df6defbc4.jpg"
   },
   {
     "id": "其她-other",
@@ -1604,24 +1728,14 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 21,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1Z6421g7CN",
-        "title": "韩国BJ 雷颖，【热舞剪辑】合集1-8"
+        "source": "youtube",
+        "vid": "_1nZ8fgQl3E",
+        "title": "歐尼醬及其她舞者精彩熱舞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV11X59z2Emk",
-        "title": "Jeehyeoun (20250324)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1jNukzpE5p",
-        "title": "[JINRICP Live Stream Highlights] Korean dance group JINRICP"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Br421L7aL",
-        "title": "【Bobo】韩国主播小姐姐 BoBo热舞"
+        "source": "youtube",
+        "vid": "3Bx8aIleC44",
+        "title": "姑娘突然提出要去小伙家，可家里有其她女人，看小伙怎么急中生智"
       }
     ],
     "dates": [
@@ -1671,16 +1785,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "crystal85 20260103"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Hb44zaEUr",
-        "title": "박히꼬♥(crystal85)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1bDW4ziEL3",
-        "title": "박히꼬♥(crystal85)"
-      },
-      {
         "source": "youtube",
         "vid": "3nq5iro3QjM",
         "title": "Redlight - UNTAPED | dance by crystal85"
@@ -1704,6 +1808,26 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "g1FCjM8zQ0o",
         "title": "kbj crystal85 2026 11 16 6"
+      },
+      {
+        "source": "youtube",
+        "vid": "3fdeWw8k3J8",
+        "title": "kbj crystal85 2026 11 22 4"
+      },
+      {
+        "source": "youtube",
+        "vid": "RQJsdqGrLfg",
+        "title": "kbj crystal85 2026 11 22 5"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZXNlvA4oqNs",
+        "title": "kbj crystal85 2026 11 22 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "hRmNMUOA1ds",
+        "title": "kbj crystal85 2026 11 22 3"
       }
     ],
     "dates": [
@@ -1723,7 +1847,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/cr/crystal85/crystal85.jpg"
+    "avatar": "https://kkakd.com/media/images/9ed19acefc7e77cdf8e43864.jpg"
   },
   {
     "id": "muse77",
@@ -1737,49 +1861,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "[BJ KR] @muse77 E.K.U Sexy Hot Dance🔥"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1RN836YEZT",
-        "title": "muse77"
+        "source": "youtube",
+        "vid": "W5DAcLYp0Ew",
+        "title": "Jeux Interdits by Muse77"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ErE86aE62",
-        "title": "muse77"
+        "source": "youtube",
+        "vid": "ND1l723dmp8",
+        "title": "#MuniiverseMuse77 The beautiful morning of Shimla, India"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1GUsH6jErT",
-        "title": "[韩国Muse77]更多内容Wechat搜小程序 数字舞夹"
+        "source": "youtube",
+        "vid": "KW7MvRnCJbY",
+        "title": "MuniiverseMuse77  Uncovering Marketing's Many Faces"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1kvj66bEEj",
-        "title": "muse77"
+        "source": "youtube",
+        "vid": "JOHYm5eEtb8",
+        "title": "#travel MuniiverseMuse77 Unleash its beauty by a peacock in Bird park,  Malaysia"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1G2U4ziEa8",
-        "title": "afreecatv_muse77"
+        "source": "youtube",
+        "vid": "GkloQllDfko",
+        "title": "#travel MuniiverseMuse77  Bhulbhulaiya, UP, India"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1sqCBzCEHh",
-        "title": "潮女妖明珠夫人vs罗网刺客"
+        "source": "youtube",
+        "vid": "iPziVYtU9cA",
+        "title": "20151005鄭麗君質詢馮明珠院長 違法訪中、假公務真觀光！"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ARSKzeE5a",
-        "title": "比冬天和圣诞先来的是玫瑰米兰达掌上明珠高跟鞋"
+        "source": "youtube",
+        "vid": "-N1x2TE1Zs4",
+        "title": "【TVBS】「不願造成困擾」　馮明珠請辭北京故宮顧問"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1hwmnBbEAu",
-        "title": "sumin2005 明珠 01"
+        "source": "youtube",
+        "vid": "tGUihKHFhsI",
+        "title": "接任新職引爭議 馮明珠向北京故宮請辭 20161004 公視晚間新聞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1iCyPzvEXt",
-        "title": "AIGC短片《明珠》｜中式微恐"
+        "source": "youtube",
+        "vid": "RiHpvOzo-SE",
+        "title": "【TVBS】卸任3個月　馮明珠任北京故宮顧問惹議"
       }
     ],
     "dates": [
@@ -1799,7 +1923,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/mu/muse77/muse77.jpg"
+    "avatar": "https://kkakd.com/media/images/5db39d04af6dffe2fd2f2c4d.jpg"
   },
   {
     "id": "sjy454562",
@@ -1826,6 +1950,16 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "pZK7MI81zQc",
         "title": "Your Playlist Just Got a Present  | 4K Dance | sjy454562"
+      },
+      {
+        "source": "youtube",
+        "vid": "1dW4C-GEd34",
+        "title": "亚特兰大千艺喵舞团的时装秀“浪漫假日”"
+      },
+      {
+        "source": "youtube",
+        "vid": "x9f0HnrS7_I",
+        "title": "千艺喵舞团马年小聚“亲爱的你呀，来跳个舞吧..”"
       }
     ],
     "dates": [
@@ -1844,7 +1978,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/a9ab9d2854a1f2c29096d42f.jpg"
   },
   {
     "id": "hanalove",
@@ -1852,41 +1986,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "PandaTV",
     "archives": 13,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1sseV6AEeU",
-        "title": "【hanalove -韩恩瑟】什么颜色没看清  0914 37min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tFta66ECj",
-        "title": "【hanalove-韩恩瑟】涩⭐⭐⭐   0831  33min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1NS8A6aEh4",
-        "title": "【hanalove-韩恩瑟】涩⭐⭐⭐ 0820 24min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1XhbB6qErq",
-        "title": "【hanalove-韩恩瑟】涩⭐⭐⭐   0817  30min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1U9886kEi9",
-        "title": "【hanalove-韩恩瑟】涩⭐⭐⭐⭐   0823  71min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV167tp6TEXs",
-        "title": "【hanalove-韩恩瑟】涩⭐⭐⭐⭐   0829  67min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV19S4m6tERw",
-        "title": "【hanalove-韩恩瑟】涩⭐⭐⭐⭐   0829  71min"
-      },
       {
         "source": "youtube",
         "vid": "FGAKMH_YKE4",
@@ -1901,6 +2000,11 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "6zKUld44zDU",
         "title": "An experiment-  How You Like That - rearrangement (HanaLove edit)"
+      },
+      {
+        "source": "youtube",
+        "vid": "HsZji9KE0jQ",
+        "title": "[PENUP] Hall Of Fame of April 2023, @HANALOVE"
       }
     ],
     "dates": [
@@ -1918,7 +2022,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/720afa42d09bb3957b6f0b65.jpg"
   },
   {
     "id": "vvkk80",
@@ -1942,39 +2046,24 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "[캐치][剪辑]vvkk80"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1rJWC6QEgU",
-        "title": "강한빛 (vvkk80) Korean BJ  8 Nov 2026, 2026-11-08"
+        "source": "youtube",
+        "vid": "MTdTEU13O1k",
+        "title": "#vvkk80 20260613 5"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1XnE36AEKu",
-        "title": "vvkk80"
+        "source": "youtube",
+        "vid": "mevFI0-66I0",
+        "title": "#vvkk80 20260613 9"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1KpU6z8EEz",
-        "title": "vvkk80_20261221_compilation"
+        "source": "youtube",
+        "vid": "E6CLlFfyEOI",
+        "title": "#vvkk80 20260613 7"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1AquQ6GEMG",
-        "title": "Vvkk80-Ahegao"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1PxaZ6WESd",
-        "title": "vvkk80_vvkk80_vvkk80_Sooplive_20260816_1"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1aeKn6wE1s",
-        "title": "[Korean bj dance] 韩碧-강한빛-vvkk80"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1sxaZ6WE75",
-        "title": "vvkk80_vvkk80_vvkk80_Sooplive_20260814_1"
+        "source": "youtube",
+        "vid": "nFBjI7C49wk",
+        "title": "#韩碧 #vvkk80 20260613 8"
       }
     ],
     "dates": [
@@ -1992,7 +2081,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/vv/vvkk80/vvkk80.jpg"
+    "avatar": "https://kkakd.com/media/images/52fc1f110bbc34cb7dfdfb1c.jpg"
   },
   {
     "id": "lindao3o",
@@ -2016,39 +2105,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "서하빈♡（lindao3o）251231 kokain"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1N7FyzSEqB",
-        "title": "KBJ-lindao3o"
+        "source": "youtube",
+        "vid": "fkWcjd9GWrI",
+        "title": "KBJ-lindao3o - 서하빈 Dance (2026.11.07)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12ML267EoR",
-        "title": "【lindao3o-苏夏彬 】包反差的"
+        "source": "youtube",
+        "vid": "Dy7gaczlFbc",
+        "title": "4K KBJ | lindao3o 침입자 | “Scandal” by Oner | Loop"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1opAezjEm1",
-        "title": "KBJ-lindao3o"
+        "source": "youtube",
+        "vid": "_jDliYSL8Z0",
+        "title": "KBJ 서하빈 lindao3o 여캠 Highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1CZcAzPEvB",
-        "title": "KBJ-lindao3o"
+        "source": "youtube",
+        "vid": "htwhduZNXZk",
+        "title": "BJ lindao3o  서하빈"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1LzbG6KE1r",
-        "title": "【lindao3o -苏夏彬】蓝 0907 29min"
+        "source": "youtube",
+        "vid": "ptSYQk6-GJw",
+        "title": "KBJ  lindao3o"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mJGe66EZm",
-        "title": "【lindao3o-苏夏彬】年纪轻轻怎么就有少妇感"
+        "source": "youtube",
+        "vid": "nkYCEjIy-MY",
+        "title": "서하빈♡lindao3o 251230"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1QeYk6RE4n",
-        "title": "lindao3o夏彬 260912"
+        "source": "youtube",
+        "vid": "K_BffkypuIM",
+        "title": "KBJ-lindao3o - 서하빈 Dance (2026.10.20)"
+      },
+      {
+        "source": "youtube",
+        "vid": "ehaZSKV1_6Y",
+        "title": "KBJ-lindao3o - 서하빈 Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "u7Q9jd91cAM",
+        "title": "KBJ-lindao3o - 서하빈 Dance (2026.6.18)"
       }
     ],
     "dates": [
@@ -2065,7 +2164,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/li/lindao3o/lindao3o.jpg"
+    "avatar": "https://kkakd.com/media/images/2333d2aeb8d24bedf26a422d.jpg"
   },
   {
     "id": "yunhee1222",
@@ -2089,39 +2188,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "KBJ-yunhee1222 dance Hold Up"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Y3h96WEDn",
-        "title": "韩国 Korean BJ 金艺瑟 #yesall12 #yunhee1222"
+        "source": "youtube",
+        "vid": "qtpDY58-N6I",
+        "title": "sooplive 🎵 金艺瑟💗yunhee1222💗깅예솔 🎵 理想型身材 | 跳的真好看 🌟情趣短裙🌟黑丝露臀"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1vj496LERf",
-        "title": "soop  yunhee1222  깅예솔  金艺瑟   0829  17min"
+        "source": "youtube",
+        "vid": "QpSYd7xDgpM",
+        "title": "【깅예솔】Booty Bounce、몸매 Mommae、Redlight #yunhee1222 #yes_top"
       },
       {
-        "source": "bilibili",
-        "vid": "BV193YfzREXe",
-        "title": "【非完整片段】yunhee1222 - 250718"
+        "source": "youtube",
+        "vid": "vTlPcpuL2Yw",
+        "title": "깅예솔 yunhee1222 20261207 dance2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1a3N4ztEZG",
-        "title": "韩国BJ云希yunhee1222（竖屏）"
+        "source": "youtube",
+        "vid": "txFE2xIxT5M",
+        "title": "KBJ 깅예솔 261017 [yunhee1222]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1LgYfz4EET",
-        "title": "【非完整片段】yunhee1222 - 250525"
+        "source": "youtube",
+        "vid": "dsgpwfhnIjs",
+        "title": "BJ 깅예솔(yunhee1222)🔥 sooplive - AfreecaTV Korean BJ Fable"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1czx16eEmd",
-        "title": "韩国 Korean BJ 金艺瑟 #yesall12 #yunhee1222 男友衬衫"
+        "source": "youtube",
+        "vid": "SPol6lALdaA",
+        "title": "BJ 깅예솔(yunhee1222)🔥 sooplive - AfreecaTV KoreanBj Fable"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1TFMJ6WEph",
-        "title": "yunhee1222 260615"
+        "source": "youtube",
+        "vid": "4lONX21RoOU",
+        "title": "깅예솔(yunhee1222) - Superstar [2025.09.06]"
+      },
+      {
+        "source": "youtube",
+        "vid": "IKjazTCt6gk",
+        "title": "Gye-sol Gung yunhee1222 11/12/2026 dance1"
+      },
+      {
+        "source": "youtube",
+        "vid": "gHcVwGVBRwA",
+        "title": "BJ 깅예솔(yunhee1222)🔥 sooplive - AfreecaTV KoreanBj Fable"
       }
     ],
     "dates": [
@@ -2138,7 +2247,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-04"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/yu/yunhee1222/yunhee1222.jpg"
+    "avatar": "https://kkakd.com/media/images/cd66578c7f04772a74aca932.jpg"
   },
   {
     "id": "beraicecream",
@@ -2152,41 +2261,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "[BJ KR] @beraicecream Kokain Dance🔥 "
       },
       {
-        "source": "bilibili",
-        "vid": "BV1iLeH63Ecw",
-        "title": "beraicecream_9月15号_高数值选手，“夯”！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Ffhn6GEXY",
-        "title": "beraicecream-9月22号-跳了蛮多，但重复的也多"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1MAaK67EDC",
-        "title": "beraicecream-9月23号-今晚不多说，“夯”！！！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1fCKY6CE6G",
-        "title": "beraicecream-7月19日-有感觉吗~？"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV19YLv6hELv",
-        "title": "beraicecream-5月21日-大摆锤-可以给到“顶级”和“夯”之间"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1B9Y46oEx8",
-        "title": "【beraicecream -宥罗】实力突出  0909  21min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1LeYA6pEu8",
-        "title": "2026-09-30 - beraicecream"
-      },
-      {
         "source": "youtube",
         "vid": "BiBQYDuElNI",
         "title": "beraicecream 20260820"
@@ -2195,6 +2269,51 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "7uG9S99dl7Y",
         "title": "beraicecream 20260815"
+      },
+      {
+        "source": "youtube",
+        "vid": "ODbg_7-OWCI",
+        "title": "panda beraicecream"
+      },
+      {
+        "source": "youtube",
+        "vid": "0VHrjmrLpaA",
+        "title": "beraicecream 20260819"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZEZbt7EBHxA",
+        "title": "pandalive ikan live AF beraicecream 2026-06-28 #pandaclass #pandalive #jinricp #"
+      },
+      {
+        "source": "youtube",
+        "vid": "xv93ibrRF4M",
+        "title": "beraicecream 20260806"
+      },
+      {
+        "source": "youtube",
+        "vid": "WVpROsfV-uQ",
+        "title": "huohuastudio 20261028 085512 beraicecream"
+      },
+      {
+        "source": "youtube",
+        "vid": "ohQjz4RnMII",
+        "title": "huohuastudio youtube 20261028 085513 beraicecream"
+      },
+      {
+        "source": "youtube",
+        "vid": "6BabDrtvm3s",
+        "title": "beraicecream 2026 04 11 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "mh6PgBkVBek",
+        "title": "panda beraicecream"
+      },
+      {
+        "source": "youtube",
+        "vid": "aENcP4-BFHA",
+        "title": "beraicecream 20260801"
       }
     ],
     "dates": [
@@ -2210,7 +2329,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/042f3401789c9b859c34c997.jpg"
   },
   {
     "id": "dbzala",
@@ -2229,44 +2348,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "Korean BJ dbzala"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Wu1pzvEGT",
-        "title": "Panda 采希安 dbzala 有因必有果 你的报应不是我"
+        "source": "youtube",
+        "vid": "r6Lam8bIVHA",
+        "title": "dbzala   2026 12 16"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EJ2kBYEuH",
-        "title": "KBJ-dbzala"
+        "source": "youtube",
+        "vid": "uNd8wouPKp0",
+        "title": "새봄 (dbzala) 261115 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1aXzXBNE7J",
-        "title": "dbzala3"
+        "source": "youtube",
+        "vid": "XL6g2uV7K5A",
+        "title": "Dbzala no music"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1p5BfBaEQc",
-        "title": "kbj dbzala韩主播直播精彩full 26min【全程打码无不良引导--简介图文电池夏哉】"
+        "source": "youtube",
+        "vid": "ysW5oKTFJmM",
+        "title": "【KBJ】 dbzala♡ #pandalive   #korean   #dance   #pandaclass  #jcrew  #mscrewpodcas"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Tb5X6NEnd",
-        "title": "dbzala-5月13号-这位一般不开大，开大就是夯！！！推荐：5颗星"
+        "source": "youtube",
+        "vid": "p-5fD6eeo9g",
+        "title": "【色狗嗅韓妞】KBJ｜頂級視覺壓迫感！dbzala 深色系高張力舞蹈剪裁熱舞，絕美弧線無懈可擊！鏡頭聚焦每一個動態微表情！ #SOOPTV #KBJ #soop"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1sLW36NEFX",
-        "title": "Korean BJ dbzala_20260929_2155"
+        "source": "youtube",
+        "vid": "SG6wWNmOSlg",
+        "title": "【色狗嗅韓妞】KBJ｜dbzala CK運動內衣極限誘惑！神級肉感熱舞＋窒息式擠壓視角，這波誠意色狗看到窒息！"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13m17zPEv5",
-        "title": "【dbzala-蔡思安】涩  ⭐⭐⭐⭐⭐ 1125"
+        "source": "youtube",
+        "vid": "7zDo8SXnamY",
+        "title": "【KBJ】 dbzala♡  #pandalive   #korean   #dance   #pandaclass  #jcrew  #mscrewpodca"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Mvud6FEnX",
-        "title": "【dbzala-蔡思安】⭐⭐⭐⭐⭐ 涩   0809  26min"
+        "source": "youtube",
+        "vid": "ngnwVA3w7Dg",
+        "title": "【色狗嗅韓妞】KBJ｜dbzala 深色系高張力舞蹈剪裁！地心引力大挑戰！鏡頭鎖定每一個高能爆發點！ #SOOPTV #KBJ #sooplive #BJ #s"
+      },
+      {
+        "source": "youtube",
+        "vid": "Jy5BJbgYSyQ",
+        "title": "【KoreanBJ】♡dbzala #pandalive #korean #dance #pandaclass #jcrew #mscrewpodcast"
+      },
+      {
+        "source": "youtube",
+        "vid": "dMPz3se7rak",
+        "title": "【色狗嗅韓妞】KBJ｜dbzala 金屬鍊比基尼極限高衩！側腰全空防禦力直接歸零 #SOOPTV #KBJ #sooplive #BJ #soop #soopk"
       }
     ],
     "dates": [
@@ -2282,7 +2411,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/acba8273400998cab2c2c60e.jpg"
   },
   {
     "id": "kxxm1uu",
@@ -2339,6 +2468,16 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "KUH71GgzpJ4",
         "title": "BJ단하나 (kxxm1uu) - Sexy Twerking Dance 트워킹"
+      },
+      {
+        "source": "youtube",
+        "vid": "46roPp6HiCE",
+        "title": "kxxm1uu 20260718"
+      },
+      {
+        "source": "youtube",
+        "vid": "ORdVS62NxzE",
+        "title": "kxxm1uu 20260709"
       }
     ],
     "dates": [
@@ -2354,7 +2493,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/kx/kxxm1uu/kxxm1uu.jpg"
+    "avatar": "https://kkakd.com/media/images/6261fa7c0af2d819b481b411.webp"
   },
   {
     "id": "gksapdlf",
@@ -2362,11 +2501,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 10,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1nbME6yEXw",
-        "title": "gksapdlf 한빛 20260625130247_2"
-      },
       {
         "source": "youtube",
         "vid": "AhfZs33Ab4c",
@@ -2376,6 +2510,46 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "eDpef633PBY",
         "title": "gksapdlf 26.11.12 #KBJ #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "HeM_lg1LFrY",
+        "title": "sexy korean bj 한빛 gksapdlf 25 04 25"
+      },
+      {
+        "source": "youtube",
+        "vid": "Mf3v3LdLPmQ",
+        "title": "한빛이♥   킥드럼베이스 AfreecaTV Kpop Girls ♥한빛 (gksapdlf)"
+      },
+      {
+        "source": "youtube",
+        "vid": "wNBPZJbgc3o",
+        "title": "홀드업 AfreecaTV BJ Korean Girl ♥한빛 (gksapdlf) Sexy Cover"
+      },
+      {
+        "source": "youtube",
+        "vid": "3EwEFUBAXas",
+        "title": "Wu Zetian - Skin Music 武则天 皮肤大厅音乐 《神器·明辉仪》/《世间永宁》｜王者荣耀 Honor of Kings Original G"
+      },
+      {
+        "source": "youtube",
+        "vid": "L-wPMpT8VgA",
+        "title": "明辉宣传片0616"
+      },
+      {
+        "source": "youtube",
+        "vid": "-mShD6KX7UI",
+        "title": "世界这么大，新加坡宵夜传奇，明辉田鸡粥，深夜吃榴莲，粤语中字幕2026-6-9"
+      },
+      {
+        "source": "youtube",
+        "vid": "OmL7u--SonY",
+        "title": "🇸🇬新加坡生活 | 横扫必吃榜!米其林推荐!!打卡超火超多人的明辉田鸡粥!!! 真的这么好吃?! Unmissable Singapore food you h"
+      },
+      {
+        "source": "youtube",
+        "vid": "Nfn2RiCt68A",
+        "title": "武则天至尊皮【神器•明辉仪】【峡谷日记one】"
       }
     ],
     "dates": [
@@ -2390,7 +2564,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/gk/gksapdlf/gksapdlf.jpg"
+    "avatar": "https://kkakd.com/media/images/2eca98b80a0f5f1e5d40fc3a.jpg"
   },
   {
     "id": "moto7272",
@@ -2404,49 +2578,39 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "Korean BJ PandaLive moto7272 Dance (Close-Up Clips) | Ep.01"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1oJe56sEnS",
-        "title": "moto7272-9-14新角色，真有实力！“夯”！"
+        "source": "youtube",
+        "vid": "kXZ_QA2VC0g",
+        "title": "KBJ #MOTO7272 20261102 HENTAI"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1MvC7zsE6f",
-        "title": "韩国BJ moto7272 2026120905"
+        "source": "youtube",
+        "vid": "aIAqh6H0pcw",
+        "title": "KBJ #MOTO7272 20261102 PARTY TRAIN"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1tZqPBSEc7",
-        "title": "smmms2002 露雅 20241120 大摆锤"
+        "source": "youtube",
+        "vid": "3o3e-tlBAwc",
+        "title": "KBJ Korean BJ #panda #moto7272 2026.05.16"
       },
       {
-        "source": "bilibili",
-        "vid": "BV17ieV6RERd",
-        "title": "【moto7272 -露雅】涩  0914 8min"
+        "source": "youtube",
+        "vid": "Awaj-QG6YZQ",
+        "title": "KBJ #MOTO7272 20261102 こなた達でアッーウッウッイネイネ"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1XZYo6vED7",
-        "title": "【moto7272 -露雅】黑丝秘书  0912 24min"
+        "source": "youtube",
+        "vid": "2qfi2CBhecY",
+        "title": "KBJ #MOTO7272 20261102 #2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EmY16CETb",
-        "title": "【moto7272 -露雅】小野猫  0911  18min"
+        "source": "youtube",
+        "vid": "KC7Ilzp7aPk",
+        "title": "KBJ #MOTO7272 20261102 MR CHU"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1w5HK6CESQ",
-        "title": "BJ露雅-27"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1t7sH6qEKU",
-        "title": "BJ露雅-31"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1KRW36BEr8",
-        "title": "BJ露雅-29"
+        "source": "youtube",
+        "vid": "2YwNgvxW-2I",
+        "title": "KBJ Korean BJ #panda #moto7272 2026.05.19"
       }
     ],
     "dates": [
@@ -2461,14 +2625,65 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://www.topkbj.com/uploads/thumbnails/1792731026225-2fnh2a.jpg"
+    "avatar": "https://kkakd.com/media/images/948085424366e5d6d590b71e.jpg"
   },
   {
     "id": "hachu87",
     "name": "夏秋",
     "platform": "PandaTV",
     "archives": 9,
-    "clips": [],
+    "clips": [
+      {
+        "source": "youtube",
+        "vid": "0PrAgGPi3No",
+        "title": "2023 北京 陈允斌 直播 夏秋换季，防湿为重 20260703"
+      },
+      {
+        "source": "youtube",
+        "vid": "bofRW2_Il5E",
+        "title": "北京宰相(毛泽东与周恩来)（10）陕北来的老棉袄；作者：京夫子；播讲：夏秋年；"
+      },
+      {
+        "source": "youtube",
+        "vid": "391eFetld2I",
+        "title": "付夏秋然 (2001) Fu Xiaqiuran 北京 UB TF 2016 CHN Junior Nationals, Luoyang"
+      },
+      {
+        "source": "youtube",
+        "vid": "qRwBemalTb4",
+        "title": "热点时评（1811）纽约时报评论：北京对“习特会”高度评价，但现实情况更为复杂；作者：大卫·皮尔森；播讲：夏秋年"
+      },
+      {
+        "source": "youtube",
+        "vid": "Vy7UWxImNMQ",
+        "title": "付夏秋然 (2001) Fu Xiaqiuran 北京 BB TF 2016 CHN Junior Nationals, Luoyang"
+      },
+      {
+        "source": "youtube",
+        "vid": "Tknhrtxe5qM",
+        "title": "北京宰相(毛泽东与周恩来)（04）傅作义朝圣西柏坡；作者：京夫子；播讲：夏秋年；"
+      },
+      {
+        "source": "youtube",
+        "vid": "qc_0xj7MZxQ",
+        "title": "北京宰相(毛泽东与周恩来)（21）张闻天蒙羞 周恩来受辱；作者：京夫子；播讲：夏秋年；"
+      },
+      {
+        "source": "youtube",
+        "vid": "9K124iIFxGY",
+        "title": "20250423 北京 直播 人参不如五谷，2026夏秋粥方 20260424"
+      },
+      {
+        "source": "youtube",
+        "vid": "NVaAMVLo2Fw",
+        "title": "夏秋之恋！北京三里屯银杏大道美景醉人：翠绿梧桐依傍金黄银杏"
+      },
+      {
+        "source": "youtube",
+        "vid": "AXM233y5u3A",
+        "title": "中国对决-北京3·19政变始末(5)“将军后代合唱团”莅临重庆；胡锦涛安排卧底密切监视陈昊苏；作者：向阳；播讲：夏秋年"
+      }
+    ],
     "dates": [
       "2026-12-19",
       "2026-12-18",
@@ -2480,7 +2695,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/cb85bcfe1299a7af79920223.jpg"
   },
   {
     "id": "kirby226",
@@ -2504,39 +2719,39 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "살구 (kirby226)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1p6KZ6XEer",
-        "title": "【kirby226-杏子】可爱捏"
+        "source": "youtube",
+        "vid": "mzA_A3aHdH8",
+        "title": "살구 (kirby226)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1N6N96VEqe",
-        "title": "【kirby226-杏子】黑"
+        "source": "youtube",
+        "vid": "iLgAtDy2hmc",
+        "title": "【 B J  から 杏子さんへ🎁2023 】＃2267 [ Happy Birthday  ] by 杏子  を🎊  ✳️8/10は いつまでもセクシーな 杏子"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1owTx6pEYL",
-        "title": "【kirby226-杏子】看看新妹妹"
+        "source": "youtube",
+        "vid": "PtK5RoXIcSE",
+        "title": "【 B J  から 杏子さんへ 🎁🎼 】＃1336 [  DISTANCIA  ～この胸の約束～  ] by 杏子  を🎊  ✳️本日 8 月 10日は、杏子さ"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1sfYx6eE6h",
-        "title": "【kirby226-杏子】被吸引住了  0908  20min"
+        "source": "youtube",
+        "vid": "bxepb2Q4pG0",
+        "title": "【体操】大島杏子 2008年北京五輪 床運動"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1dphz6UEX5",
-        "title": "【kirby226 -杏子】暧昧的夜  0921  43min"
+        "source": "youtube",
+        "vid": "-rBl7-7xtRk",
+        "title": "【 B J  から 杏子さんへ🎁2024 】🍸2666 [  シンガプーラ  ] by 杏子  を🇲🇾🤝🇸🇬　✳️🌅人生を忘れそうな　このアジアの片すみより 8"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1coMk6CEFS",
-        "title": "Pandatv  kirby226  시이바살구다  杏子 0804"
+        "source": "youtube",
+        "vid": "dOjHF3Z62eI",
+        "title": "北京二环里学区小平房杏子灰墙面和红橡木楼梯（七）"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EFMC6rEL7",
-        "title": "【kirby226-杏子】涩"
+        "source": "youtube",
+        "vid": "Zy-P7Ljo0So",
+        "title": "大島杏子 現役最後の演技 【女子体操】"
       }
     ],
     "dates": [
@@ -2550,7 +2765,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/408c827c40caf4ef2f08aa7d.jpg"
   },
   {
     "id": "gpgpgpgpgpgp",
@@ -2567,11 +2782,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "KCl4HiN8LCo",
         "title": "Korean BJ gpgpgpgpgpgp ♥"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Yx7a64EdV",
-        "title": "【可爱又性感】gpgpgpgpgpgp - 26年05月22日（直播片段）"
       },
       {
         "source": "youtube",
@@ -2607,6 +2817,21 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "OogNlRJbs7E",
         "title": "BJ 더블리나♥ (gpgpgpgpgpgp) Dance #7"
+      },
+      {
+        "source": "youtube",
+        "vid": "dbHFELXu3Mo",
+        "title": "gpgpgpgpgpgp 20251127"
+      },
+      {
+        "source": "youtube",
+        "vid": "ebhQ45EF27g",
+        "title": "gpgpgpgpgpgp 20251002"
+      },
+      {
+        "source": "youtube",
+        "vid": "ulj51ksqeMQ",
+        "title": "gpgpgpgpgpgp 20250806"
       }
     ],
     "dates": [
@@ -2618,7 +2843,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/gp/gpgpgpgpgpgp/gpgpgpgpgpgp.jpg"
+    "avatar": "https://kkakd.com/media/images/5e5d11cb0ccd4441be5f23bd.jpg"
   },
   {
     "id": "haumpa",
@@ -2642,39 +2867,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "KBJ haumpah"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1uvao6tE7E",
-        "title": "恩帕豪帕精彩开大"
+        "source": "youtube",
+        "vid": "ME9stsX-jAg",
+        "title": "Haumpa  #korean #dance #sexy    20260816"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1wwSFz1ESU",
-        "title": "恩帕 精彩热舞"
+        "source": "youtube",
+        "vid": "-oMuwabkHUw",
+        "title": "하음파    Twitch  Haumpah #dance #korea #bikini 2026  09 13"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1hjUYznE1q",
-        "title": "恩帕，顶流身材"
+        "source": "youtube",
+        "vid": "C69Qy4tYuq4",
+        "title": "Haumpa 20260328"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1KLpE6sE8V",
-        "title": "恩帕"
+        "source": "youtube",
+        "vid": "pxJiJwyrryw",
+        "title": "Haumpa sexy dance 20260620"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1qkCRz5E49",
-        "title": "恩帕"
+        "source": "youtube",
+        "vid": "md1i4wMm6Oc",
+        "title": "Haumpa sexy dance 20260328"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1kGNG6HELK",
-        "title": "海恩帕"
+        "source": "youtube",
+        "vid": "LH8Z99Vh8X4",
+        "title": "Haumpa #dance #twitch  20260703"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1UBvsBTEWs",
-        "title": "#恩帕 20251225期"
+        "source": "youtube",
+        "vid": "nhvpDCAuat0",
+        "title": "Haumpa  #korean #dance #sexy    20260816"
+      },
+      {
+        "source": "youtube",
+        "vid": "8Ef8YsOpUzw",
+        "title": "KBJ | BJ 하음파_ haumpah | Ep. 66"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z9X7tjF3x7Q",
+        "title": "하음파(haumpah) dance 2026 10 30 #9"
       }
     ],
     "dates": [
@@ -2686,7 +2921,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-02"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/824c6692694ee8c5a0949764.jpg"
   },
   {
     "id": "tkek55",
@@ -2695,34 +2930,39 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 7,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1gjeQzAEFY",
-        "title": "韩国科技感女星系列——柳贞/刘贞/金裕贞/李有贞 Yoo Jung 都是同一个人"
+        "source": "youtube",
+        "vid": "RhEQVEXS_qM",
+        "title": "孫藝珍第6，宋慧喬只排第3？網評2023人氣韓劇女演員top10！第一名能唱會演，難怪大家都喜歡！#宋慧乔#孙艺珍#朴敏英#金裕贞#IU#申敏儿#金智媛#"
       },
       {
-        "source": "bilibili",
-        "vid": "BV11C411x7Kk",
-        "title": "为艺术献身的女星-金裕贞 代表作品：与恶魔有约、20世纪少女、便利店新星、先热情地清扫吧"
+        "source": "youtube",
+        "vid": "hs-6JGoCpm4",
+        "title": "从国民妹妹到暗黑女王：22年零翻车，金裕贞凭什么卷赢了全世界"
       },
       {
-        "source": "bilibili",
-        "vid": "BV14nkZzAEFV",
-        "title": "边佑锡X金裕贞｜久违的同框"
+        "source": "youtube",
+        "vid": "zIsFraFkvVk",
+        "title": "韩娱编剧该申遗，金裕贞靠演技逆袭成女王，三金争艳时代遗憾结束 #金裕贞 #韩剧 #娱乐"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1hRCnzMEAx",
-        "title": "【中字】池昌旭在直播中称赞金裕贞……难道她对他而言有什么特别之处？！"
+        "source": "youtube",
+        "vid": "VO7kgMR_4SY",
+        "title": "【Kim Yoo Jung High School Graduation Photos】金裕贞高中毕业照"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1qW411B7HE",
-        "title": "【2010美好的早晨金裕贞】小时候的金裕贞 来到金裕贞的家"
+        "source": "youtube",
+        "vid": "hZw1AtmU4Ys",
+        "title": "김유정 x ‘해를 품은 달’ 연우/金裕贞 x '拥抱太阳的月亮' 烟雨/Kim You Jung  x 'Moon Embracing the Sun' Y"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1tp4y1v7Yc",
-        "title": "[百度池昌旭吧中字] SBS<便利店新星>官方花絮9 池昌旭cut - 池昌旭X金裕贞，Drip海边乱舞约会以及以新星的直进告白开始的心空ending收场！"
+        "source": "youtube",
+        "vid": "wayjda0qE5g",
+        "title": "出道22年归来才26岁，金裕贞就是老天爷追着喂饭吃！"
+      },
+      {
+        "source": "youtube",
+        "vid": "80kDffr09nw",
+        "title": "【4K修复】小学2年级的金裕贞2 梦幻拍档"
       }
     ],
     "dates": [
@@ -2734,7 +2974,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-04"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/tk/tkek55/tkek55.jpg"
+    "avatar": "https://kkakd.com/media/images/cd2ee56168028c89e54242a3.jpg"
   },
   {
     "id": "daphnerin",
@@ -2742,31 +2982,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 6,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV13vDWB5E6A",
-        "title": "韩国性感火辣女主播-BJdaphnerin-01"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1H58NzVEwo",
-        "title": "蜜柚物语(原版)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1d34y1M7Zr",
-        "title": "水蜜柚虽然赚钱，但是一定要注意这几点！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1fV3P6uE2s",
-        "title": "빛베리 蜜柚2026-7-25"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV19Mtg6REyg",
-        "title": "【daphnerine-蜜柚】涩⭐⭐⭐⭐   0831  28min"
-      },
       {
         "source": "youtube",
         "vid": "oUJqNxQrQ_4",
@@ -2791,6 +3006,41 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "eTqoN0cWGiw",
         "title": "daphnerin 20260714"
+      },
+      {
+        "source": "youtube",
+        "vid": "nnRTV8Dfc0A",
+        "title": "daphnerin 20240912"
+      },
+      {
+        "source": "youtube",
+        "vid": "zo2aTRXNjck",
+        "title": "daphnerin 20261016"
+      },
+      {
+        "source": "youtube",
+        "vid": "UgAFZadWjV0",
+        "title": "daphnerin 20260711"
+      },
+      {
+        "source": "youtube",
+        "vid": "IWTApQSAUjs",
+        "title": "daphnerin 20250305"
+      },
+      {
+        "source": "youtube",
+        "vid": "6Y4JLqHbeg8",
+        "title": "daphnerin 20261019"
+      },
+      {
+        "source": "youtube",
+        "vid": "2zQ4LsHlzuA",
+        "title": "daphnerin 20260827"
+      },
+      {
+        "source": "youtube",
+        "vid": "mJcBcerLrk8",
+        "title": "daphnerin 20260826"
       }
     ],
     "dates": [
@@ -2801,7 +3051,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-02",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/da/daphnerin/daphnerin.jpg"
+    "avatar": "https://kkakd.com/media/images/bc01e3a5df4aca8f32621376.jpg"
   },
   {
     "id": "dbsek28",
@@ -2809,21 +3059,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 6,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1HV7V6XEZ1",
-        "title": "【dbsek28-赛拉】吊带包臀裙"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ECi1B7Ehw",
-        "title": "dbsek28 赛拉 20260102"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1z2E16VEab",
-        "title": "【dbsek28-赛拉】蕾丝小吊带"
-      },
       {
         "source": "youtube",
         "vid": "h8NAMUSGPUg",
@@ -2858,6 +3093,31 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "G6MAEczthXk",
         "title": "混剪 | BJ 塞拉 새라 dbsek28 Saera afreecatv sexy dance | KUTE x RAIZHELL - Anubis Phon"
+      },
+      {
+        "source": "youtube",
+        "vid": "KxIts15f65k",
+        "title": "새라 dbsek28 20260702 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "CYQcTE5SR9A",
+        "title": "BJ새라 (dbsek28) Sexy Dance [1080p HD]"
+      },
+      {
+        "source": "youtube",
+        "vid": "8VQRHO4Y4cY",
+        "title": "KBJ 새라 dbsek28 여캠 Highlight"
+      },
+      {
+        "source": "youtube",
+        "vid": "FIfnwRGkWXQ",
+        "title": "Give Me L.S.D BJ새라 (dbsek28) - Korea BJ dance - 赛拉 热舞 韩国女主播 直播录制"
+      },
+      {
+        "source": "youtube",
+        "vid": "kHLEf9BqV8U",
+        "title": "KBJToday - KBJ dance afreecatv - (CUTE BJ새라 dbsek28) KOREAN BJ DANCE"
       }
     ],
     "dates": [
@@ -2868,7 +3128,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/db/dbsek28/dbsek28.jpg"
+    "avatar": "https://kkakd.com/media/images/2f5382a36142502955b56ecf.jpg"
   },
   {
     "id": "rud9281",
@@ -2877,54 +3137,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 6,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1JYCRBhEkn",
-        "title": "BJ韩刚 rud9281 003"
+        "source": "youtube",
+        "vid": "mKduk9wpsWE",
+        "title": "한갱(rud9281) 261123 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV198igBuEAK",
-        "title": "rud9281-人气女主播 韩刚 2025-12-24舞蹈切片"
+        "source": "youtube",
+        "vid": "7O52J6RS74o",
+        "title": "SOOP 한갱 rud9281 dance 12/19 6"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1AmqzB5EfW",
-        "title": "BJ韩刚 rud9281 007"
+        "source": "youtube",
+        "vid": "_0bRCP2RKOg",
+        "title": "BJ 한갱 (rud9281) Dance Highlight | SOOP"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1z7QEB5Ee6",
-        "title": "韩耿 rud9281 2026-04-09"
+        "source": "youtube",
+        "vid": "pI3bdsaltY0",
+        "title": "한갱(rud9281) 261126 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mvveBFEkj",
-        "title": "KBJ-rud9281"
+        "source": "youtube",
+        "vid": "iWOVIu-tPFo",
+        "title": "한갱rud9281 261118 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cU8M6qEDd",
-        "title": "soop  rud9281  한갱  韩刚 0820  33min"
+        "source": "youtube",
+        "vid": "OtBIfLC52t4",
+        "title": "SOOP 한갱 rud9281 dance 12/19 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV11Eg76JEpm",
-        "title": "rud9281 女主播，极限拉扯！"
+        "source": "youtube",
+        "vid": "RjlItwAqGvc",
+        "title": "SOOP 한갱 rud9281 dance 12/19 7"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1kzCwziEgJ",
-        "title": "woohankyung rud9281 汉京 韩刚"
+        "source": "youtube",
+        "vid": "B62TUzm8CG4",
+        "title": "한갱  rud9281 Dancing in Live!  Korean BJ Dance   한국 댄서들"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1J5v4BhEXC",
-        "title": "[Korean BJ] rud9281(한갱) 2025-09-02"
+        "source": "youtube",
+        "vid": "-_yBHfiEJjg",
+        "title": "rud9281 20261003"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1aTMX6oEi7",
-        "title": "【KBJ舞蹈】rud9281_한갱"
+        "source": "youtube",
+        "vid": "HLGAmlD-KnI",
+        "title": "KBJ rud9281"
+      },
+      {
+        "source": "youtube",
+        "vid": "unLGZ83mAgk",
+        "title": "한갱(rud9281) 10"
+      },
+      {
+        "source": "youtube",
+        "vid": "U5WlR61pgtI",
+        "title": "rud9281 20260909"
       }
     ],
     "dates": [
@@ -2935,7 +3205,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/ru/rud9281/rud9281.jpg"
+    "avatar": "https://kkakd.com/media/images/91b9f4ae041a765bcb6da72b.jpg"
   },
   {
     "id": "auddk_77",
@@ -2943,41 +3213,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "Twitch",
     "archives": 5,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1ebBiBXEPS",
-        "title": "【舞蹈】KBJ-2025-06-06_03-51-12 - auddk_77- - BJ 명아츄"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tPKa6HEcv",
-        "title": "【auddk_77-明雅秋】2"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1uYs362Ee9",
-        "title": "【性感】auddk_77 - 260601直播片段"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xNKa6DEfQ",
-        "title": "【auddk_77-明雅秋】4"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1XUqfB5Ep2",
-        "title": "auddk_77"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1UwKa6XEN1",
-        "title": "【auddk_77-明雅秋】3"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1uV19zAEzN",
-        "title": "auddk_77+(5)"
-      },
       {
         "source": "youtube",
         "vid": "QHyzxEfmHCw",
@@ -2992,6 +3227,46 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "I398dRTIT2A",
         "title": "명아츄 (auddk_77) Dance Compilation 2026-07-21 #2"
+      },
+      {
+        "source": "youtube",
+        "vid": "2gInxMYMMmA",
+        "title": "명아츄 (auddk_77) Dance Compilation 2026-07-05"
+      },
+      {
+        "source": "youtube",
+        "vid": "q8h4y4VY6OU",
+        "title": "명아츄 (auddk_77) Dance Compilation 2025-10-19"
+      },
+      {
+        "source": "youtube",
+        "vid": "sFJ1zbwfHHI",
+        "title": "명아츄 (auddk_77) Dance Compilation 2026-11-27"
+      },
+      {
+        "source": "youtube",
+        "vid": "025KllH9XZw",
+        "title": "명아츄 (auddk_77) Dance Compilation 2026-12-06"
+      },
+      {
+        "source": "youtube",
+        "vid": "FhW730Nl3D0",
+        "title": "명아츄 (auddk_77) Dance Compilation 2026-07-30"
+      },
+      {
+        "source": "youtube",
+        "vid": "VxuU_OQ0xGY",
+        "title": "명아츄 (auddk_77) Dance Compilation 2026-11-19"
+      },
+      {
+        "source": "youtube",
+        "vid": "-R-ASOD2O74",
+        "title": "Korean BJ Sexy Dance - Like U | BJ 명아츄 (auddk_77)"
+      },
+      {
+        "source": "youtube",
+        "vid": "THEiBv0cLGs",
+        "title": "명아츄 (auddk_77) Dance Compilation 2026-09-20"
       }
     ],
     "dates": [
@@ -3001,7 +3276,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-04",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/160cd296a619e1366d531b45.jpg"
   },
   {
     "id": "eukkzzang",
@@ -3015,49 +3290,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "[Clip]eukkzzang ganbare"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Wk5365EoG",
-        "title": "【eukkzzang-雨灿】黑色渔网袜兔女郎  11min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1f35R6WENm",
-        "title": "【eukkzzang -雨灿】小礼服  11min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1QgRmBpE7T",
-        "title": "【eukkzzang-雨灿】夏天到了"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1z25E69E4A",
-        "title": "【eukkzzang-雨灿】弹 弹 弹"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1VzLA6MEj4",
-        "title": "【eukkzzang -雨灿 】甩葱歌"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1gzLc68EQM",
-        "title": "【eukkzzang-雨灿】私人秘书"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Nh5t6oESu",
-        "title": "【eukkzzang-雨灿】标题过不了"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1KFMJ6WEqR",
-        "title": "eukkzzang 윤하P 20260625"
-      },
-      {
         "source": "youtube",
         "vid": "NppfhzHnPrc",
         "title": "eukkzzang 0"
+      },
+      {
+        "source": "youtube",
+        "vid": "o9YxIkWVapE",
+        "title": "eukkzzang 20260428"
+      },
+      {
+        "source": "youtube",
+        "vid": "NMn-k2CH6zw",
+        "title": "eukkzzang 02"
+      },
+      {
+        "source": "youtube",
+        "vid": "R1nu5aZe-8A",
+        "title": "윤하:P(eukkzzang) 6"
+      },
+      {
+        "source": "youtube",
+        "vid": "uTDa-FwI3Fg",
+        "title": "윤하:P(eukkzzang) 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lk2_apVPrns",
+        "title": "윤하:P(eukkzzang) 4"
+      },
+      {
+        "source": "youtube",
+        "vid": "wTAvo1nrMlY",
+        "title": "윤하:P(eukkzzang) 3"
+      },
+      {
+        "source": "youtube",
+        "vid": "xgghsspHzk0",
+        "title": "윤하:P(eukkzzang) 5"
+      },
+      {
+        "source": "youtube",
+        "vid": "f2ffFVFW834",
+        "title": "윤하:P(eukkzzang) 1"
       }
     ],
     "dates": [
@@ -3067,7 +3342,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-03",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/eu/eukkzzang/eukkzzang.jpg"
+    "avatar": "https://kkakd.com/media/images/f687c0f312ee4bb84a7693aa.jpg"
   },
   {
     "id": "gpwl4204",
@@ -3076,54 +3351,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 5,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1Pgi5BzEX2",
-        "title": "혜지♥(gpwl4204) 白色吊带裙"
+        "source": "youtube",
+        "vid": "UbJyzKwg0b0",
+        "title": "[BJ KR] @gpwl4204 Sexy Hot Dance🔥"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1gy4ezvECj",
-        "title": "gpwl4204 (2)"
+        "source": "youtube",
+        "vid": "PoHJXXDJ-5M",
+        "title": "[BJ KR] @gpwl4204 Sexy Dance🔥"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18YmxBkEYG",
-        "title": "혜지♥(gpwl4204) 上帝视角"
+        "source": "youtube",
+        "vid": "G-A_b7ZJyKc",
+        "title": "SOOP 혜지 gpwl4204 dance 9"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1eTsUzuEfh",
-        "title": "gpwl4204 高惠智 00"
+        "source": "youtube",
+        "vid": "v1WDyR4g3OE",
+        "title": "혜지(gpwl4204) 261129 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cASpBWEBr",
-        "title": "gpwl4204mp4-20251025_060046  gpwl4204mp4-ctvqa9a1iw"
+        "source": "youtube",
+        "vid": "fMZQvdeJF-Y",
+        "title": "KBJ 혜지 gpwl4204 여캠 Highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1kqjJ6qEgQ",
-        "title": "慧智最新录制，060314-1"
+        "source": "youtube",
+        "vid": "Umc34C3XD-A",
+        "title": "SOOP 혜지 gpwl4204 dance 7"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1PUsV65Epd",
-        "title": "BJ gpwl4204(혜지 ) - Hotel Party Freestyle[大长腿美女热舞]"
+        "source": "youtube",
+        "vid": "aQSf633NeRY",
+        "title": "gpwl4204 20260314"
       },
       {
-        "source": "bilibili",
-        "vid": "BV19KxCztELL",
-        "title": "BJ慧智，求投币关注"
+        "source": "youtube",
+        "vid": "_8jwdEdt42k",
+        "title": "[BJ KR] @gpwl4204 Sexy Hot Dance🔥"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1R3v8BFEL4",
-        "title": "慧智"
+        "source": "youtube",
+        "vid": "ycrm6ee6MqQ",
+        "title": "혜지(gpwl4204) 261122 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1jR5u6tEXn",
-        "title": "【gpwl4204 -慧智】极品"
+        "source": "youtube",
+        "vid": "7fHXz_utG7o",
+        "title": "BJ혜지♥ (gpwl4204) - Kokain Ahegao [1080p HD]"
+      },
+      {
+        "source": "youtube",
+        "vid": "eWbBSEVZxks",
+        "title": "gpwl4204 20260826"
+      },
+      {
+        "source": "youtube",
+        "vid": "rYCb5pfgiKo",
+        "title": "BJ gpwl4204 혜지 [Enhanced HD]"
       }
     ],
     "dates": [
@@ -3133,7 +3418,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/gp/gpwl4204/gpwl4204.jpg"
+    "avatar": "https://kkakd.com/media/images/a39d1b25348999ac163ddf0c.jpg"
   },
   {
     "id": "kkkku96",
@@ -3141,16 +3426,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 5,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1u11TYxE2T",
-        "title": "AfreecaTv 闵家喻 #kkkku96 20241026"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1dvcDzsEDT",
-        "title": "韩国BJ（kkkku96）-2026-02-05"
-      },
       {
         "source": "youtube",
         "vid": "pEbKl9gvdYw",
@@ -3190,6 +3465,26 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "G85pf0Y0Epk",
         "title": "Most Compilation kkkku96 Dance Soop"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZzXRsz8m8aw",
+        "title": "Most Compilation kkkku96 Soop Afreeca"
+      },
+      {
+        "source": "youtube",
+        "vid": "97VNjxExPHE",
+        "title": "Korean Dance kkkku96 Soop Afreeca"
+      },
+      {
+        "source": "youtube",
+        "vid": "REuYmVwKgYg",
+        "title": "Korean Dance kkkku96 Soop Afreeca"
+      },
+      {
+        "source": "youtube",
+        "vid": "63qnQa2y8D4",
+        "title": "SOOP 민가유 kkkku96 KBJ"
       }
     ],
     "dates": [
@@ -3199,7 +3494,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-13",
       "2026-12-10"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/kk/kkkku96/kkkku96.jpg"
+    "avatar": "https://kkakd.com/media/images/31813a9c8cb4af1b6c24541d.jpg"
   },
   {
     "id": "pinktension",
@@ -3256,6 +3551,16 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "Yuq7ENn9ekc",
         "title": "SEXYBJ KBJ Sexy dance Korean bj핑텐 Pinktension"
+      },
+      {
+        "source": "youtube",
+        "vid": "Upg4ow1_WxE",
+        "title": "BJ Pinktension EDM sexy dance (BJ핑텐)"
+      },
+      {
+        "source": "youtube",
+        "vid": "vSAWkXvvOMo",
+        "title": "PinkTension♥"
       }
     ],
     "dates": [
@@ -3265,7 +3570,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-15",
       "2026-12-11"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/pi/pinktension/pinktension.jpg"
+    "avatar": "https://kkakd.com/media/images/136f14b8ce47771373075589.jpg"
   },
   {
     "id": "tkuramatcha",
@@ -3274,54 +3579,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 5,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1fJRtByExZ",
-        "title": "tkuramatcha"
+        "source": "youtube",
+        "vid": "_p-Cak227Xo",
+        "title": "쿠라맛챠tkuramatcha"
       },
       {
-        "source": "bilibili",
-        "vid": "BV166DiBbE4w",
-        "title": "tkuramatcha"
+        "source": "youtube",
+        "vid": "8Am6RULxviQ",
+        "title": "2026 11 03 tkuramatcha 01 08 53 000 01 13 02 167"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1eHc6zWEgU",
-        "title": "tkuramatcha"
+        "source": "youtube",
+        "vid": "q1qOGFOJwE4",
+        "title": "2026 11 03 tkuramatcha 00 36 24 000 00 40 24 167"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Gyf7BpEeK",
-        "title": "tkuramatcha"
+        "source": "youtube",
+        "vid": "7y2Orpo__TI",
+        "title": "kbj Korean BJ tkuramatcha"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1F7SKzfEWq",
-        "title": "据说是抹茶榛子巧克力狐耳小蛋糕《大喜》"
+        "source": "youtube",
+        "vid": "9FapNNKGaTQ",
+        "title": "kbj Korean BJ tkuramatcha"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1SmUizdEoU",
-        "title": "日本博主突然很想喝抹茶，这绝对是馋上一口就忘不掉的念头！"
+        "source": "youtube",
+        "vid": "d2cZhljZRb0",
+        "title": "Keto Matcha Latte, 防弹抹茶拿铁， 低碳, 生酮, 抗氧化! Bulletproof latte #shorts"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12u4y1d7Fs",
-        "title": "【抹茶辣酱phuthon，烧起来了"
+        "source": "youtube",
+        "vid": "CqSS6fzZ5aQ",
+        "title": "「末茶屯」火爆出新 「抹茶老北京烤鸭煎饼」风迷洛城丨地方新闻 美国城市卫视"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Q7sTznEBE",
-        "title": "半糖抹茶 2号抹茶辣酱 2023大摆锤 笛子舞+舞蹈"
+        "source": "youtube",
+        "vid": "Qp8RMSckWj8",
+        "title": "【老北京稻香村】大搜索！稻香村里的抹茶点心 原谅色儿有哪些"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18cCczCEvb",
-        "title": "谁做谁好喝！谁能拒绝抹茶的温暖"
+        "source": "youtube",
+        "vid": "QvqTF04jqlc",
+        "title": "抹茶控必看！上海抹茶甜點逛吃攻略！在滬吃一天抹茶需要花多少錢？一口氣集齊超火抹茶！ 🍵︱西边有座桥"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1WUUrzhEF1",
-        "title": "【CSTG】抹茶强调主播不能浪费食物，要有团体意识。然后掰c扣开不出去车。"
+        "source": "youtube",
+        "vid": "_jJNNT_szDw",
+        "title": "[25]Matcha apple muffins #抹茶苹果小蛋糕 #rolledoats #matcha #applemuffins #healthy #fi"
       }
     ],
     "dates": [
@@ -3331,7 +3636,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-10",
       "2026-12-02"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/tk/tkuramatcha/tkuramatcha.jpg"
+    "avatar": "https://kkakd.com/media/images/aa2e7078c72be092f70d2114.webp"
   },
   {
     "id": "ulsandodud",
@@ -3343,21 +3648,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "soop",
         "vid": "167592737",
         "title": "휴방에 대처하는 쟌쟌스의 자세"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1kmLb6oEcE",
-        "title": "ulsandodud"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV18ZGw6sERb",
-        "title": "ulsandodud_2023-07-05"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV17abg6AEN7",
-        "title": "2026-09-05_07-04-31-ulsandodud"
       },
       {
         "source": "youtube",
@@ -3388,6 +3678,31 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "3jHd90YLHEU",
         "title": "Panda Live TV 야시아 ❤️ ulsandodud ❤️ Korean"
+      },
+      {
+        "source": "youtube",
+        "vid": "sgRO34XTuU8",
+        "title": "BJ야시아 (ulsandodud) has hiccups on SOOP (20 Nov 2026)"
+      },
+      {
+        "source": "youtube",
+        "vid": "46eANayxRxM",
+        "title": "BJ야시아ulsandodud22408021"
+      },
+      {
+        "source": "youtube",
+        "vid": "mYCF_1QiJbE",
+        "title": "BJ야시아ulsandodud4250126"
+      },
+      {
+        "source": "youtube",
+        "vid": "0TBYyBzDLVI",
+        "title": "[ulsandodud] slender girl (LTNS!!)"
+      },
+      {
+        "source": "youtube",
+        "vid": "uZBfIoXUhNQ",
+        "title": "BJ야시아(ulsandodud) 201123 (link under comment) #SHORT"
       }
     ],
     "dates": [
@@ -3397,7 +3712,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-06",
       "2026-12-02"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/ul/ulsandodud/ulsandodud.jpg"
+    "avatar": "https://kkakd.com/media/images/ae1f8a33e6fa9deaf56661c3.webp"
   },
   {
     "id": "1004ysus",
@@ -3406,54 +3721,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 4,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1vhUwBSEMh",
-        "title": "BJ 1004ysus-1 哥哥跑吧嗡嗡"
+        "source": "youtube",
+        "vid": "jijwMp5TKzM",
+        "title": "#afreecatv #高级福利 #舞蹈 #巨乳 #女主播 #1004ysus"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1vhUwBSE1L",
-        "title": "BJ 1004ysus-2 哥哥跑吧嗡嗡"
+        "source": "youtube",
+        "vid": "HytpfF4mTb8",
+        "title": "1004ysus（2）"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1e6rKByEuX",
-        "title": "BJ大白兔 1004ysus 033"
+        "source": "youtube",
+        "vid": "K8sJHprwzJs",
+        "title": "korean bj dance 1004ysus 不小心走光 240323 前輩舞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1o612B6Eg3",
-        "title": "BJ 1004ysus 韩国女主播 (8)"
+        "source": "youtube",
+        "vid": "z3gcUXGaijI",
+        "title": "【둘기얏/混剪】摩托摇~ 오토바이 RAIDER~｜1004ysus｜韩国BJ｜Twitch｜性感热舞  Korean Dance｜ViewingCat"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1b4mgBaEZP",
-        "title": "1004ysus_2024-10-03 @KBJTV"
+        "source": "youtube",
+        "vid": "9jcuxXhgZG8",
+        "title": "둘기얏 1004ysus Rider #twitch #clips #dance #girls #girldance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1fRCkBoEbn",
-        "title": "1004ysus 2024122301"
+        "source": "youtube",
+        "vid": "krcc9th2npY",
+        "title": "둘기얏1004ysus 261124 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1yfHk6EEgB",
-        "title": "小画家依旧一流"
+        "source": "youtube",
+        "vid": "ZaOcQgbxMOs",
+        "title": "1004ysus 2024/03/02 _2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Bo71zXE2K",
-        "title": "温温1004ysus"
+        "source": "youtube",
+        "vid": "ZjnV6teKjvs",
+        "title": "둘기얏 1004ysus Daisuki  #1004ysus #twitch #clips #dance #girls #girldance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV17GkwB3Es2",
-        "title": "【热舞系列】1004ysus"
+        "source": "youtube",
+        "vid": "TPgm_wx5ua8",
+        "title": "[4K] 둘기얏 (1004ysus) -  Sexy Dance Cover"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18a4y1U73A",
-        "title": "1004ysus"
+        "source": "youtube",
+        "vid": "G2ktPIrF14Y",
+        "title": "【둘기얏/混剪】Gambare Gambare Senpai~ ｜1004ysus｜韩国｜Twitch｜性感热舞  Korean BJ｜ViewingCat"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lx-B5nsyPRs",
+        "title": "AFREECATV 둘기얏  1004YSUS"
+      },
+      {
+        "source": "youtube",
+        "vid": "yl2atHmUM_I",
+        "title": "귀여운 춤추는 소녀 - 1004ysus #twitch #clips #dance #girls#girldance"
       }
     ],
     "dates": [
@@ -3462,7 +3787,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-13",
       "2026-12-05"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/10/1004ysus/1004ysus.jpg"
+    "avatar": "https://kkakd.com/media/images/9b6104bf48e22104f7094156.jpg"
   },
   {
     "id": "2do2do2",
@@ -3470,16 +3795,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 4,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1QfvXBxEq2",
-        "title": "#朵怡 #도이 #2do2do2 蕾丝吊带裙，身材曼妙"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1yYtA6sEYu",
-        "title": "2do2do2"
-      },
       {
         "source": "youtube",
         "vid": "POKQpH6_064",
@@ -3514,6 +3829,16 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "IsRVFmWm99E",
         "title": "BJ도이 (2do2do2) - Natural H-cup Ganbare Senpai 간바레 센빠이"
+      },
+      {
+        "source": "youtube",
+        "vid": "OFbf0qQsKPo",
+        "title": "祝我生日快樂 朵怡COVER"
+      },
+      {
+        "source": "youtube",
+        "vid": "a9l2M5guyWY",
+        "title": "我真的受傷了　朵怡COVER"
       }
     ],
     "dates": [
@@ -3522,7 +3847,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-08",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/2d/2do2do2/2do2do2.jpg"
+    "avatar": "https://kkakd.com/media/images/1152e6dab85d72ef58cf5105.jpg"
   },
   {
     "id": "babyrimi",
@@ -3541,44 +3866,54 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "Korean BJ 여우림 babyrimi"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1odSsBRE4k",
-        "title": "babyrimi"
+        "source": "youtube",
+        "vid": "WptqBvn6YhE",
+        "title": "KBJ  여우림  babyrimi  约林   pick dress sexy aseductive 巨乳极致性感诱惑 260323"
       },
       {
-        "source": "bilibili",
-        "vid": "BV199ygBwEFx",
-        "title": "babyrimi"
+        "source": "youtube",
+        "vid": "z0pXG3Fk9mU",
+        "title": "babyrimi split00"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cVUoBDEdU",
-        "title": "【babyrimi 余林】高质量韩国女主播 bj 热舞"
+        "source": "youtube",
+        "vid": "z5CRV-jXHA4",
+        "title": "babyrimi sooptv 🔥😍"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1YWNczWEFr",
-        "title": "【babyrimi】高质量韩国女主播 bj 热舞910"
+        "source": "youtube",
+        "vid": "gupdwXirXd4",
+        "title": "韩国女主播 Korea BJ sooplive babyrimi 2026 05 11 212119"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1JXSPBTEWt",
-        "title": "【babyrimi wu 余玲】高质量韩国女主播 bj 热舞"
+        "source": "youtube",
+        "vid": "CPT9BVNaTrQ",
+        "title": "babyrimi 2024/03/14"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1hTxq6WEyL",
-        "title": "babyrimi_20251107"
+        "source": "youtube",
+        "vid": "7RM-M25KOFQ",
+        "title": "性感舞蹈 sexy dance 여우림 babyrimi 27 07 22 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Ux4y1d7Gs",
-        "title": "[babyrimi]0726-P1"
+        "source": "youtube",
+        "vid": "GeUzec11ukg",
+        "title": "babyrimi   Korean Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12xrvB2E9a",
-        "title": "【babyrimi 余琳】高质量 韩国 女主播 bj 热舞"
+        "source": "youtube",
+        "vid": "LpEskT6orOE",
+        "title": "Korean bj babyrimi dance kbj #kpop #asian #korean #japan #dance #shortvideo #ree"
+      },
+      {
+        "source": "youtube",
+        "vid": "ajg6NoSe4YQ",
+        "title": "KBJToday - BJ여우림 babyrimi - Korea BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "zez2pDcSpl4",
+        "title": "babyrimi 20260314 split01"
       }
     ],
     "dates": [
@@ -3587,7 +3922,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-06",
       "2026-12-03"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/ba/babyrimi/babyrimi.jpg"
+    "avatar": "https://kkakd.com/media/images/b659d11b4195e33b1c345054.jpg"
   },
   {
     "id": "dearhal",
@@ -3596,54 +3931,64 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 4,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1K1q8BRE6M",
-        "title": "BJ韩雅 dearhal 006"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1WHiEBmE2T",
-        "title": "dearhal 沈清伊 20251230"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1i4RrB7Ea1",
+        "source": "youtube",
+        "vid": "Rlh6XONgzLw",
         "title": "dearhal"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1PwKA6cEPE",
-        "title": "soop  dearhal  갓하엘  韩雅"
+        "source": "youtube",
+        "vid": "9Ir5FtWaNeg",
+        "title": "심청이 | dearhal | KBJ"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1t9rbBPEJ5",
-        "title": "-dearhal_2026-01-10日"
+        "source": "youtube",
+        "vid": "P7RZmAH6OkY",
+        "title": "심청이(dearhal) 261205 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12EzEB8EDo",
-        "title": "韩雅 dearhal"
+        "source": "youtube",
+        "vid": "vYjKCr9smr8",
+        "title": "심청이 dearhal 20260107 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1MjLr6qE8D",
-        "title": "【dearhal -韩雅】就一根带子    33min"
+        "source": "youtube",
+        "vid": "f3yJSYf2pzc",
+        "title": "dearhal 2026 05 23 Highlights"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EvBHBpEN8",
-        "title": "BJ韩雅 dearhal 007"
+        "source": "youtube",
+        "vid": "7UpaQMHLTE0",
+        "title": "심청이 | dearhal | KBJ"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1B9BnBnEux",
-        "title": "BJ韩雅 dearhal 008"
+        "source": "youtube",
+        "vid": "yGqNuGFpJGo",
+        "title": "심청이(dearhal)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1RTRKB5E9N",
-        "title": "dearhal！！！"
+        "source": "youtube",
+        "vid": "3t8at1VL5uA",
+        "title": "dearhal 20260519192320 1 6105"
+      },
+      {
+        "source": "youtube",
+        "vid": "mcVECRUie_0",
+        "title": "BJ韓雅 dearhal 007"
+      },
+      {
+        "source": "youtube",
+        "vid": "E_YOiAHUqsA",
+        "title": "dearhal千元私人订制更多福利定制加Q3854466710完整版在会员群"
+      },
+      {
+        "source": "youtube",
+        "vid": "lKDZf-2wFao",
+        "title": "심청이 | dearhal | KBJ"
+      },
+      {
+        "source": "youtube",
+        "vid": "H48kGmbCr6o",
+        "title": "심청이 | dearhal | KBJ"
       }
     ],
     "dates": [
@@ -3652,7 +3997,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-03"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/de/dearhal/dearhal.jpg"
+    "avatar": "https://kkakd.com/media/images/f6eacb0fa9b5067a6d32901c.jpg"
   },
   {
     "id": "hanny27",
@@ -3660,11 +4005,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 4,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1ZrW9z4EUA",
-        "title": "Rose Jam♥(hanny27) 2025-10-05 07-03-10_1080p_SOS"
-      },
       {
         "source": "youtube",
         "vid": "RV1j5wtm8Qk",
@@ -3709,6 +4049,21 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "YakBdk-9RVo",
         "title": "Hanny Vibes - Hanny27"
+      },
+      {
+        "source": "youtube",
+        "vid": "OkkpudjE6UU",
+        "title": "How my \"Mulpan Challenge\" get top!! // Hanny27 stories"
+      },
+      {
+        "source": "youtube",
+        "vid": "Dw6yS9SLFX0",
+        "title": "baisic - Hanny27"
+      },
+      {
+        "source": "youtube",
+        "vid": "4yb4Ok8PFB0",
+        "title": "Together - Sebasthian60, Hanny27 & more"
       }
     ],
     "dates": [
@@ -3717,7 +4072,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/ha/hanny27/hanny27.jpg"
+    "avatar": "https://kkakd.com/media/images/30d9eb5113b61a51978bc2ee.jpg"
   },
   {
     "id": "aidaid00",
@@ -3774,6 +4129,16 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "TMlTSle0_DU",
         "title": "Korean BJ sexy dance | bj유채린aidaid00(3)"
+      },
+      {
+        "source": "youtube",
+        "vid": "P2mnBBkO3V4",
+        "title": "【KBJ】 aidaid00  유채린_ 20240610   BGM：엉덩이가 큰 그녀  TG交流群@Dawang_K"
+      },
+      {
+        "source": "youtube",
+        "vid": "qPKOkoLwnqw",
+        "title": "Korean BJ sexy dance | bj유채린aidaid00"
       }
     ],
     "dates": [
@@ -3781,7 +4146,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-14",
       "2026-12-08"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/ai/aidaid00/aidaid00.jpg"
+    "avatar": "https://kkakd.com/media/images/2dbe2a1a87d6c6f97ba3e605.jpg"
   },
   {
     "id": "kimbbem5018",
@@ -3795,49 +4160,19 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "panda kimbbem5018"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1p81czrEDU",
-        "title": "Panda 韩彩珠 kimbbem5018"
+        "source": "youtube",
+        "vid": "SbaprSnUZGU",
+        "title": "panda kimbbem5018 05/07/2026"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Z8j36uEq5",
-        "title": "Panda主包 韩彩珠 澜泊 kimbbem5018"
+        "source": "youtube",
+        "vid": "6JceNR-w4uU",
+        "title": "panda kimbbem5018"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1bo5W6pEgP",
-        "title": "【kimbbem5018 -韩彩珠】美"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1DK3Z6CEMy",
-        "title": "Panda 韩彩珠(澜泊)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1dc3t6vEB3",
-        "title": "Panda 韩彩珠(澜泊) kimbbem5018"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV17i4w66ERf",
-        "title": "Panda 韩彩珠 澜泊 kimbbem5018（狗兰僵尸娘改）"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV111s16iErX",
-        "title": "kimbbem5018 期待她大方展示的一天"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1bWG46REQT",
-        "title": "【kimbbem5018-韩彩珠】懂得都懂  54min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1o6YE6YE8P",
-        "title": "【kimbbem5018-韩彩珠】黑丝御姐  0908 15min"
+        "source": "youtube",
+        "vid": "AvmtWa4ssGo",
+        "title": "kimbbem 20260430"
       }
     ],
     "dates": [
@@ -3845,7 +4180,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-10",
       "2026-12-02"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/864d21787878920a57d804ee.jpg"
   },
   {
     "id": "nheaneezo1",
@@ -3869,7 +4204,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-05",
       "2026-12-02"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/d34e857698dd22e74556cabf.jpg"
   },
   {
     "id": "qkrwldnjs614",
@@ -3923,7 +4258,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
       "2026-12-08",
       "2026-12-07"
     ],
-    "avatar": "https://kbjus.com/u3/9246ea6cfa70276f37dd72adbcba5674.jpg"
+    "avatar": "https://kkakd.com/media/images/6757326e2064ead519807b39.webp"
   },
   {
     "id": "bumzi98",
@@ -3932,61 +4267,71 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 2,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1rNrjBEE7h",
-        "title": "bumzi98 哈妮妮"
+        "source": "youtube",
+        "vid": "5NYGxiB11kI",
+        "title": "BJ 하니니 (bumzi98) Dance Highlight | SOOP"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1wYTx6wExM",
-        "title": "【bumzi98-哈妮妮】不准打老师"
+        "source": "youtube",
+        "vid": "dx_Nj1HW9gA",
+        "title": "bumzi98 20260822"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZeiDBZENt",
-        "title": "bumzi98 哈妮妮"
+        "source": "youtube",
+        "vid": "jDK5MmaSi00",
+        "title": "하니니 | bumzi98 | HaNiNi | DJ & Streamer"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1oaywB5E4M",
-        "title": "哈妮妮 하니니 bumzi98"
+        "source": "youtube",
+        "vid": "NDA785eEMLQ",
+        "title": "하니니  bumzi98 20260918 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1r6isBfExs",
-        "title": "bumzi98 哈妮妮"
+        "source": "youtube",
+        "vid": "4vLqnKkBKpA",
+        "title": "KBJ 하니니 bumzi98 여캠 Highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1zuUqzrERL",
-        "title": "哈妮妮 bumzi98 关注不迷路"
+        "source": "youtube",
+        "vid": "7CZGcHHGRM0",
+        "title": "Korean bj bumzi98 kbj dance #kpop #dance #korean #asia #japan #korea #asiantv #r"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1iy3t6KEzu",
-        "title": "soop bumzi98 하니니 哈妮妮"
+        "source": "youtube",
+        "vid": "3Ibb3SVJA6E",
+        "title": "bumzi98 20260723"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1u3DuBeEqT",
-        "title": "哈妮妮_bumzi98"
+        "source": "youtube",
+        "vid": "Vzd5noj8R3o",
+        "title": "하니니 (bumzi98) 261022 dance highlight"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Zubn6ZEnL",
-        "title": "没看清再看看  soop  bumzi98  하니니  哈妮妮 0905  11min"
+        "source": "youtube",
+        "vid": "ZC_2YmvZzpY",
+        "title": "KBJ bumzi98"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18YhT6QEQV",
-        "title": "bumzi98"
+        "source": "youtube",
+        "vid": "nQQTGmFkAgg",
+        "title": "Sweet Vibe Dance Smooth Moves ❤️ 하니니 (bumzi98) ❤️ Korean"
+      },
+      {
+        "source": "youtube",
+        "vid": "w4zmj50y5U0",
+        "title": "KBJ bumzi98"
+      },
+      {
+        "source": "youtube",
+        "vid": "U_zCR3KbFHY",
+        "title": "하니니  bumzi98 20260728 dance"
       }
     ],
     "dates": [
       "2026-11-18",
       "2026-11-17"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/bu/bumzi98/bumzi98.jpg"
+    "avatar": "https://kkakd.com/media/images/a26f1f727cf405e4630c9c7e.jpg"
   },
   {
     "id": "gmlsk7541",
@@ -3998,21 +4343,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "soop",
         "vid": "61178310",
         "title": "BJ히또 섹시댄스 (현아 - 어때?)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tZxCzXE9w",
-        "title": "曦朵gmlsk7541"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1F9CgBuELv",
-        "title": "gmlsk7541_20250802"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ywWjzbEWC",
-        "title": "gmlsk7541 - 2024-09-06 Part 3"
       },
       {
         "source": "youtube",
@@ -4043,13 +4373,38 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "-eV_PmSN5YU",
         "title": "KBJ 히또 (gmlsk7541) 이쿠욧 댄스 4K sexy costume Dance fanvod"
+      },
+      {
+        "source": "youtube",
+        "vid": "1KpWqUQ2Yrs",
+        "title": "gmlsk7541 20260104"
+      },
+      {
+        "source": "youtube",
+        "vid": "7ajgsffEuv8",
+        "title": "gmlsk7541  2024/04/20"
+      },
+      {
+        "source": "youtube",
+        "vid": "CMtw0Z4cvCI",
+        "title": "KBJ BJ히또 (gmlsk7541) 4K sexy costume Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "RIQI2ISCGaY",
+        "title": "SOOP gmlsk7541"
+      },
+      {
+        "source": "youtube",
+        "vid": "1y_5-FbyWQM",
+        "title": "啊~ BJ gmlsk7541 - 17"
       }
     ],
     "dates": [
       "2026-12-20",
       "2026-12-06"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/gm/gmlsk7541/gmlsk7541.jpg"
+    "avatar": "https://kkakd.com/media/images/bb8b6162c87cb3ce47f669fd.webp"
   },
   {
     "id": "hahop123",
@@ -4058,61 +4413,21 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 2,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1GKjP6CEqM",
-        "title": "【hahop123-素恩】大姐姐"
+        "source": "youtube",
+        "vid": "0_vIy1hZkbM",
+        "title": "Afreecatv Sooplive 소은 aski12349 hahop123 Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1jDgA6wE1y",
-        "title": "Pandatv   hahop123  askl12349  소은  素恩 0813  68min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1g4KZ6aEXu",
-        "title": "【专属视频】hahop123 黑色低胸"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1z44X6UEux",
-        "title": "Pandatv   hahop123  askl12349  소은  素恩 0829    泳衣 83min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xruc6qETu",
-        "title": "Pandatv   hahop123  askl12349  소은  素恩 0803 35min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1naG36AEQY",
-        "title": "Pandatv   hahop123  askl12349  소은  素恩"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ELNH6gEdA",
-        "title": "#Pandatv #hahop123 #askl12349 #소은 #素恩"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tU8q6FEsN",
-        "title": "【hahop123-素恩】⭐⭐⭐⭐⭐⭐涩 0820   83min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1zx4X6JEKT",
-        "title": "【hahop123 -素恩】⭐⭐⭐⭐⭐⭐⭐ 涩 0829 83min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tdEq6NENJ",
-        "title": "【hahop123-素恩】极品身材"
+        "source": "youtube",
+        "vid": "MJKiWEBZARw",
+        "title": "FEZ-HK-SER-Desperado part 2 (素恩_01)"
       }
     ],
     "dates": [
       "2026-12-05",
       "2026-12-01"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/0e1067e50f75ae88366f45ba.webp"
   },
   {
     "id": "kmj87990",
@@ -4120,41 +4435,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 2,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1LiRRBUEAH",
-        "title": "【kmj87990-彩景】白色比基尼  19min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1AhGe6PEVi",
-        "title": "【kmj87990-彩景】小野猫"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1rFcfzHEoy",
-        "title": "KBJ-kmj87990"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1HFcfzHENA",
-        "title": "KBJ-kmj87990"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1jGWqzVE1Z",
-        "title": "kmj87990 (2)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xccMzUELg",
-        "title": "KBJ-kmj87990"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV161c4z8EjL",
-        "title": "KBJ-kmj87990"
-      },
       {
         "source": "youtube",
         "vid": "nuc1i6TePZM",
@@ -4169,13 +4449,58 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "scL3fkPobZs",
         "title": "kmj87990 20260325 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "yvpdBpE0SOU",
+        "title": "kmj87990 20260611"
+      },
+      {
+        "source": "youtube",
+        "vid": "URgplPfPupM",
+        "title": "性感舞蹈 sexy dance 채경 kmj87990 27 07 22 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "CxfS_H8M0YE",
+        "title": "kmj87990"
+      },
+      {
+        "source": "youtube",
+        "vid": "v7YtQWpuWM8",
+        "title": "kmj87990 02"
+      },
+      {
+        "source": "youtube",
+        "vid": "2Mftd_g4e_M",
+        "title": "kmj87990 20260525"
+      },
+      {
+        "source": "youtube",
+        "vid": "mmo4YRYJuRc",
+        "title": "性感舞蹈 sexy dance 채경 kmj87990 11 07 22 8"
+      },
+      {
+        "source": "youtube",
+        "vid": "nZQQhOMJ-oA",
+        "title": "Korean BJ kmj87990 韩国性感女主播大尺度热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "EW2tLZBMgn4",
+        "title": "kmj87990 20260329"
+      },
+      {
+        "source": "youtube",
+        "vid": "Vmak-yrgDFU",
+        "title": "Korean BJ kmj87990 韩国性感女主播大尺度热舞 10"
       }
     ],
     "dates": [
       "2026-12-21",
       "2026-12-20"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/km/kmj87990/kmj87990.jpg"
+    "avatar": "https://kkakd.com/media/images/04ccc4754cd5abbb61598ff5.webp"
   },
   {
     "id": "ohhanna",
@@ -4184,61 +4509,56 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 2,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV17jC7zqEHw",
-        "title": "韩国BJ ohhanna吴汉娜 2026120901"
+        "source": "youtube",
+        "vid": "966ohFp_F-I",
+        "title": "panda ohhanna"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZYYU6SEpK",
-        "title": "ohhanna吴汉娜 女团冠军含的金量"
+        "source": "youtube",
+        "vid": "Ncd57TqNYt4",
+        "title": "韩国主播 ohhanna 2026 02 27 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1TxJP66Euk",
-        "title": "sooplive—清纯学妹!ohhanna"
+        "source": "youtube",
+        "vid": "PUMXmi01xvo",
+        "title": "panda ohhanna 20260323 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1v6r6BkEAY",
-        "title": "ohhanna 吴汉娜 2025111801"
+        "source": "youtube",
+        "vid": "xxz109Kasrc",
+        "title": "panda ohhanna 20260323 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ufGV6WEui",
-        "title": "【第七期】ohhanna 韩国KBJ舞蹈主播吴汉娜"
+        "source": "youtube",
+        "vid": "if1QsV2Pc8k",
+        "title": "韩国女主播 Korea BJ ohhanna 2025 11 17 190320 seg1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ouH86PEkB",
-        "title": "吴汉娜"
+        "source": "youtube",
+        "vid": "44hsZGIJmJw",
+        "title": "韩国女主播 Korea BJ ohhanna 2025 11 18 183255 seg3"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1aKay6fEof",
-        "title": "吴汉娜"
+        "source": "youtube",
+        "vid": "IuwKWMK9hxE",
+        "title": "吴汉娜 紧身瑜伽裤 热舞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1x7r6BtEYd",
-        "title": "ohhanna 吴汉娜 2025111803"
+        "source": "youtube",
+        "vid": "fS-hEMwI9WM",
+        "title": "panda ohhanna 20260210"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1W1bi6JEYS",
-        "title": "韩国BJ吴汉娜"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1SDYU6MEk4",
-        "title": "吴汉娜ohhanna"
+        "source": "youtube",
+        "vid": "GtCVZN2F3mw",
+        "title": "panda ohhanna  20260326"
       }
     ],
     "dates": [
       "2026-12-10",
       "2026-12-05"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/94cf6361e8421f7ef2b4ae64.jpg"
   },
   {
     "id": "sol3712",
@@ -4247,61 +4567,71 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 2,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV15kuLzGExp",
-        "title": "BJ 韩璐Haru S2 sol3712 - CBZ"
+        "source": "youtube",
+        "vid": "tUD0hInKMGE",
+        "title": "A Party Worth Staying In For  | 4K Dance sol3712"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1gASYBPEoq",
-        "title": "BJ 하루S2 (Haru S2) -  New Thang by RedFoo(4K_HD)"
+        "source": "youtube",
+        "vid": "dOJU4cSdKWM",
+        "title": "BJ  sexy 하루S2 (Haru S2)(sol3712) No.32 ( [4K ENHANCED"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1MokZzBEZv",
-        "title": "KBJ-sol3712，俏皮可爱的舞蹈"
+        "source": "youtube",
+        "vid": "aqB8WvkoZ5A",
+        "title": "Kbj korean bj sol3712 dance #kpop #asia  #korean #japan #dance #shortvideo #reel"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1GZygB8EcK",
-        "title": "5(Haru S2 sol3712)韩国BJ热舞直播4k修复"
+        "source": "youtube",
+        "vid": "kwdGXahfrjo",
+        "title": "【色狗嗅韓妞】KBJ｜防禦力全面歸零！sol3712 透膚蕾絲拼接極限短裙，溢出感太犯規！近距離捕捉心跳加速的精彩瞬間！ #SOOPTV #KBJ #soopl"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZcNs6jEUJ",
-        "title": "BJ韩璐 sol3712 003"
+        "source": "youtube",
+        "vid": "3v-mvhCoOko",
+        "title": "[4K]BJ HARU S2 하루S2 sol3712 韩璐 korean sexy dance 20250311"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Sphd6XEKK",
-        "title": "sol3712热舞1"
+        "source": "youtube",
+        "vid": "10a_buKQ1rs",
+        "title": "[AfreecaTV] [하루S2/sol3712] - LSD"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1fz8R6FEn2",
-        "title": "sol3712（韩璐）  已删"
+        "source": "youtube",
+        "vid": "ijjOy-YpMpQ",
+        "title": "[4K]BJ HARU S2 하루S2 sol3712 韩璐—Come Back Down"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1UCQnBNEby",
-        "title": "sol3712_하루"
+        "source": "youtube",
+        "vid": "9eAhIsX5g18",
+        "title": "sol3712 2026 12 05 1"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1M3CrBuE2c",
-        "title": "4(Haru S2  sol3712)韩国BJ热舞直播4k修复"
+        "source": "youtube",
+        "vid": "vyiMf8SqKVQ",
+        "title": "[4K]BJ HARU S2 하루S2 sol3712 韩璐 sexy dance—Push Up"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1tpmfzEExV",
-        "title": "【4K60】하루S2(sol3712 韩璐) 🖤 20261213"
+        "source": "youtube",
+        "vid": "8_pc4gJfsdU",
+        "title": "BJ 하루 (sol3712) - Banana (ft. Denis) (4K Quality)"
+      },
+      {
+        "source": "youtube",
+        "vid": "nNo25_auA6w",
+        "title": "[1440p 60fps] sol3712 하루S2 RAIDER (Original Mix)摩托搖"
+      },
+      {
+        "source": "youtube",
+        "vid": "kPLAYgqe6CM",
+        "title": "VOD 9: Art: sol3712 - BGM: PHIФИΞPI"
       }
     ],
     "dates": [
       "2026-12-12",
       "2026-12-05"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/so/sol3712/sol3712.jpg"
+    "avatar": "https://kkakd.com/media/images/a48cd62c8a2391fdbfe9964a.jpg"
   },
   {
     "id": "tnwl9630",
@@ -4309,26 +4639,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "SOOP",
     "archives": 2,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1Zu411M7jw",
-        "title": "【BJ-苏吉】"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1jw411U7Qh",
-        "title": "【BJ-苏吉】苏吉的天空之女5"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1zN41187kP",
-        "title": "【BJ-苏吉】苏吉的蓝精灵舞2"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Dj41117Sm",
-        "title": "【BJ-苏吉】苏吉的天空之女4"
-      },
       {
         "source": "youtube",
         "vid": "2h-K0Wc7Ih4",
@@ -4358,13 +4668,43 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "1Ywbf99CPCc",
         "title": "SKBJ 쑤지 tnwl9630 22 08 25"
+      },
+      {
+        "source": "youtube",
+        "vid": "_2qsA2Npv4E",
+        "title": "BJ지아(tnwl9630) - RAIDER - Korea BJ dance afreecatv - 秀吉 性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "bNeUhE3cYm0",
+        "title": "The Real Reason Getting Ready Takes So Long 👖| 4K Dance | tnwl9630"
+      },
+      {
+        "source": "youtube",
+        "vid": "tXqtByvrSUA",
+        "title": "tnwl9630 20260513"
+      },
+      {
+        "source": "youtube",
+        "vid": "Gt9cXH-EfO4",
+        "title": "BJ지아 (tnwl9630) - Rollin' - KBJ dance afreecatv - 秀吉 性感热舞 韩国女主播"
+      },
+      {
+        "source": "youtube",
+        "vid": "BB1M0lW8stU",
+        "title": "Denim & Attitude 🤍 | 4K Dance tnwl9630"
+      },
+      {
+        "source": "youtube",
+        "vid": "6RcaaWVKFX8",
+        "title": "tnwl9630 / ruri930209 / 쑤지 / SSUZI ~ Sooplive ~ korean bj sexy dance"
       }
     ],
     "dates": [
       "2026-12-21",
       "2026-12-01"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/tn/tnwl9630/tnwl9630.jpg"
+    "avatar": "https://kkakd.com/media/images/0d2a70c2c008c336b5f349fc.jpg"
   },
   {
     "id": "youjamjam",
@@ -4376,26 +4716,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "ds9n14jbxmw",
         "title": "KBJ | BJ Youjamjam | Ep. 24"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Y9Uhz7EJ5",
-        "title": "youjamjam"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Cy3i6MEDy",
-        "title": "刘在咪_youjamjam_20260708-01048"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Wy3i6uEoZ",
-        "title": "刘在咪_youjamjam_20260708-03050"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1nwqYBDEq8",
-        "title": "유잼이-youjamjam 谁给的勇气跳摩托摇的"
       },
       {
         "source": "youtube",
@@ -4411,13 +4731,18 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "zHZx4Sd4x-s",
         "title": "youjamjam ·  五木花叢 [ soop - twitch - Dance - AfreecTV - KBJ ]"
+      },
+      {
+        "source": "youtube",
+        "vid": "siubJCGK2JQ",
+        "title": "【色狗嗅韓妞】KBJ｜youjamjam 透膚蕾絲拼接極限短裙！呼吸直接停滯！這段熱舞看十遍都不夠過癮！ #SOOPTV #KBJ #sooplive #BJ "
       }
     ],
     "dates": [
       "2026-12-07",
       "2026-12-03"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/yo/youjamjam/youjamjam.jpg"
+    "avatar": "https://kkakd.com/media/images/644afe772e2bb0054e319b01.jpg"
   },
   {
     "id": "flower1023",
@@ -4441,45 +4766,55 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "SOOP Streamer 김빵귤 (flower1023) Best ZeroTwo Dance Highlights"
       },
       {
-        "source": "bilibili",
-        "vid": "BV11Uk4zkEKy",
-        "title": "flower1023_@KBJSVIP"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1yLCUzBEfU",
-        "title": "金邦橘"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV13SkWzLEBT",
-        "title": "金邦橘"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1w91fBHEmS",
-        "title": "【非完整片段】flower1023 金邦橘 16"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tZSjBHESS",
-        "title": "【非完整片段】flower1023 金邦橘 30"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tGY56TEGz",
-        "title": "KBJ「金邦橘—flower1023」김빵귤"
-      },
-      {
         "source": "youtube",
         "vid": "sQjpHT4hsxU",
         "title": "Kbj Flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "tjbA1X-6HRA",
+        "title": "kbj flower1023 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "S4XaALn24pA",
+        "title": "Korea BJ - Flower1023 #sexydance"
+      },
+      {
+        "source": "youtube",
+        "vid": "tIRO1kgHG6U",
+        "title": "4K60 BJ 김빵귤 flower1023   TWERK BaDinga!"
+      },
+      {
+        "source": "youtube",
+        "vid": "6Rz1GVVBwow",
+        "title": "4K60BJ김빵귤flower1023 sexydance"
+      },
+      {
+        "source": "youtube",
+        "vid": "VMJMH9nvv7Y",
+        "title": "김빵귤(flower1023) 261124 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "aNpLAjQgmn0",
+        "title": "Korean Streamer Goes CRAZY on Dance Medley | 김빱귤 (flower1023) SOOP Clip 🔥"
+      },
+      {
+        "source": "youtube",
+        "vid": "w-chgdDYrBw",
+        "title": "Kbj Flower1023"
+      },
+      {
+        "source": "youtube",
+        "vid": "o0mB2ycuYAo",
+        "title": "4K60 BJ 김빵귤 flower1023   HENTAI 헨타이    240127 1080p60"
       }
     ],
     "dates": [
       "2026-12-21"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/fl/flower1023/flower1023.jpg"
+    "avatar": "https://kkakd.com/media/images/c9f2e81f2060ca70df0526d4.jpg"
   },
   {
     "id": "jdabyeol2",
@@ -4488,55 +4823,55 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 1,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1g5vAzPED9",
-        "title": "【NO.2:jdabyeol2】万花丛中过，片叶不沾身！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1GAtS6aEn9",
-        "title": "jdabyeol2 -1"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1zisAzQE4Y",
-        "title": "jdabyeol2 2025-10-18 22-30-37 ~ 2025-10-19 01-43-23...2"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1bxxe6CEvr",
-        "title": "【쫀득TV】会做饭的漂亮姐姐 郑多星"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Vt3B6ZEY4",
-        "title": "超美 - 郑多星 (jdabyeol2) - AGF 2025-弥海砂"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1vsbP6CEGU",
-        "title": "Jdabyeol2 260906"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1wnYZ6DEmg",
-        "title": "jdabyeol2"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1FNgx6wEAy",
-        "title": "jdabyeol2_2026-03-25"
-      },
-      {
         "source": "youtube",
         "vid": "z6PSp3nrzzU",
         "title": "[4K] 2026 AGF 미스틱뮤즈 코스프레 모델 정다별이 직캠 (2026 AGF Mystic Muse Cosplay Model jdabyeol"
+      },
+      {
+        "source": "youtube",
+        "vid": "l6eUa5sgfSA",
+        "title": "jdabyeol2"
+      },
+      {
+        "source": "youtube",
+        "vid": "6zR5kWZ7v58",
+        "title": "BJ 정다별이 Jdabyeol2 여캠 highlight #zexgem"
+      },
+      {
+        "source": "youtube",
+        "vid": "dcJmxYnYuiM",
+        "title": "서코 정다별이 (jdabyeol2) | 260816"
+      },
+      {
+        "source": "youtube",
+        "vid": "Xkyqfo7gXHw",
+        "title": "KBJ | Korean BJ Dance | BJ 정다별이 jdabyeol2 鯊魚比基尼 shark bikini"
+      },
+      {
+        "source": "youtube",
+        "vid": "tEnUmXD0APo",
+        "title": "스트리머 겸 모델 정다별이 Jdabyeol2 환승모델 쇼케이스 | 크리에이터 미디어 산업대전 | 4K 직캠"
+      },
+      {
+        "source": "youtube",
+        "vid": "UTl11DuZrCM",
+        "title": "정다별이 jdabyeol2 02搖"
+      },
+      {
+        "source": "youtube",
+        "vid": "tpR1wcEPS_4",
+        "title": "정다별이 (jdabyeol2) - 2026 SOOP 스트리머 플리마켓 - 니케 신데렐라 코스프레 직캠 (26.05.16)"
+      },
+      {
+        "source": "youtube",
+        "vid": "cxegiZ8tDDM",
+        "title": "정다별이 (jdabyeol2) - AGF 2025 - 데스노트 아마네 미사 코스프레 직캠 (25.12.07)"
       }
     ],
     "dates": [
       "2026-10-14"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/jd/jdabyeol2/jdabyeol2.jpg"
+    "avatar": "https://kkakd.com/media/images/8a036af8b5637243f3cd06cc.jpg"
   },
   {
     "id": "jung7447",
@@ -4547,7 +4882,7 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "dates": [
       "2026-10-14"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/0102c290326a098c63c15e18.webp"
   },
   {
     "id": "kjjeong0609",
@@ -4556,60 +4891,35 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 1,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV17BuQzDEZv",
-        "title": "迷人眼的BJ主播 kjjeong0609"
+        "source": "youtube",
+        "vid": "BgZp0RLEOgU",
+        "title": "20250117 kjjeong0609 #kbj #pandalive  #korean  #dance  #pandaclass #jcrew"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1dP8C6sEFF",
-        "title": "soop  kjjeong0609  한유하  韩宥河 0821  47min"
+        "source": "youtube",
+        "vid": "8cFku7QNz2o",
+        "title": "오빠달려 붕붕 AfreecaTV BJ Korean 한유하♥ (kjjeong0609) Sexy Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1yArXBxEKH",
-        "title": "韩宥海 kjjeong0609 有人说我不喜欢她了 特此辟谣"
+        "source": "youtube",
+        "vid": "KmGgbDWtKkM",
+        "title": "야시시🍑 씨나인 AfreecaTV BJ Korean Girl 한유하♥ (kjjeong0609) Sexy Dance Cover"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xbNKzxEQp",
-        "title": "한유하♥kjjeong0609  K-pop舞蹈 #3 【视频三连发】"
+        "source": "youtube",
+        "vid": "ostBIk2w5tU",
+        "title": "한유하♥kjjeong0609 0118 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13CvkBoEqU",
-        "title": "KBJ-kjjeong0609"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV12gNTz4EJY",
-        "title": "한유하♥kjjeong0609  K-pop舞蹈 #2 【三视频连发】"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1GPLT6mE4a",
-        "title": "kjjeong0609"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1VqZjBLE4A",
-        "title": "【kjjeong0609】【한유하♥】白色衬衫"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV16AuM61EHA",
-        "title": "soop  kjjeong0609  한유하  韩宥河  0807 34min"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1UMYx6BEFV",
-        "title": "kjjeong0609"
+        "source": "youtube",
+        "vid": "hpqeRbFTSqM",
+        "title": "한유하♥kjjeong0609 0118 1"
       }
     ],
     "dates": [
       "2026-10-14"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/kj/kjjeong0609/kjjeong0609.jpg"
+    "avatar": "https://kkakd.com/media/images/b344b47a983f176853b0ab1d.jpg"
   },
   {
     "id": "namuh0926",
@@ -4618,60 +4928,70 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 1,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1VPTY6NEU9",
-        "title": "蔡时雅性感热舞afreeca namuh0926"
+        "source": "youtube",
+        "vid": "KWsW9LiGRtU",
+        "title": "KBJ namuh0926 KOREAN DANCE"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13yRRBVEUB",
-        "title": "蔡时雅_namuh0926"
+        "source": "youtube",
+        "vid": "aT-kxqEweck",
+        "title": "Namuh0926"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1asRyBjEGF",
-        "title": "蔡时雅_namuh0926"
+        "source": "youtube",
+        "vid": "7HJaowFr9u4",
+        "title": "KBJ Korean BJ #soop #namuh0926 #徐夕 2026.05.06"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ZHai61EBY",
-        "title": "蔡时雅性感热舞afreeca namuh0926"
+        "source": "youtube",
+        "vid": "QKvWa2SHzBI",
+        "title": "namuh0926(채시아♥)"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1YDF5zyEwd",
-        "title": "直播_namuh0926_288988168_채시아♥_20251108113329_01"
+        "source": "youtube",
+        "vid": "ePl3CltqKns",
+        "title": "【色狗嗅韓妞】KBJ｜namuh0926 高張力熱舞剪裁造型！地心引力大挑戰！鏡頭鎖定每一個高能爆發點！ #SOOPTV #KBJ #sooplive #BJ "
       },
       {
-        "source": "bilibili",
-        "vid": "BV1QZPCzTEVY",
-        "title": "namuh0926 徐夕 蔡时雅  20260303"
+        "source": "youtube",
+        "vid": "eOcpXvSzjDs",
+        "title": "【色狗嗅韓妞】KBJ｜namuh0926 深色系高張力舞蹈剪裁！重力壓迫炸裂！極致視角直擊魅力暴走瞬間！ #SOOPTV #KBJ #sooplive #BJ "
       },
       {
-        "source": "bilibili",
-        "vid": "BV1fB3D6BEB8",
-        "title": "蔡时雅性感热舞afreeca namuh0926"
+        "source": "youtube",
+        "vid": "fNdSlfhw21c",
+        "title": "BJ 채시아 (namuh0926) - Saxophone Magic [1080p HD]"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16zYa6rEP1",
-        "title": "香  soop  namuh0926  채시아  蔡诗雅  0912 22min"
+        "source": "youtube",
+        "vid": "WKXdHjTi2hM",
+        "title": "韩国主播 namuh0926 颜值女神风骚露臀短裤裸舞 大秀高清白嫩蜜桃臀 全尺度巨乳大奶走光福利 万部定制视频永久更新+Q群199218238"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1eaN26vEWd",
-        "title": "蔡诗雅热舞"
+        "source": "youtube",
+        "vid": "HZM-oAm0snE",
+        "title": "KBJ  채시아  namuh0926   蔡诗雅   perspective OL outfit 透视 OL装 巨乳诱惑 260325"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1jjKA6DE42",
-        "title": "soop  namuh0926  채시아  蔡诗雅"
+        "source": "youtube",
+        "vid": "NPXp2ouTwSk",
+        "title": "BJ 채시아 (namuh0926) - Sex on the Beach [1080p HD]"
+      },
+      {
+        "source": "youtube",
+        "vid": "1uoo6seaCHE",
+        "title": "namuh0926"
+      },
+      {
+        "source": "youtube",
+        "vid": "7r3-zIba2UQ",
+        "title": "kbj namuh0926 2025/07/04  #pandalive   #korean   #dance   #pandaclass  #jcrew  #"
       }
     ],
     "dates": [
       "2026-10-14"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/na/namuh0926/namuh0926.jpg"
+    "avatar": "https://kkakd.com/media/images/9df795d028c060053d585dbc.jpg"
   },
   {
     "id": "tildaaa",
@@ -4680,60 +5000,70 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 1,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1NiUTBQEoT",
-        "title": "【tildaaa】高质量韩国女主播热舞"
+        "source": "youtube",
+        "vid": "o_pEMeuowxc",
+        "title": "The Dress Code Just Got an Update  | 4K Dance tildaaa"
       },
       {
-        "source": "bilibili",
-        "vid": "BV11c96BpEJJ",
-        "title": "【Tildaaa复播】k-pop热舞"
+        "source": "youtube",
+        "vid": "5mxgvbo8LqY",
+        "title": "KBJ korean BJ dance #tildaaa"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1HJ1bBwEy4",
-        "title": "蒂尔达 tildaaa 2025-09-23 纯舞蹈剪辑（不用充电，可完整观看）"
+        "source": "youtube",
+        "vid": "miEiBXZcnEk",
+        "title": "tildaaa 250102"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ViwXz4EsJ",
-        "title": "韩国女主播蒂尔达tildaaa"
+        "source": "youtube",
+        "vid": "2TYxANozRTA",
+        "title": "kbj #tildaaa"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1BSxPzdE3q",
-        "title": "蒂尔达"
+        "source": "youtube",
+        "vid": "9TgrOzOXC50",
+        "title": "tildaaa 2024/02/26"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1T8KY6WEG2",
-        "title": "tildaaa_260618"
+        "source": "youtube",
+        "vid": "g043pBWzY2I",
+        "title": "tildaaa 박틸다 dance spidergirl"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cLPhzEEaZ",
-        "title": "【舞影集】BJ tildaaa 007"
+        "source": "youtube",
+        "vid": "4DD0OLElPTg",
+        "title": "韩国主播 afreeca tildaaa 禁欲系爆乳人妻性感包臀裙裸舞 近距离高清大秀裙底黑色内裤福利 全尺度乳沟走光诱惑 万部定制视频永久更新+Q群19921"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1pdF6zTEYp",
-        "title": "BJ韩舞-蒂尔达合集03"
+        "source": "youtube",
+        "vid": "ojOmmD_EDXk",
+        "title": "韩国女主播tildaaa"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1uhS1BYEuj",
-        "title": "BJ蒂尔达1"
+        "source": "youtube",
+        "vid": "5689pooHuZM",
+        "title": "tildaaa 4"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Sd2EBSE6s",
-        "title": "韩国女主播-蒂尔达tildaaa这个冬天我的热舞dna动了小蛮腰扭起"
+        "source": "youtube",
+        "vid": "LliXwQGWIaY",
+        "title": "kbj Korean BJ tildaaa"
+      },
+      {
+        "source": "youtube",
+        "vid": "6fHl1cRmmeA",
+        "title": "tildaaa"
+      },
+      {
+        "source": "youtube",
+        "vid": "P8dRnkw4Vk8",
+        "title": "BJ Tildaaa (tildaaa) ID 15824"
       }
     ],
     "dates": [
       "2026-12-20"
     ],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/ti/tildaaa/tildaaa.jpg"
+    "avatar": "https://kkakd.com/media/images/43a46b4221322cb02d982d90.webp"
   },
   {
     "id": "world1104",
@@ -4742,60 +5072,60 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 1,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV15wSNBcEU3",
-        "title": "【world1104】高质量韩国女主播 bj 热舞 砸瓦鲁多"
+        "source": "youtube",
+        "vid": "e1cu3k5xQeU",
+        "title": "[en/kr] 🐹game | #Twitch의 #world1104"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1crkrzyE8o",
-        "title": "world1104_2026-11-26_14-00-14_000"
+        "source": "youtube",
+        "vid": "GlnzoYv-np4",
+        "title": "world1104(세계) _The Death of EDM _Dancing"
       },
       {
-        "source": "bilibili",
-        "vid": "BV125itBVEXJ",
-        "title": "BV15wSNBcEU3【world1104】高质量韩国女主播 bj 热舞 砸瓦鲁多 - 副本"
+        "source": "youtube",
+        "vid": "SEztU1PFjO0",
+        "title": "NCC cadet#viral #school #schoolmemes #tanvi_  world1104#viral"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1x21PBqE63",
-        "title": "twitchBJ美女world1104非禁止画面"
+        "source": "youtube",
+        "vid": "MXrkWnRziBk",
+        "title": "Hentai - Bemax | dance by world1104"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xu17BgExf",
-        "title": "TwitchTV主播세계__-world1104"
+        "source": "youtube",
+        "vid": "gWoLjWJqkRU",
+        "title": "KBJ 세계 (world1104) ~ Sexy BJ Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1AiiUYgEe9",
-        "title": "(world1104）直播片段"
+        "source": "youtube",
+        "vid": "ciPeGMa75xY",
+        "title": "KBJ 세계 (world1104) ~ Sexy BJ Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18319zeEPD",
-        "title": "world1104_2026-11-25_19-24-02_000"
+        "source": "youtube",
+        "vid": "WjH-7rVOGGA",
+        "title": "world1104 Sexy BJ Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1TrkfzBE13",
-        "title": "world1104_2026-11-25_19-24-02_000"
+        "source": "youtube",
+        "vid": "9q2r8LI0e8k",
+        "title": "［2016.6.11］四川省成都市郫县绵世溪地湾小区业主维权遭警察围殴抓捕（一）"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1d9krzvEWH",
-        "title": "world1104_2026-11-26_14-00-14_000"
+        "source": "youtube",
+        "vid": "0U2q4rX0xMg",
+        "title": "Lawmakers perform BTS \"MIC Drop\" at World Games Stadium; their dance skills stun"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1MbkrzXEcv",
-        "title": "world1104_2026-11-25_19-24-02"
+        "source": "youtube",
+        "vid": "Y3A-gkDsc1w",
+        "title": "Shakira, Burna Boy - Dai Dai DANCE WORKOUT | Official FIFA World Cup 2026 Song |"
       }
     ],
     "dates": [
       "2026-10-14"
     ],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/1a28fed440b7681f9cf4794b.webp"
   },
   {
     "id": "13457457832",
@@ -4804,58 +5134,58 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 0,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1R1UkzHE2j",
-        "title": "亲吻云朵"
+        "source": "youtube",
+        "vid": "KeQ3wvaqiRU",
+        "title": "13457457832 2026 08 18 2"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1MCUnz5EAD",
-        "title": "云朵最新演唱《山歌追上云朵》唱出了自己独特的韵味"
+        "source": "youtube",
+        "vid": "UrkSZF0YfJA",
+        "title": "云朵直播藏羌汉语演唱《北京的金山上》欣赏"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EQ496HEuC",
-        "title": "（崩铁）4.5成就：乐园变奏：云朵工厂"
+        "source": "youtube",
+        "vid": "uSAWfhx9VoI",
+        "title": "云朵&央金措藏汉双语演唱《北京的金山上》直播现场版欣赏"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1QuMX6xEm1",
-        "title": "云朵汇聚了人民的念想，风边吹来了我们心中的模样#81建军节 #云朵#唯物主义者#泪目#思念"
+        "source": "youtube",
+        "vid": "QoB7_IVQmZ0",
+        "title": "云朵《点赞中国》於北京太庙录制"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1DM4y1P76T",
-        "title": "云朵演唱《云朵》这歌声太美太好听了，就像天上漂泊的云朵！"
+        "source": "youtube",
+        "vid": "n3BDWkRGbPI",
+        "title": "云朵 – 北京煙火 - YY神曲"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1iZ421a7he",
-        "title": "儿童儿歌 云朵之歌 软软的云朵像什么呢-儿歌多多出品"
+        "source": "youtube",
+        "vid": "u4ixu9bypOQ",
+        "title": "云朵在北京直播吟唱《思念》欣赏"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1SqSPzTEXa",
-        "title": "云朵演唱的【净土】"
+        "source": "youtube",
+        "vid": "Me2Qf-0LsmY",
+        "title": "云朵直播演唱北京小曲《探清河水》讲述清末民初发生在老北京类似孔雀东南飞的爱情悲剧"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cTyczYEPC",
-        "title": "新云朵拳套流压死经济"
+        "source": "youtube",
+        "vid": "_2yI8yOph2g",
+        "title": "云朵演唱《北京的金山上》精彩欣赏2026大年初六直播秀"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1XMUkzmEot",
-        "title": "这么可爱的小云朵到底是谁发明的"
+        "source": "youtube",
+        "vid": "CXOywBofNzw",
+        "title": "云朵直播藏汉语演唱歌曲《北京的金山上》连线歌手石头"
       },
       {
-        "source": "bilibili",
-        "vid": "BV12yU8zeEuq",
-        "title": "云朵真人现场演唱《山歌追上云朵》，云端音太绝了！"
+        "source": "youtube",
+        "vid": "SyL6UFZHSTc",
+        "title": "云朵汉藏羌语欢乐演唱歌曲《北京的金山上》欣赏"
       }
     ],
     "dates": [],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/8c93d286ac690a3ba3063233.webp"
   },
   {
     "id": "beatberry_314",
@@ -4863,46 +5193,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "platform": "Twitch",
     "archives": 0,
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1DxEm6vEee",
-        "title": "kbj主播_beatberry_314_跳舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV13W8gzkEZv",
-        "title": "beatberry直播热舞录屏1"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ww8gzoET2",
-        "title": "beatberry 直播热舞 大摆锤phut hon remix"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1eVuHzxE25",
-        "title": "berry_3.14_offical"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1pZL569EKc",
-        "title": "beatberry_314"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1fibx6yEzh",
-        "title": "Twitch #beatberry_314  빛베리  光莓 0906"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1fT8kzkEEt",
-        "title": "beatberry_314_录屏;@afreecatv18_15"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1yXB4BLECL",
-        "title": "光莓_berry0314_빛베리_ - Gambare Gambare Senpai Bemax"
-      },
       {
         "source": "youtube",
         "vid": "5zjAiCzjt4c",
@@ -4912,10 +5202,60 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "CXTJaqceWZo",
         "title": "빛베리 (beatberry_314) Dance Compilation 2026-08-27"
+      },
+      {
+        "source": "youtube",
+        "vid": "2cJ3WVPVItw",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-05-19 (Part 1)"
+      },
+      {
+        "source": "youtube",
+        "vid": "AUUGBCunc_U",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-09-06"
+      },
+      {
+        "source": "youtube",
+        "vid": "taEfMH4nTWI",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-11-18"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ts30Bp1y2yI",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-08-21"
+      },
+      {
+        "source": "youtube",
+        "vid": "xBSfN88StkM",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-09-16"
+      },
+      {
+        "source": "youtube",
+        "vid": "O1yRcpED5Qg",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-07-12 (Part 5)"
+      },
+      {
+        "source": "youtube",
+        "vid": "mirQglCg8wE",
+        "title": "빛베리 (beatberry_314) 🍓  \"1, 2, 3, 4 / Best Friend\" Dance is TOO GOOD 😍 Twitch Hig"
+      },
+      {
+        "source": "youtube",
+        "vid": "20KnemHWlDg",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-06-30"
+      },
+      {
+        "source": "youtube",
+        "vid": "k3Vp6fXeIdU",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-06-09"
+      },
+      {
+        "source": "youtube",
+        "vid": "tz1TA92CSzg",
+        "title": "빛베리 (beatberry_314) Dance Compilation 2026-07-24 (Part 1)"
       }
     ],
     "dates": [],
-    "avatar": ""
+    "avatar": "https://kkakd.com/media/images/9db917b701bf297e13a89cda.jpg"
   },
   {
     "id": "glglehddl",
@@ -4924,58 +5264,28 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 0,
     "clips": [
       {
-        "source": "bilibili",
-        "vid": "BV1xjA6zyEF1",
-        "title": "【glglehddl】타미미♥ 塔米米"
+        "source": "youtube",
+        "vid": "QK-nqWEApB0",
+        "title": "塔米米 牛仔裤"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1e7iSBDEsU",
-        "title": "glglehddl 塔米米 2024-06-05 纯舞蹈剪辑"
+        "source": "youtube",
+        "vid": "AGfDcjSsGsA",
+        "title": "塔米米 直播性感舞蹈片段 Dynamic Live Dance Performance Stream e2bf6d783340dce"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1NeJM6DE4U",
-        "title": "塔米米2025-10-07_glglehddl"
+        "source": "youtube",
+        "vid": "MmBGL6Io17Q",
+        "title": "17歲少女塔米米 巴人反抗運動新代表人物"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1m1r1BCEpz",
-        "title": "glglehddl 塔米米 20260112"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Sghm6fEnY",
-        "title": "BJ   glglehddl"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1GYU1BMEZT",
-        "title": "glglehddl (1)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1L91TBbEEZ",
-        "title": "【塔米米】撅起来"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1jG1rBxErh",
-        "title": "塔米米制服热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1A7gS63EaL",
-        "title": "[塔米米]-240728-直播片段回播 #glglehddl 限时短发 美颜暴击"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Ughm6fEff",
-        "title": "BJ    glglehddl"
+        "source": "youtube",
+        "vid": "W51SG76Pnrs",
+        "title": "巴勒斯坦女孩塔米米有多勇敢"
       }
     ],
     "dates": [],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/gl/glglehddl/glglehddl.jpg"
+    "avatar": "https://kkakd.com/media/images/ea8adc8736ca1b93beb036d3.jpg"
   },
   {
     "id": "mm3mmm",
@@ -4999,23 +5309,43 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "츄정의 뜨거운 제로투 액기스 교차편집 | Phut hon remix"
       },
       {
-        "source": "bilibili",
-        "vid": "BV17z5x6kE87",
-        "title": "mm3mmm"
+        "source": "youtube",
+        "vid": "SUlNSRuKYm4",
+        "title": "MMD 秋静葉DANCE"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1a6oYBWEPM",
-        "title": "mm3mmm_秋亭_2026-04-21"
+        "source": "youtube",
+        "vid": "vUit18nhxoc",
+        "title": "【東方LostWord】秋静葉紹介動画"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xWN4zJEmK",
-        "title": "韩国BJ邱珍KBJmm3mmm（竖屏）"
+        "source": "youtube",
+        "vid": "bi3CbRokC2U",
+        "title": "【東方LostWord】秋静葉紹介動画"
+      },
+      {
+        "source": "youtube",
+        "vid": "6ccITgh1YAo",
+        "title": "『秋静葉・秋穣子』徹底解説‼【東方原作キャラ別解説】No.46【ゆっくり解説】"
+      },
+      {
+        "source": "youtube",
+        "vid": "FwrI8DEyc-E",
+        "title": "【東方LostWord】[風EX]寂しすぎと終わりすぎの象徴 秋静葉 紹介動画"
+      },
+      {
+        "source": "youtube",
+        "vid": "qmAMik1gzVw",
+        "title": "秋姉妹のラストスペルを作ってみた　秋静葉編"
+      },
+      {
+        "source": "youtube",
+        "vid": "vtVZ85vKTdI",
+        "title": "秋静"
       }
     ],
     "dates": [],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/mm/mm3mmm/mm3mmm.jpg"
+    "avatar": "https://kkakd.com/media/images/d5a48e7889d8adc18c4d2a83.webp"
   },
   {
     "id": "nlke0600",
@@ -5034,43 +5364,48 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "KBJ nlke0600"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mvkezvEkS",
-        "title": "2026-10-21_02-27-41-nlke0600kl"
+        "source": "youtube",
+        "vid": "ZVeZifVAkGk",
+        "title": "贵州书记徐麟二十一大将接重庆书记还是天津、广东书记？贵州省长李炳军也是一匹黑马？徐麟与杨晓渡一起援过藏在上海获习赏识！有韩正、丁薛祥做靠山！与李希、黄坤明共过事"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1HN536zEDg",
-        "title": "【nlke0600-徐麟】白"
+        "source": "youtube",
+        "vid": "b0_95mogXIU",
+        "title": "【国务院海外发言人】：习近平让出茅台酒利益，徐麟站稳贵州！陈敏尔前秘书丁雄军离任茅台董事长。「台北时间2024.4.27 19:00」第87集"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1EVL66DEkd",
-        "title": "【nlke0600 -徐麟 】懂得都懂    10min"
+        "source": "youtube",
+        "vid": "_S9cRfDXr1E",
+        "title": "（中国政治快讯）（2026全国两会相关）贵州代表团举行组团会议 推选徐麟为代表团团长 李炳军陶长海为副团长"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1S3bv6XEnM",
-        "title": "nlke0600_2026-08-12"
+        "source": "youtube",
+        "vid": "qaoXwNzK8po",
+        "title": "【新上海市長傳聞】2：徐麟擔任上海市市長？李強為什麼最希望徐麟來搭班子？2020年的第一場政治平衡！"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16HUozNESa",
-        "title": "2026-10-21_02-27-41-nlke0600"
+        "source": "youtube",
+        "vid": "tPd_-073uis",
+        "title": "二十大高层人事密调：徐麟执掌广电总局乐玉成意外出局；人教社教材插图事件再升级！女生走光男生袭胸等画面登堂入室；上海宣布启动万名消杀人员蚊蝇高峰压制行动 | 华尔"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1RMYe66E9d",
-        "title": "2026-08-28_18-55-49-nlke0600"
+        "source": "youtube",
+        "vid": "oDWZ9bMRAjE",
+        "title": "樂玉成大熱倒灶失蹤 中俄外交頭號代罪羔羊 徐麟兼任国家广播电视总局局长，广电总局网站“总局领导”栏目不見樂玉成蹤影，去向不明，煞是蹊蹺；《華盛頓郵報》炒作中俄關"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1C8kUzNEqu",
-        "title": "2026-10-21_02-27-41-nlke0600"
+        "source": "youtube",
+        "vid": "5_xdXBWIHtk",
+        "title": "查老常委前戏，徐麟前后皆深渊，痛批孙志刚表忠心；外界是否夸大中国经济危机？纽约时报实地调查；越南既要美国航母，也要中国高铁｜华尔街联报"
+      },
+      {
+        "source": "youtube",
+        "vid": "gOPSC1x3fEA",
+        "title": "中共最怕資本操縱輿論 　民營新媒體發揮空間將再收窄　中宣部副部長徐麟明言「堅決防止借融合發展之名淡化黨的領導　堅決防範資本操縱輿論的風險」"
       }
     ],
     "dates": [],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/nl/nlke0600/nlke0600.jpg"
+    "avatar": "https://kkakd.com/media/images/46e01c86f5fa2eeb58c2795c.jpg"
   },
   {
     "id": "seosils2",
@@ -5082,30 +5417,10 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "ToMcMTL-Kqw",
         "title": "BJ 서실♡ (seosils2) Dance #5"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV184421U7zo",
-        "title": "@seosils224070411"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1NJtJ6uE98",
-        "title": "夏施"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1KJtJ6uEes",
-        "title": "夏施"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1H6421f78K",
-        "title": "@seosils224070414"
       }
     ],
     "dates": [],
-    "avatar": "https://profile.img.sooplive.co.kr/LOGO/se/seosils2/seosils2.jpg"
+    "avatar": "https://kkakd.com/media/images/3987ed3566de4fd0f41e3cab.jpg"
   },
   {
     "id": "jinricp",
@@ -5129,39 +5444,39 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "Korean BJ jinricp dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1x7SczWEb2",
-        "title": "小职业裙装热舞还是得看jinricp舞团的颜值担当-尹智宇"
+        "source": "youtube",
+        "vid": "NqmkfJa8xxc",
+        "title": "Jinricp PandaLive PandaClass Sexy Dance 熊猫班 韩宝贝 韩国女团 女主播热舞 直播骚舞裸舞"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1meqBY9EeV",
-        "title": "《jinricp熊猫班高清完整合集》上来就卸甲"
+        "source": "youtube",
+        "vid": "A5RqgVpX51w",
+        "title": "jinricp, 💫 Own Your Moment #dance #viral #kpop"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1m1UFzHEL8",
-        "title": "今日（jinricp）女团第八季-艾莉切片，无雾→VVVVV→夏日小张"
+        "source": "youtube",
+        "vid": "mCclfD7tYCM",
+        "title": "jinricp, Her Dance Skills Are Next Level 💃 #dance #viral #kpop"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18w4m1U7Eu",
-        "title": "jinricp热舞"
+        "source": "youtube",
+        "vid": "ylsMbQlU-pE",
+        "title": "jinricp, 🔥 Warning: Too Stunning to Ignore #kpop #dance #viral"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1dWyAzbEwF",
-        "title": "韩国BJ女团!jinricp女团第二季~我很漂亮!第三季即将来袭!#大长腿 #韩国女团热舞 #jinricp"
+        "source": "youtube",
+        "vid": "UYo42Z1bMQ0",
+        "title": "Jinricp K-Pop Girl Group Hot Dance, Sensual Performance, Full Uncut and Uncensor"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1kj421d7ra",
-        "title": "韩国大佬的快乐jinricp女团蓝裙小熊"
+        "source": "youtube",
+        "vid": "dq-IImPXvsg",
+        "title": "PandaLive Jinricp PandaClass Sexy Dance 熊猫班 韩宝贝 韩国女团 女主播热舞 直播"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1pw4m1o7W9",
-        "title": "韩国大佬的快乐jinricp女团hi马里奥"
+        "source": "youtube",
+        "vid": "f_etUHO9bo8",
+        "title": "jinricp pandaclass kbj dance pandalive 熊猫班 韩国女团 热舞 女主播"
       }
     ],
     "dates": [],
@@ -5180,49 +5495,59 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "【4K】bj korean dance 韓國熱舞 kkok7816"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1mWBUByEsC",
-        "title": "kkok7816（1）"
+        "source": "youtube",
+        "vid": "DPVsGSZfFks",
+        "title": "4K KBJ | kkok7816 미디이 | Thicc by OZEO"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Dg7h6mExx",
+        "source": "youtube",
+        "vid": "OaitlRIl4aw",
+        "title": "kkok7816 20240322"
+      },
+      {
+        "source": "youtube",
+        "vid": "MVye0x6CASg",
         "title": "kkok7816"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Lq4n6XEm6",
-        "title": "kkok7816_2026-02-21+1"
+        "source": "youtube",
+        "vid": "V4XZ7jZ-a44",
+        "title": "The Camera Gets This Dance 🌸| 4K Dance | kkok7816"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Urv6BJEQn",
-        "title": "【舞蹈】KBJ- kkok7816-2025-09-01"
+        "source": "youtube",
+        "vid": "B2aUj9dWLe0",
+        "title": "1080 KBJ | kkok7816 미디이 | Torino by DJ Carpet"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1WjyazoEA4",
-        "title": "kkok7816_2026-02-21+1"
+        "source": "youtube",
+        "vid": "-er63nc4KA0",
+        "title": "kkok7816 20240115"
       },
       {
-        "source": "bilibili",
-        "vid": "BV13kvhBZEbv",
-        "title": "#kkok7816 20251211期（白毛衣）"
+        "source": "youtube",
+        "vid": "h5HjVWKdflY",
+        "title": "1080 KBJ | kkok7816 미디이 | Raider"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1X5CRzYEK7",
-        "title": "kkok7816_2026-05-09+part+3"
+        "source": "youtube",
+        "vid": "WPwbWaVN3jY",
+        "title": "4K KBJ | kkok7816 미디이 | Thicc by OZEO"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16PU5z2E1G",
-        "title": "kkok7816_2026-06-21"
+        "source": "youtube",
+        "vid": "mVR4Ie_S7V4",
+        "title": "【KBJ】 kkok7816  미디♡ 20240319  BGM：Losing My Head   TG交流群@Dawang_K"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1nPU5z2ENS",
-        "title": "kkok7816_2026-06-15"
+        "source": "youtube",
+        "vid": "KcObkZpM0cs",
+        "title": "【色狗嗅韓妞】KBJ｜溢出感太犯規！kkok7816 鏡頭近距離鎖定，重力壓迫炸裂！極致視角直擊魅力暴走瞬間！ #SOOPTV #KBJ #sooplive #"
+      },
+      {
+        "source": "youtube",
+        "vid": "urvMTiGZGUo",
+        "title": "【KBJ】 kkok7816  미디♡ 20240331  BGM：알려줄게   TG交流群@Dawang_K"
       }
     ],
     "dates": []
@@ -5238,11 +5563,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "bd38xl0KNww",
         "title": "Korean BJ olison"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1NmfCBjEvV",
-        "title": "olison"
       },
       {
         "source": "youtube",
@@ -5268,6 +5588,26 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "dxMes5wvucE",
         "title": "My music | Olison Ukraine - Kaleidoscope"
+      },
+      {
+        "source": "youtube",
+        "vid": "Dqj0T1Gjx0M",
+        "title": "What Existed Before Adam and Eve? Hidden Bible Mysteries | Dr. Larry Olison 2026"
+      },
+      {
+        "source": "youtube",
+        "vid": "kRyO4Q_1XQA",
+        "title": "Depeche Mode - People Are People (Olison Ukraine Remix)"
+      },
+      {
+        "source": "youtube",
+        "vid": "UuCW4jPhGPk",
+        "title": "Disqette, Olison Ukraine - Higher (Official Audio) |Techno | Tech House"
+      },
+      {
+        "source": "youtube",
+        "vid": "VmXfldu5gYY",
+        "title": "Olison & Company   Asset Map Video   2024"
       }
     ],
     "dates": []
@@ -5295,39 +5635,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "애순이  (aesoon_96) - 283"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1DtyZBsE3e",
-        "title": "爱顺"
+        "source": "youtube",
+        "vid": "nCBjCI9njZU",
+        "title": "애순이  (aesoon_96) - 32"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1StyZBsE8f",
-        "title": "爱顺"
+        "source": "youtube",
+        "vid": "Zs-Hmnh11EY",
+        "title": "aesoon_96 2024/02/11"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Y5CDYmExL",
-        "title": "爱顺-20241018-这么可爱真是抱歉"
+        "source": "youtube",
+        "vid": "8XhalajYdMM",
+        "title": "Korean BJ【aesoon_96】KBJ Dance - Sexy Dance collection 2023.08.11"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1BCU2BJEtW",
-        "title": "BJ爱顺 2025-11-20"
+        "source": "youtube",
+        "vid": "6ez2vMgYEp8",
+        "title": "#aesoon_96 #afreecatv #섹시 댄스 #sexy dance #여성 생방송 #섹시한 #Korea #BJ"
       },
       {
-        "source": "bilibili",
-        "vid": "BV19i8EzvEwf",
-        "title": "爱顺-15"
+        "source": "youtube",
+        "vid": "PUMrx3niyd0",
+        "title": "애순이  (aesoon_96) - 285"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cD8vzcEnr",
-        "title": "爱顺-caramelldansen"
+        "source": "youtube",
+        "vid": "-oMoYap2BfI",
+        "title": "KBJ aesoon_96 (애순이) |  Sexy BJ Dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1TjV46WEK4",
-        "title": "韩国性感火辣女主播-BJ爱顺-01"
+        "source": "youtube",
+        "vid": "iKwGDOA_QW0",
+        "title": "aesoon_96 (애순이) | Pink - Eventually"
+      },
+      {
+        "source": "youtube",
+        "vid": "o4hkD8Kad38",
+        "title": "aesoon_96 2024/02/12"
+      },
+      {
+        "source": "youtube",
+        "vid": "UdTkGpT9yXI",
+        "title": "KBJ aesoon_96 (애순이) | Sexy BJ Dance"
       }
     ],
     "dates": []
@@ -5355,39 +5705,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "Soeun askl12349 20251115 dance"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ELNH6gEdA",
-        "title": "#Pandatv #hahop123 #askl12349 #소은 #素恩"
+        "source": "youtube",
+        "vid": "BBguoY4YgHM",
+        "title": "askl12349 20260107"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1ME7H6HEw6",
-        "title": "【askl12349】202510162127"
+        "source": "youtube",
+        "vid": "R6kiuHWqskA",
+        "title": "【色狗嗅韓妞】KBJ｜askl12349 魅力全開精選舞台穿搭！溢出感太犯規！近距離捕捉心跳加速的精彩瞬間！ #SOOPTV #KBJ #sooplive #B"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1SzsSzKE1L",
-        "title": "KBJ-askl12349"
+        "source": "youtube",
+        "vid": "gpVvX-ZBPpU",
+        "title": "【色狗嗅韓妞】KBJ｜askl12349 소은｜眼鏡娘戰袍「極限下拉」重力壓迫，4K 溢出感視覺盛宴"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1YWspzaEy6",
-        "title": "KBJ-askl12349"
+        "source": "youtube",
+        "vid": "cPOYFTqctqc",
+        "title": "BJ 소은（askl12349）🥛"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1CBDKBEEiu",
-        "title": "askl12349-素恩    QQ弹弹"
+        "source": "youtube",
+        "vid": "pIy2fHjt94I",
+        "title": "KBJ Dance | BJ 소은-askl12349 그릴래영"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1LH1pBiEwM",
-        "title": "KBJ-askl12349"
+        "source": "youtube",
+        "vid": "8sVRhS_zvWA",
+        "title": "【色狗嗅韓妞】KBJ｜askl12349 深色系高張力舞蹈剪裁！誠意滿滿！舞蹈節奏與畫面張力同步飆破極限！ #SOOPTV #KBJ #sooplive #BJ"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1xB7n6UEk1",
-        "title": "【askl12349】202510091952-8008"
+        "source": "youtube",
+        "vid": "S-8f3AyijmQ",
+        "title": "소은 askl12349 20251127 dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "M0wBPl3XMw4",
+        "title": "askl12349 20260114"
+      },
+      {
+        "source": "youtube",
+        "vid": "KY1sVECNHPA",
+        "title": "BJ 소은（askl12349） 🩷"
       }
     ],
     "dates": []
@@ -5403,11 +5763,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "OeoMMEAS51g",
         "title": "bj soyoda111"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV12JLE6KEAQ",
-        "title": "【soyoda111-张婉玉 】吾与孟德何异乎"
       }
     ],
     "dates": []
@@ -5448,6 +5803,26 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "MCG1SBVdbVE",
         "title": "哈尼（hani0924）真空摩托摇"
+      },
+      {
+        "source": "youtube",
+        "vid": "RnpetBNQxZA",
+        "title": "哈妮하니 hani0924 2024 05/18 520 ❤️❤️ OL助理幫妳舒緩疲勞   🥰🥰 @哈妮하니"
+      },
+      {
+        "source": "youtube",
+        "vid": "xTEYX_0RbcY",
+        "title": "哈妮하니 hani0924 _ 2025/05/11 _ 大塚 愛 - さくらんぼ"
+      },
+      {
+        "source": "youtube",
+        "vid": "LhypQC3BDms",
+        "title": "哈妮하니 hani0924 2024 06/24 變漂亮 美美地回歸跳舞 ❤️❤️ 跳舞6    @哈妮하니"
+      },
+      {
+        "source": "youtube",
+        "vid": "fV9D7OHDBzA",
+        "title": "哈妮하니 hani0924 2024 06/24 變漂亮 美美地回歸跳舞5 ❤️❤️   @哈妮하니"
       }
     ],
     "dates": []
@@ -5465,49 +5840,44 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "uheeeee--Dance cover by Korean BJ 260925"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cx3G6PE1W",
-        "title": "4k uheeeee"
+        "source": "youtube",
+        "vid": "RjRETqKz0Zc",
+        "title": "KBJ Korean BJ #panda #uheeeee 2026.05.07"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1bJRbBeEpE",
-        "title": "uheeeee(oooa124)"
+        "source": "youtube",
+        "vid": "Bc8GRl1yPM8",
+        "title": "KBJ Korean BJ #panda #uheeeee 2026.05.03"
       },
       {
-        "source": "bilibili",
-        "vid": "BV122Lc69EMc",
-        "title": "uheeeee"
+        "source": "youtube",
+        "vid": "Wy05NpL3hvI",
+        "title": "【色狗嗅韓妞】uheeeee｜短版上衣極限捲邊！水蛇腰與超低腰牛仔褲的致命誘惑 #pandalive  #uheeeee #sooplive #BJ #soop"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1T74PzrE6F",
-        "title": "uheeeee-1"
+        "source": "youtube",
+        "vid": "dWG05iZibUk",
+        "title": "【色狗嗅韓妞】KBJ｜uheeeee 全純白平口抹胸布料極限緊繃！外套半脫香肩全露、極短裙熱舞險走光懸念解禁！ #SOOPTV #KBJ #sooplive #"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1r7WezGEjW",
-        "title": "有熙 uheeeee 251015"
+        "source": "youtube",
+        "vid": "VVuoEubkE-0",
+        "title": "KoeraBJ pandalive uheeeee  라온 드디어"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1sh1qBdEwr",
-        "title": "韩舞｜#uheeeee｜20251103"
+        "source": "youtube",
+        "vid": "sWlJIL5dD8I",
+        "title": "Black Lace & Neon Dreams | 4K Dance | uheeeee"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1HARdBcEL5",
-        "title": "#尤熙 #유희 #uheeeee 尤熙 유희 uheeeee神秘禁欲女神，紧致马甲线，黑网纱上衣搭短裤，绿胶带氛围感拉满"
+        "source": "youtube",
+        "vid": "7vIq98cSnZA",
+        "title": "熊猫tv 宥熙uheeeee 汗颜 直播切片"
       },
       {
-        "source": "bilibili",
-        "vid": "BV18GsGzFEpf",
-        "title": "韩舞｜uheeeee｜20251023"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV16J1SBQEZV",
-        "title": "uheeeee 刘熙 01"
+        "source": "youtube",
+        "vid": "oVEiaRaSF2c",
+        "title": "熊猫tv 宥熙uheeeee 墨超舞蹈 直播切片"
       }
     ],
     "dates": []
@@ -5535,39 +5905,49 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "title": "#afreecatv #巨乳 #高级福利 #舞蹈 #女主播 #智贤 #wk3220"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1YisbzmEAf",
-        "title": "wk3220"
+        "source": "youtube",
+        "vid": "k2txopX5yNQ",
+        "title": "wk3220 20251217"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1SDULzPE8o",
-        "title": "wk3220 智贤 合集整理完毕 12-14 28m"
+        "source": "youtube",
+        "vid": "AQaEHSPPVwI",
+        "title": "wk3220 afreecatv SOOP VOD 1080p 2026-09-22 (12) #afreecatv #sooplive #wk3220 #da"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cQiMB7Ejk",
-        "title": "BJ Jihyun-ing (wk3220) - Like U [4K Enhanced Performance](4K_HD)"
+        "source": "youtube",
+        "vid": "NXbE8YFDrcg",
+        "title": "BJ 지현잉 wk3220   Yasisi야시시 4K ENHANCED"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1gjaU6zEdg",
-        "title": "韩国女主播-智贤"
+        "source": "youtube",
+        "vid": "wbK0gDWgIS0",
+        "title": "wk3220 2026 04 25"
       },
       {
-        "source": "bilibili",
-        "vid": "BV16QiMBjE19",
-        "title": "BJ Jihyun-ing (wk3220) - Moto Slow Shake (DJ Xiaobao) [4K UHD Edition](4K_HD)"
+        "source": "youtube",
+        "vid": "ms4YAO3ve7s",
+        "title": "Korean Dance wk3220 Kokain2021 Archive"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1Np4y1U79r",
-        "title": "【BJ-智贤】智贤的灰色地牢"
+        "source": "youtube",
+        "vid": "563-m-ZoU0g",
+        "title": "beautiful KBJ wk3220 (지현잉) - dance highlights"
       },
       {
-        "source": "bilibili",
-        "vid": "BV1cEVp6iEL7",
-        "title": "智贤 지현잉 wk3220 20251128"
+        "source": "youtube",
+        "vid": "7TpSYkOggMU",
+        "title": "BJ지현잉 智贤 wk3220 - Raider #afreecatv korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "w7PuCtbEpCg",
+        "title": "wk3220 20230319"
+      },
+      {
+        "source": "youtube",
+        "vid": "1ifPoS6Z7KE",
+        "title": "afreecatv wk3220 2026-06-11 07-29-01 #shorts 0012"
       }
     ],
     "dates": []
@@ -5628,6 +6008,16 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "wsC41wBP7EM",
         "title": "정서이  seoi1016 Dacne   (2026729)"
+      },
+      {
+        "source": "youtube",
+        "vid": "DJ5y7N8c6AA",
+        "title": "seoi1016 Twerk"
+      },
+      {
+        "source": "youtube",
+        "vid": "h86yeX4ljYY",
+        "title": "Twitch 정서이 seoi1016 Twerking 7"
       }
     ],
     "dates": []
@@ -5639,531 +6029,6 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 0,
     "avatar": "",
     "clips": [
-      {
-        "source": "bilibili",
-        "vid": "BV1P4CCzdErx",
-        "title": "奶尤li热舞 顶不住了"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1gt516QEXL",
-        "title": "znvely00"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1dHUyYjEVt",
-        "title": "【韩国女主播】徐雅热舞279"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1w5UFzCELt",
-        "title": "韩舞bj之挑战连续60天（第六发）"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1fmUGzBELU",
-        "title": "20261219韩国女主播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1XTCEzaEH7",
-        "title": "韩国主播美女热舞老司机版（求三连）"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV15kqfBJEKR",
-        "title": "女主播撩人热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xJ1gBJESC",
-        "title": "韩国美女主播热舞舞蹈"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1yJvWB8EUd",
-        "title": "韩国主播慧明热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1FnkJBfE2c",
-        "title": "VIKI 高清竖屏版"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV18qxYz4Etf",
-        "title": "【韩国女主播】舞蹈"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1UTynzPEDG",
-        "title": "这尺度，国内绝对过不了审，韩国女神这段，太会了！！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV12kQuBKEmr",
-        "title": "韩国美女姐姐舞蹈直播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1oDCsz4E7h",
-        "title": "韩国极品美女跳舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1FL736CEW5",
-        "title": "韩国美女主播智媛跳舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xAWnzLEh7",
-        "title": "韩国女主播跳逗诱惑性感好身材"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV18jaN6UEZP",
-        "title": "moem9e9-9月23-我不多说：夯爆了！！！真可以看XDM！！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV159kEB7EJV",
-        "title": "BJ热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1zVUzz2EDb",
-        "title": "谁能顶得住这位韩国女主播的律动"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1sPnuzPE49",
-        "title": "尹知允 每日一跳"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1daTQ6oEBv",
-        "title": "韩国KBJ女主播热舞 美女跳舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1TLQ4BUE1X",
-        "title": "韩国女主播性感热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1faCjzqEoM",
-        "title": "韩国BJ o111na 20261209表情舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1wJCqzTEC9",
-        "title": "抖胸舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ZJUazbEQS",
-        "title": "问：“史上最诱惑的加特林舞”吗？"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV15eY26GEBy",
-        "title": "热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tzJ56rEmb",
-        "title": "韩舞 19"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1rR8Z61E2w",
-        "title": "韩国BJ系列"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1mgAMzbEzJ",
-        "title": "激情热舞 撩开裙子"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV15N4y1r7Ma",
-        "title": "性感诱惑巨乳舞蹈"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV14S411P7Dv",
-        "title": "2024.06.12拉邦 yin2618"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV11WCXzUEes",
-        "title": "韩国主播允雪"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1hZkDz9EDD",
-        "title": "韩国女主播热舞分享 89"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1DeU8z3Eik",
-        "title": "韩国主播朴雅珍"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1nXxK6HEC9",
-        "title": "游山恋战袍漏内骚舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1kH4y1c7pN",
-        "title": "【韩国女主播】刘智雅热舞2"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1i71nznEdG",
-        "title": "BJ韩雪240104-6"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1hw411H7RF",
-        "title": "巨乳韩国女主播热辣舞蹈展示美臀"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1izyfzdEB9",
-        "title": "比基尼隐藏款"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1joCKz6EvT",
-        "title": "韩国性感BJ摩托摇-舞蹈分享"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1XM1czRE1E",
-        "title": "大摆锤 54"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1aQGw6bED1",
-        "title": "美女主播直播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1HYem6REcs",
-        "title": "韩舞 BJ"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1mkCgziEbg",
-        "title": "熊猫台尤拉，十一月顶流穿搭热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV159UWBLE2m",
-        "title": "主播跳舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1BJU8zQEPn",
-        "title": "[Minana呀][2026-12-17]"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1JqhK6cEes",
-        "title": "抹油热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1NPfEBzEJR",
-        "title": "bj慧明혜밍soop韩国女主播舞蹈"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1LuCVzdEDF",
-        "title": "性感热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1jX8B6jEyW",
-        "title": "火辣御姐 韩国女主播KBJ 超短裤抹胸性感热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Q5Vg6SE3n",
-        "title": "当时擦边擦的太猛了"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1qS1NzVE4A",
-        "title": "日系体操服"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1tZr6BcEz8",
-        "title": "SOOP美女舞蹈&Q弹"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1qpCyz7EzP",
-        "title": "米娜Minana 上和下"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1h5Gm6HERf",
-        "title": "韩国女主播Woohankyu-蝙蝠制服跳舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1bXBMBYE3u",
-        "title": "主播舞蹈合集"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Gg4Bz5EhB",
-        "title": "韩国妹妹热辣身材热舞~劲~结尾有彩蛋哦"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1UXdMB5ELm",
-        "title": "韩国美女热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1LoE16qENX",
-        "title": "韩国主播热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1PsyLz7Ev5",
-        "title": "这谁顶得住"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1AtqBBuEFz",
-        "title": "[한갱].[20251208190144].mp4_20251220_112712"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1HmHPzpEZv",
-        "title": "水手服太短了 - FCam"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1rm42137Jm",
-        "title": "【韩国女主播】软化热舞6"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1i4Kr6tEBH",
-        "title": "娱加-兔妹妹"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1qm4y197bs",
-        "title": "“骚起来，我不允许有人没看过这样的舞”"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV17vywzAEWF",
-        "title": "韩国女主播跳舞，不定期更新"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1hWDMBiEdU",
-        "title": "韩国bj舞蹈"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1MfQ6BdEaf",
-        "title": "韩国美女跳舞3"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1sST46uEEM",
-        "title": "韩国bj（4）"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1zyCfzbEdj",
-        "title": "【御姐】给你比心心~♥ Change"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1JX4y1h7Vy",
-        "title": "韩国AFreecaTV-韩志娜性感热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1naraYiE8Q",
-        "title": "早期的韩国主播热舞是真顶(阿莹）4"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1A14y1X7bV",
-        "title": "韩国AfreecaTV-伊莎贝拉_2023-01-04_11-12_25.2min_1"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1c88R6NEt5",
-        "title": "一起来观赏韩国热舞吧！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1dQsN6uE3W",
-        "title": "BJ韩舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1uEyMBEE9Z",
-        "title": "兔子 举起手来"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1o64V6iETb",
-        "title": "11.5凌晨 过于劲爆了，大尺度，兄弟们"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1q2UHzcECq",
-        "title": "韩国大姐姐 纯天然 舞蹈还优美 12月节日直播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1u7kqzyE53",
-        "title": "抖奶舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV14JEj6uEdJ",
-        "title": "soop分享"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1yTCgz8EGz",
-        "title": "熊猫台尤拉，顶流慢摇"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1f5rrBEEtE",
-        "title": "SOOP美女舞蹈"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV13LUyzDEi7",
-        "title": "soop 韩国女主播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1Az1EBBEH2",
-        "title": "韩国女主播舞蹈 性感 【模特身材】 【微胖+妩媚】"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1GK41197jB",
-        "title": "韩国女主播竟疯狂抖胸！！！"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1dZ421N7vf",
-        "title": "韩国H主播 雅亚mmya8787 imissy0u-20221215"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1ouCszsEFv",
-        "title": "奶尤li坐播 顶不住了"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1uaNdzqE5y",
-        "title": "女主播大尺度椅子舞 直接被抬走"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1cGkizFEYy",
-        "title": "魅惑四件套纯享版"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV199yyBFE9u",
-        "title": "轻松一舞，释放压力"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1nyDKB5EoW",
-        "title": "BJ热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV13neh6fECr",
-        "title": "性感热舞1"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1cehK6AEyR",
-        "title": "脱衣舞2"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1HzopB5EEP",
-        "title": "Minana舞蹈 大摆锤"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV16Q2QBaEHg",
-        "title": "【nnabi】高质量 韩国 女主播 bj 热舞"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1uyH9zBEMX",
-        "title": "BJ河正宇240102-3"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1eyT265ERn",
-        "title": "韩国女主播"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1j4yRBbE13",
-        "title": "太重了我顶不住了 (9)"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1yi4y1s7K5",
-        "title": "韩国性感美女小姐姐现场实拍-3"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1y3m8BVEto",
-        "title": "金娜美（渔网短裙）"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1bof6BkEHi",
-        "title": "韩国女主播宋琪"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1xaxfzdEJx",
-        "title": "摩托摇 1"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1K4zCBwERj",
-        "title": "BJ韩舞 摩托摇"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV1NPCgzYE9v",
-        "title": "熊猫台尤拉，顶级穿搭开大"
-      },
-      {
-        "source": "bilibili",
-        "vid": "BV18p42197Ju",
-        "title": "【韩国AF主播】极品颜值泰熙热舞212"
-      },
       {
         "source": "youtube",
         "vid": "Haakodo8YXY",
@@ -6618,8 +6483,1197 @@ export const BJ_STREAMERS: BjStreamer[] = [
         "source": "youtube",
         "vid": "XsKNgQqf8LY",
         "title": "韩国女主播性感热舞高清版"
+      },
+      {
+        "source": "youtube",
+        "vid": "xzL5muaUZIs",
+        "title": "【暴躁的金莲】一分一秒皆风情 0:25微摆 2:08进入状态了 | 斗鱼女主播热舞 | 织梦金莲/痣铃"
+      },
+      {
+        "source": "youtube",
+        "vid": "W5jon5xGd2g",
+        "title": "staru2u KBJDANCE 韩国女主播 尹素婉 直播热舞 SOOPTV AFREECA"
+      },
+      {
+        "source": "youtube",
+        "vid": "4By1gVQUkAY",
+        "title": "wjl9908 KBJDANCE 韩国女主播  直播热舞 SOOPTV AFREECATV"
+      },
+      {
+        "source": "youtube",
+        "vid": "ONgta1mFH28",
+        "title": "韩国美女主播热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "FE6ycDIheGU",
+        "title": "〖肾核菌〗BJ肉感韩国女主播热舞视频李秀彬"
+      },
+      {
+        "source": "youtube",
+        "vid": "yNJ3WUfXg7c",
+        "title": "韩国女主播热舞分享——这算跳舞吗，摆明了就是展示身材勾引老色批而已"
+      },
+      {
+        "source": "youtube",
+        "vid": "qN41Vzd151A",
+        "title": "4K Best Korean BJ Dance / Hot Dance / 韩国女主播热舞 / 主播跳舞 /Sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "qldEXj_pR18",
+        "title": "韩国女主播朴丽婷19禁热舞2"
+      },
+      {
+        "source": "youtube",
+        "vid": "fbDvBzQYv2E",
+        "title": "#고라니율 #韩国女主播 #热舞 #录屏"
+      },
+      {
+        "source": "youtube",
+        "vid": "wh-xTwtUhkI",
+        "title": "韩国女主播~徐雅~seoa~热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "YhhI7mMfCnw",
+        "title": "〖肾核菌〗BJ肉感韩国女主播热舞视频李秀彬"
+      },
+      {
+        "source": "youtube",
+        "vid": "fUPtZMWO2RY",
+        "title": "[福利]韩国美女主播热舞 真養眼！"
+      },
+      {
+        "source": "youtube",
+        "vid": "7alFxVhkE8o",
+        "title": "美女写真,美女视频,【韩国女主播】 尹素婉热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "u1vApfdzoek",
+        "title": "韩国bj女主播馨椿热舞录像258部317G欢迎咨询薇信ZTTD668"
+      },
+      {
+        "source": "youtube",
+        "vid": "lZhYSPz1nms",
+        "title": "韩国美女主播热舞 dj舞曲 超劲爆 搞笑视频 性感美女 搞笑视频 恶搞"
+      },
+      {
+        "source": "youtube",
+        "vid": "_QnMce5dvU8",
+        "title": "韩国女主播热舞分享——笑起来好甜，就是屁股有点小啊"
+      },
+      {
+        "source": "youtube",
+        "vid": "oppA8MnUp0U",
+        "title": "韩国女主播性感热舞"
+      },
+      {
+        "source": "youtube",
+        "vid": "baA1kZ9Y6n8",
+        "title": "【韩国美女主播】性感激情热舞_标清.flv"
+      },
+      {
+        "source": "youtube",
+        "vid": "d4gkbuAcuLU",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "1ANhB6uHp2U",
+        "title": "Korean BJ Dance Cover HD Full Cam 260326"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lq4UdGaJfVQ",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "cVEz25pOu2k",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "4IOYDx5bvBM",
+        "title": "Korean BJ dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "4mHw-Q98vaU",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "oSaxHqKJOmc",
+        "title": "Korean BJ Dance Cover 🔥  Full Cam 260412"
+      },
+      {
+        "source": "youtube",
+        "vid": "oxROGSWrNHs",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "szFSl2MDps8",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "AA8usNST7LE",
+        "title": "Kbj Korean bj zoozoo1119 dance #kpop #asia #asian #korean #japan #dance #shortvi"
+      },
+      {
+        "source": "youtube",
+        "vid": "VodzqUnEwdk",
+        "title": "Korean BJ Dance 💃 Best Of The Best"
+      },
+      {
+        "source": "youtube",
+        "vid": "_cyhCLqIRu8",
+        "title": "Korean BJ Dance Stage 🔥 Cam 260613"
+      },
+      {
+        "source": "youtube",
+        "vid": "9Qt9EdK5Mak",
+        "title": "Korean BJ Dance Cover 🔥  Fancam 260404"
+      },
+      {
+        "source": "youtube",
+        "vid": "eetynoppN8c",
+        "title": "설링♥   섹시댄스Sexy Dance   18+ Korean BJ Dance #008"
+      },
+      {
+        "source": "youtube",
+        "vid": "7AELbSXRWgE",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "v-Xgop5Sh64",
+        "title": "Korean BJ Dance Energy 🔥  Stage Fancam 260325"
+      },
+      {
+        "source": "youtube",
+        "vid": "EuS901vwo-A",
+        "title": "Korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "yA1PyUHXljk",
+        "title": "White Shirt to Black Mini Dress | Korean BJ Dance Fancam"
+      },
+      {
+        "source": "youtube",
+        "vid": "18igLwbeDx4",
+        "title": "berry0314 - Kokain 2021 - initio, JERIDE"
+      },
+      {
+        "source": "youtube",
+        "vid": "BwhexF6SqmY",
+        "title": "Two months before turning thirty, the daily life of a woman reading alone at a c"
+      },
+      {
+        "source": "youtube",
+        "vid": "kyxIkIMyyR0",
+        "title": "BJ - DanceFusion淼淼 || Losing It"
+      },
+      {
+        "source": "youtube",
+        "vid": "AjuBoPCIfMw",
+        "title": "BJ Haru (하루S2) - 2023 09 06 Ahegao - Sexy Korean Girl Dancing AfreecaTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "iYzVsWbf17Y",
+        "title": "60 BJ Haru 하루S2   AHEGAO 아헤가오 korean bj dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "9y3kYAVwOT4",
+        "title": "BJ - DanceFusion淼淼 || Booty Bounce"
+      },
+      {
+        "source": "youtube",
+        "vid": "pv1qpSaqqUs",
+        "title": "2 Phút Hơn (Zerotwo) 24 minutes ⏰ Dance Cover - Korean BJ햄찡 Afreecatv ✨"
+      },
+      {
+        "source": "youtube",
+        "vid": "VHDQ3LmEa40",
+        "title": "Korean BJ AfreecaTV dance G cup"
+      },
+      {
+        "source": "youtube",
+        "vid": "iCgzB2kwgM0",
+        "title": "Watch AfreecaTV Korean BJ Hot Dance !! With Sumin 4K KBJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "pWPNbbGQ3lc",
+        "title": "afreecatv bj sexy dance ---- 2"
+      },
+      {
+        "source": "youtube",
+        "vid": "X1vSy7zPyvA",
+        "title": "사랑을 알려주마"
+      },
+      {
+        "source": "youtube",
+        "vid": "AxjEcg78OqQ",
+        "title": "BJ - DanceFusion淼淼 || 奶昔"
+      },
+      {
+        "source": "youtube",
+        "vid": "ji_s0gCxEPc",
+        "title": "온온 / wotndi12 ~ Sooplive ~ korean bj sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "1N-xtdxjggg",
+        "title": "Afreeca TV  BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "vG5aQJyuH2A",
+        "title": "Afreecatv Korean BJ dance G cup"
+      },
+      {
+        "source": "youtube",
+        "vid": "wkz56gyOspM",
+        "title": "KBJ 개빡친유하 [naxttyy1358 ] • [AfreecaTV | SOOP] • korean bj sexy dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "xf_W40UlJo4",
+        "title": "Afreeca  Korean BJ Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "z4GxjYLQKUw",
+        "title": "韩国女主播 抖奶露底骚舞 | AfreecaTV 19+ Korean BJ Hot  Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "QAS_jCyfXMw",
+        "title": "韩国女主播 蕾丝内衣疯狂抖奶 | AfreecaTV Korean BJ 19+ Hot Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "_H9RfntHMsQ",
+        "title": "하루S2 - 섹시댄스 (Sexy dance) - Afreecatv | Hot Korean Girl BJ Sexy Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "ujkAQ63WFdY",
+        "title": "Korean BJ Sexy Dance 아콩AfreecaTV"
+      },
+      {
+        "source": "youtube",
+        "vid": "sNR3c_sSp2M",
+        "title": "Korean Bj Dance ll afreecaTv sexy dence(4)"
+      },
+      {
+        "source": "youtube",
+        "vid": "ihC4t-j8Aoo",
+        "title": "❣️Afreecatv Korean BJ아름e♡  SEXY DANCE"
+      },
+      {
+        "source": "youtube",
+        "vid": "05bxtoo4tcc",
+        "title": "❣️Afreecatv Korean BJ 레빈♥  Zero Two Dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "MzKOAiq_JnA",
+        "title": "BJ김빵귤 VOD Bed Twerk Dance Cut"
+      },
+      {
+        "source": "youtube",
+        "vid": "Y0TJNk4-_Os",
+        "title": "afreecaTV - BJ나나（NaNa）学生服性感热舞（MOMMAE）  200922                                Sex"
+      },
+      {
+        "source": "youtube",
+        "vid": "xo9KlVVNl48",
+        "title": "混剪 | BJ 花井 화정 030b1004 Hwajeong Hwajung afreecatv sexy dance |   Mike Candys Go "
+      },
+      {
+        "source": "youtube",
+        "vid": "Js_s06acb_g",
+        "title": "Korean BJ ♥바니♥ (nayanaa) 🐰 || Boss B*tch — Level Up 🍑 Dance Cover"
+      },
+      {
+        "source": "youtube",
+        "vid": "xA2GshAegaY",
+        "title": "Korean BJ AfreecaTV dance G cup"
+      },
+      {
+        "source": "youtube",
+        "vid": "DOXd2iTtEAU",
+        "title": "Beauty Korean Bj Dance #afreecatv #beautygirl #dance #prettygirl #zerotwo #kbj #"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z8GxZHYHNWM",
+        "title": "new Korean style dance BJ dance || afreecaTv(3)"
+      },
+      {
+        "source": "youtube",
+        "vid": "C9KY6AQP7RM",
+        "title": "Korean BJ AfreecaTV dance G cup"
+      },
+      {
+        "source": "youtube",
+        "vid": "rZ99SeZHq4c",
+        "title": "【K-POP】PandaClass｜BJ#soll0002｜韓国ダンス PANDA LIVE"
+      },
+      {
+        "source": "youtube",
+        "vid": "0oDym4squLY",
+        "title": "Korean bj muse62 dance kbj #kpop #asia  #korean #japan #dance #shortvideo #reels"
+      },
+      {
+        "source": "youtube",
+        "vid": "RzK6zOw5auQ",
+        "title": "BJ DANCE | 6 |  PANDACLASS"
+      },
+      {
+        "source": "youtube",
+        "vid": "8JnS0IOrqPk",
+        "title": "Korean BJ pandaclass 2025 #pandalive #korean #dance #pandaclass #jcrew"
+      },
+      {
+        "source": "youtube",
+        "vid": "YIW7w2LCJFQ",
+        "title": "korean bj dance kbj jinri cp #kpop #korean #japan #dance #asia #koreagirl #asian"
+      },
+      {
+        "source": "youtube",
+        "vid": "bNynaTcKwdE",
+        "title": "BJ DANCE | 15 |  PANDACLASS"
+      },
+      {
+        "source": "youtube",
+        "vid": "v8hFUFwNY9U",
+        "title": "【KBJ】Korean Bj Dance, Asian Tv Show,  【KoreanBJ】 Dance Panda Class #kpop"
+      },
+      {
+        "source": "youtube",
+        "vid": "AuqnrbgHhd0",
+        "title": "【KBJ】Korean Bj Dana Dance 【KoreanBJ】 KBJ Dance #kpop #korean #asian #dance"
+      },
+      {
+        "source": "youtube",
+        "vid": "5jSSY-KTXY0",
+        "title": "韓国BJ Dance/ korean bj dance | kbj | korean cover dance | korean girls | cover da"
+      },
+      {
+        "source": "youtube",
+        "vid": "nCb0EzYNIi8",
+        "title": "Korean BJ Dance Cover 🔥 Fancam 260710"
+      },
+      {
+        "source": "youtube",
+        "vid": "wtdPfjYfNFg",
+        "title": "Korean bj dance kbj jinri cp #kpop #korean #asia #dance #japan #asiantv #koreagi"
       }
     ],
     "dates": []
+  },
+  {
+    "id": "asmr",
+    "name": "ASMR",
+    "platform": "合集",
+    "archives": 0,
+    "clips": [
+      {
+        "source": "youtube",
+        "vid": "Ejz54GzI06g",
+        "title": "AMSR You Want To Hear।Peaceful ASMR Sounds।Part 8"
+      },
+      {
+        "source": "youtube",
+        "vid": "2zg2ZJpLBCU",
+        "title": "ASMR what that mouth do??? (Mouth Sounds, Tongue Swirling, Mic Licking)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z6wwXPEXOqs",
+        "title": "The NeW ASmr"
+      },
+      {
+        "source": "youtube",
+        "vid": "3lRblwGv3UE",
+        "title": "ASMR Mouth Sounds 🎧 | Everything You Want To Hear…"
+      },
+      {
+        "source": "youtube",
+        "vid": "DIAfjcMD7cg",
+        "title": "ASMR | Tongue Sounds (Swirling, Clicking, Fluttering) - 12 Days of Mouth Sounds"
+      },
+      {
+        "source": "youtube",
+        "vid": "n9wGlWbHT08",
+        "title": "ASMR | Tingly Cupped Mouth Sounds & Ear Nom Noms"
+      },
+      {
+        "source": "youtube",
+        "vid": "JHGKwqoO2ss",
+        "title": "ASMR: The Girl In Your Dorm Flirts With You Constantly 🤍"
+      },
+      {
+        "source": "youtube",
+        "vid": "eW-q2_DmZ5Y",
+        "title": "ASMR | Experimenting on You | Attack on Titan [Hange Zoë]"
+      },
+      {
+        "source": "youtube",
+        "vid": "LQEKz1oUYLE",
+        "title": "ASMR | Private Blackjack and Scotch"
+      },
+      {
+        "source": "youtube",
+        "vid": "Zf-2QVsiWtE",
+        "title": "[ASMR] Sleep-Inducing Ear Massage | Perfect for Sleep Deprivation🌙 (No Talking)"
+      },
+      {
+        "source": "youtube",
+        "vid": "HvZjTvSpN3w",
+        "title": "ASMR Mouth Sounds For Relaxation"
+      },
+      {
+        "source": "youtube",
+        "vid": "U5-r6SCoV10",
+        "title": "ASMR Shy nurse will check your leg"
+      },
+      {
+        "source": "youtube",
+        "vid": "odtXAMiwub4",
+        "title": "Let Go and be Owned || ASMR Hypnosis 🏝️🪷"
+      },
+      {
+        "source": "youtube",
+        "vid": "lThqFkwtwH8",
+        "title": "tagalog girl sensual bj asmr | part 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "zR_63vB0FbI",
+        "title": "ASMR Mouth Sounds That Will Melt Your Brain"
+      },
+      {
+        "source": "youtube",
+        "vid": "PjEVZGF2huY",
+        "title": "ASMR | British Mommy Catches You Still Awake and Puts You to Bed"
+      },
+      {
+        "source": "youtube",
+        "vid": "oMtZY1Frgb8",
+        "title": "ASMR Sit and Decompress with ME (shhh lock in it’s time to relax)"
+      },
+      {
+        "source": "youtube",
+        "vid": "SYVLydek5Po",
+        "title": "Get Ready with Me (ASMR soft spoken)"
+      },
+      {
+        "source": "youtube",
+        "vid": "GFTtRAXvy9I",
+        "title": "Equilibrium Ginny ASMR - friends with benefits POV - RMT"
+      },
+      {
+        "source": "youtube",
+        "vid": "cWBq_9SL4p0",
+        "title": "ASMR FAST & AGGRESSIVE MASSAGE"
+      },
+      {
+        "source": "youtube",
+        "vid": "Zd3ssBkuiEI",
+        "title": "ASMR Mhm's and Daduh's"
+      },
+      {
+        "source": "youtube",
+        "vid": "YrrsscAlb6k",
+        "title": "Relaxing Dental Hygienist ASMR Roleplay🦷Calming Teeth Cleaning & Whispered Instr"
+      },
+      {
+        "source": "youtube",
+        "vid": "SwMDQKwxcxs",
+        "title": "ASMR 40min. Blowing Job (Breathing, Shhh sounds, Hocus Pocus)"
+      },
+      {
+        "source": "youtube",
+        "vid": "1OkyQYJFEiY",
+        "title": "ASMR Teacher (Xev Bellringer)"
+      },
+      {
+        "source": "youtube",
+        "vid": "auULh49RKMo",
+        "title": "suspicious girl sniffs you... ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "l36f24zb7uQ",
+        "title": "new wife gives you most memorable BJ of your life..    { F4M Girlfriend Asmr Aud"
+      },
+      {
+        "source": "youtube",
+        "vid": "G6dzBbdED-o",
+        "title": "Bj’s Lucky Magic Scoop HarryPotter Box💝#asmr #smallbusiness #present #mysterybox"
+      },
+      {
+        "source": "youtube",
+        "vid": "iGGumcRz4GI",
+        "title": "ASMR(Sub) ♠Relaxing Hotel Casino Blackjack Roleplay with Soft Spoken"
+      },
+      {
+        "source": "youtube",
+        "vid": "v5aOwheEajE",
+        "title": "ASMR I'm OBSESSED With You (Obsession Roleplay)"
+      },
+      {
+        "source": "youtube",
+        "vid": "ssaoyaXGsVQ",
+        "title": "Girl Next Door has a Nasty Offer | ASMR RP Halloween tingles"
+      },
+      {
+        "source": "youtube",
+        "vid": "PyDgY-faKcw",
+        "title": "ASMR Mysterious ITCH ❓CLOSE Medical Exam 👩‍⚕️ Doctor Scalp Examination & Hair So"
+      },
+      {
+        "source": "youtube",
+        "vid": "vkQrBgxbCoI",
+        "title": "ASMR Mhm's"
+      },
+      {
+        "source": "youtube",
+        "vid": "4ZSxQ58jjxE",
+        "title": "ASMR Elf Hypnotizes You to Sleep | Visual Triggers & Personal Attention 💫"
+      },
+      {
+        "source": "youtube",
+        "vid": "8tHp8NC9rXM",
+        "title": "real m*mmy asmr 🐾"
+      },
+      {
+        "source": "youtube",
+        "vid": "iWFotJ1rKBg",
+        "title": "ASMR These Upclose Wet & Dry Mouth Sounds Will Send You Into Deep Sleep 💤"
+      },
+      {
+        "source": "youtube",
+        "vid": "GSw43mnYy-M",
+        "title": "[ASMR] High Stakes Blackjack"
+      },
+      {
+        "source": "youtube",
+        "vid": "NyMc_Uke-MU",
+        "title": "ASMR For Immediate Dopamine Release | Fast and Aggressive"
+      },
+      {
+        "source": "youtube",
+        "vid": "WKpe92aMcPE",
+        "title": "ASMR 'p p p' and 't t t' mouth sounds with lower mic tapping"
+      },
+      {
+        "source": "youtube",
+        "vid": "Q9rmYwzpoq4",
+        "title": "ASMR | Fast and Aggressive Mouth Sounds"
+      },
+      {
+        "source": "youtube",
+        "vid": "BIqmxXxonv4",
+        "title": "ASMR I’m BEGGING you to go to sleep"
+      },
+      {
+        "source": "youtube",
+        "vid": "_J52XWq2_KM",
+        "title": "Frankly Intense Mouth Sounds (Fast ASMR)"
+      },
+      {
+        "source": "youtube",
+        "vid": "za5ERr1d8QA",
+        "title": "Bj’s Lucky Magic Scoop HarryPotter Box💝#asmr #smallbusiness #present #mysterybox"
+      },
+      {
+        "source": "youtube",
+        "vid": "jWaaD4M4sMw",
+        "title": "Kissing Your Screen [ASMR] ~ Glass Kisses Effect 💕"
+      },
+      {
+        "source": "youtube",
+        "vid": "bJ-PGV5kDZk",
+        "title": "ASMR EATING II MUKBANG EATING DIFFERENT TYPES OF FOOD😋🤤🍖🍗🥓🍔🍟🍕🌭🌮🌯🥙🥚🍳🥘🍲🥗🍱🍜🍝🍤🥩🥪🥠🥟🥤"
+      },
+      {
+        "source": "youtube",
+        "vid": "0-Xw84l3w0k",
+        "title": "ASMR: The Girl in Your Dorm Flirts with You 🤍"
+      },
+      {
+        "source": "youtube",
+        "vid": "GKY54IZOWs0",
+        "title": "ASMR A-List Airline Experience | First Class Flight Roleplay"
+      },
+      {
+        "source": "youtube",
+        "vid": "h7JzFe37yS4",
+        "title": "ASMR JOI Roleplay 56"
+      },
+      {
+        "source": "youtube",
+        "vid": "Cce_FZzK6vc",
+        "title": "Restoring a Heavily Rusted Vintage Sawback Blade to Brand New! | Full ASMR Resto"
+      },
+      {
+        "source": "youtube",
+        "vid": "3NjLDsnimO4",
+        "title": "AfreecaTV - What is ASMR?"
+      },
+      {
+        "source": "youtube",
+        "vid": "iRZHPvBVCAQ",
+        "title": "ASMR 한국어 '다양한 소리 in afreecaTV' By Suzevi/ ear cleaning/ shave/ massage"
+      },
+      {
+        "source": "youtube",
+        "vid": "GnQcqmCXzco",
+        "title": "마지아셰프의 라면 ASMR [아프리카TV 핫동]"
+      },
+      {
+        "source": "youtube",
+        "vid": "TBkR1M7EPtw",
+        "title": "ASMR l The Mysterious Barber Shop💈"
+      },
+      {
+        "source": "youtube",
+        "vid": "aU4oJ7Z_ohI",
+        "title": "ASMR fast,unusual mouth sounds #3"
+      },
+      {
+        "source": "youtube",
+        "vid": "9Zuh2ZG6y5c",
+        "title": "Flo's Meringue Cookie Original Flavor ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "JJ4XGFrdnFo",
+        "title": "FAMOUS KOREAN Mukbangers ASMR Compilation 🤤 | MOST Satisfying BIG BITES Ever!"
+      },
+      {
+        "source": "youtube",
+        "vid": "fDq__VLOgDo",
+        "title": "Highlight] Purifying your ears! But there’s a bizarre sound during the ASMR... \""
+      },
+      {
+        "source": "youtube",
+        "vid": "QklZRXs1FlI",
+        "title": "THE Best Black Bean Noodle 🤤⚫Mukbang Asmr Compilation"
+      },
+      {
+        "source": "youtube",
+        "vid": "IHEd1hH2uCw",
+        "title": "[Korean ASMR] Kanghae - A Younger Man's Confession"
+      },
+      {
+        "source": "youtube",
+        "vid": "_jVxvHgMT88",
+        "title": "ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "7oA6AMHoSTA",
+        "title": "I recommend you skip this ASMR video"
+      },
+      {
+        "source": "youtube",
+        "vid": "WLc6QxzY5t8",
+        "title": "[ASMR] I'll put you to sleep in 5 minutes."
+      },
+      {
+        "source": "youtube",
+        "vid": "YyinZ3xXhbM",
+        "title": "[브베] ASMR - 2016년을 보내는 아쉬운 마음 (2017.09.02)"
+      },
+      {
+        "source": "youtube",
+        "vid": "lOD6P0jYW0I",
+        "title": "Hot Spicy Noodles Ramyeon Mukbang |ASMR 2x Speed Eating Show"
+      },
+      {
+        "source": "youtube",
+        "vid": "wNd3O_olCIk",
+        "title": "[BJ여포] 다른 컨텐츠 좀 하라고? 공포? asmr? 근데 카톡으로 사진부터 보내라~~"
+      },
+      {
+        "source": "youtube",
+        "vid": "kRBnAVhUe8g",
+        "title": "【Roleplay】 Male ASMR 【 What if your cat could talk? 】 ◀ Earphones required role "
+      },
+      {
+        "source": "youtube",
+        "vid": "0i2_q-I4i1k",
+        "title": "[ASMR] Haircut Scissors - Daedue"
+      },
+      {
+        "source": "youtube",
+        "vid": "HeNLEn4tagA",
+        "title": "ASMR | Seaweed Soup Eating Sounds and Whisper Reading"
+      },
+      {
+        "source": "youtube",
+        "vid": "4nNVOot4w7w",
+        "title": "ONE MINUTE ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "KE9rYTwD3-U",
+        "title": "GoDooRim] ASMR for your stories..."
+      },
+      {
+        "source": "youtube",
+        "vid": "2qZstVLVpm8",
+        "title": "VR Skin Care Shop Roleplay ASMR[VR 180]"
+      },
+      {
+        "source": "youtube",
+        "vid": "GGBkAn59npY",
+        "title": "ASMR Male - The Yandere Who Visits on a Rainy Day (Roleplay) #ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "_90fzu6Ltc8",
+        "title": "[ASMR] Animation that I watch these days (Whispering, Talking) Korean ASMR | Dar"
+      },
+      {
+        "source": "youtube",
+        "vid": "fFVQJx5q74I",
+        "title": "ASMR Spicy Ramen Loaded with Pork 🍜 Mom's Homemade Kimchi Mukbang"
+      },
+      {
+        "source": "youtube",
+        "vid": "BjtPP8SeMVA",
+        "title": "ASMR Male - To My Ex-Girlfriend.. Saying Goodbye.. Roleplay (asmr)"
+      },
+      {
+        "source": "youtube",
+        "vid": "kxtE0Zjgpow",
+        "title": "#5 ASMR CHINESE MUKBANG | CHINESE FOOD MUKBANG | CHINESE EATING SHOW | SIMEONA M"
+      },
+      {
+        "source": "youtube",
+        "vid": "Kp70u4RZr0w",
+        "title": "[ASMR]🔥🌙 1 Hour of Peaceful Campfire in the Forest ASMR - Perfect for Deep Sleep"
+      },
+      {
+        "source": "youtube",
+        "vid": "HHoGwMiFR90",
+        "title": "[ASMR] Korean Snacks Touching/Tapping/Scratching/Rubbing- Daedue"
+      },
+      {
+        "source": "youtube",
+        "vid": "12nl0MbVaI8",
+        "title": "Roblox Islands ASMR Part 1"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lx2wpX5P0dI",
+        "title": "[Wangju] Geonu Bedtime Lullaby ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "png4KaHqRz8",
+        "title": "[Go Doo-rim] Story ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "_Q2t4lgjKlA",
+        "title": "Danchu's ASMR Preview"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lu9fMeJepQM",
+        "title": "ASMR Male - Boyfriend obsessed over by a yandere (Women's perspective roleplay) "
+      },
+      {
+        "source": "youtube",
+        "vid": "s7w1fpe1qSw",
+        "title": "잠이 오는 다정한 안경점 ASMR👓"
+      },
+      {
+        "source": "youtube",
+        "vid": "XmxkDnZif_0",
+        "title": "4월부턴 댄스 옥정.. #asmr"
+      },
+      {
+        "source": "youtube",
+        "vid": "8QBQlptnDn4",
+        "title": "🍕 PIZZA ASMR MUKBANG"
+      },
+      {
+        "source": "youtube",
+        "vid": "sBQjgFSenms",
+        "title": "[Flowervin Live] First try at 'ASMR' woman that reads..."
+      },
+      {
+        "source": "youtube",
+        "vid": "yi9ieGuYsas",
+        "title": "Odogaron hunting. Training with Sword & Shield ASMR (No talking)"
+      },
+      {
+        "source": "youtube",
+        "vid": "xrcbrBqqLDU",
+        "title": "The Man Who Reads Stories◆Viewer Stories, Listening Letters - Episode 1 (ASMR)"
+      },
+      {
+        "source": "youtube",
+        "vid": "98VGgp-LGZA",
+        "title": "ASMR Man - Having Breakfast with Boyfriend"
+      },
+      {
+        "source": "youtube",
+        "vid": "fyrTex2yKgo",
+        "title": "[ASMR] Pickled Radish Mukbang Eating Sounds - Daedue"
+      },
+      {
+        "source": "youtube",
+        "vid": "7Xj4XskCwYQ",
+        "title": "KYOHO GRAPE JELLY MUKBANG ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "1wWnvbC_zm8",
+        "title": "ASMR LG V50 ThinQ Tapping - Daedue"
+      },
+      {
+        "source": "youtube",
+        "vid": "BQsIM5OMrZQ",
+        "title": "박민정♥ ASMR. TRYING ASMR FOR THE FIRST TIME. Slap Myself, Mouth Sound, crumple, ta"
+      },
+      {
+        "source": "youtube",
+        "vid": "fCsAqDrgJLE",
+        "title": "your favorite asmr is here baby ♡♡| so amazing | your panda tv"
+      },
+      {
+        "source": "youtube",
+        "vid": "LYmAQNhfrDI",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "qA4wj2nYIEE",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "RI7mBj8rr_8",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "enQaWx4qAYM",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "g8ZPT7My0io",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "VvOPRoXaKSg",
+        "title": "New Lot's of candies। ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "Cb0f4wxY19A",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "TPZR7la16VA",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "TcuPXeDxvCs",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "MMySlIMUVEA",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "nXV_yeRl_Zw",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "CZoLqXiWKJ4",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "FYU54IBX7i4",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "bRmR1lV7t5M",
+        "title": "Very yummy candy with Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "1rUSXHho-tY",
+        "title": "Very Yummy Candy With Fant Flayer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ad6yaKndMYo",
+        "title": "ASMR - Relaxing Foam Massage 😚"
+      },
+      {
+        "source": "youtube",
+        "vid": "dd510QNnx5Y",
+        "title": "Very Yummy Candy with Fant Flyer, ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "pXCdk0Opn0g",
+        "title": "PINK ASMR forcing herself to eat raw salmon sashimi"
+      },
+      {
+        "source": "youtube",
+        "vid": "QfdiRn3ZYOY",
+        "title": "Very Yummy Candy with Fant Flyer, ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "7fU99YUyEII",
+        "title": "Very yummy candy with fant flyer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "GcyCjZ-YR2A",
+        "title": "Very Yummy Candy with Fant Flyer, ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "S-MT8cXHz30",
+        "title": "New lots of candy and sweet । ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "BwlzFoNw080",
+        "title": "Very Yummy Candy with Fant Flyer, ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "jFXWyfxvFV8",
+        "title": "New lots of candy ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "x3LfwulZK8o",
+        "title": "New lots of candy ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "S9FA_V4fcS8",
+        "title": "Very yummy candy with fant flyer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "TJQmbn8nrDU",
+        "title": "Very yummy candy with fant flyer ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "rwMgdlby0Es",
+        "title": "New lots of Candie's ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "waKmgH-lDYY",
+        "title": "Very Satisfying Videos. Relaxing soap crushing. Chill ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "xKSlk1ODx1A",
+        "title": "New Lot's of candies। ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "VNvufOTxCM0",
+        "title": "Satisfying Video | How to Cutting Rainbow Lollipop Candy and Sweets ASMR with Su"
+      },
+      {
+        "source": "youtube",
+        "vid": "KGJRfPvF1TA",
+        "title": "New lots of candy ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "mrwKBeDSB3o",
+        "title": "New lots of candy ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "O8cnelUfYLA",
+        "title": "New lots of candy ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "vQ5NXvlDu0E",
+        "title": "Satisfying Video | Unpacking Yummy Rainbow M&M'S Candy From 3 Containers ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "ci7JYducfOQ",
+        "title": "Artistic ASMR – Watch Colors Dance and Blend 🎨💖 #colormixing #asmr #satisfying #"
+      },
+      {
+        "source": "youtube",
+        "vid": "bNddDT9mSb8",
+        "title": "New Lot's of candies। ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "iYDB0_W8Jjc",
+        "title": "Satisfying Video Making Rainbow Unicorn 🦄Slime ASMR Slime Mixing"
+      },
+      {
+        "source": "youtube",
+        "vid": "PUMKbQ7zQkg",
+        "title": "New Lot's of candies। Satisfying video ASMR"
+      },
+      {
+        "source": "youtube",
+        "vid": "w5MhEdrsUb4",
+        "title": "The Best ASMR Food Sound (1)Tổng hợp những thánh ăn"
+      },
+      {
+        "source": "youtube",
+        "vid": "yT-AmyCMZak",
+        "title": "Disney Princess Toys Unboxing | Aqua Nail Studio | ASMR Ariel Rapunzel Cinderell"
+      },
+      {
+        "source": "youtube",
+        "vid": "k2oD_AN8qTo",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | RP63"
+      },
+      {
+        "source": "youtube",
+        "vid": "7CztsFDCMaY",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | RP15"
+      },
+      {
+        "source": "youtube",
+        "vid": "1unO-ZrXYT0",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | RP25"
+      },
+      {
+        "source": "youtube",
+        "vid": "CUglXUYV8Lc",
+        "title": "Sand Cutting ASMR ! Relaxing Sounds ! Satisfying ASMR Video | RP67"
+      },
+      {
+        "source": "youtube",
+        "vid": "QUDRZzgYVVw",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | RP58"
+      },
+      {
+        "source": "youtube",
+        "vid": "6wLhMW_-ZIA",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | RP62"
+      },
+      {
+        "source": "youtube",
+        "vid": "ppI-U0KOHmc",
+        "title": "Relaxing Slime ASMR ! Most Satisfying Slime ! Satisfying ASMR Video | RP29"
+      },
+      {
+        "source": "youtube",
+        "vid": "WWymLiOIMPg",
+        "title": "ASMR MUKBANG 今日食谱：一大锅辣拉面🍜+泡菜 #韩国吃货主播 #妈呀太香了 #好吃到停不下来 #美食分享 #吃货日常"
+      },
+      {
+        "source": "youtube",
+        "vid": "PtYa_Yl1rw4",
+        "title": "ASMR 👂 韩式传统耳朵清洁店"
+      },
+      {
+        "source": "youtube",
+        "vid": "K8x4V2fX9FI",
+        "title": "【微變態】韓國人最愛的8種聲音！為什麼韓國人那麼愛聽ASMR？｜愛莉莎莎Alisasa"
+      },
+      {
+        "source": "youtube",
+        "vid": "i3DCAnB8mkA",
+        "title": "[SUB] Korean Make-up Roleplay asmr"
+      },
+      {
+        "source": "youtube",
+        "vid": "4D_1L7gbm54",
+        "title": "TWO-TONEZ’s ASMR shop"
+      },
+      {
+        "source": "youtube",
+        "vid": "nqtk0sPfcMQ",
+        "title": "【ASMR】舒服到暈過去的耳朵按摩+吹氣+掏耳+100%秒睡👂|Ear Whispering & Ear Massage|편안한 귀마사지+귀청소"
+      },
+      {
+        "source": "youtube",
+        "vid": "K9_2hDIAQ8c",
+        "title": "ASMR 測試你的免疫敏感度Immunity Level Test"
+      },
+      {
+        "source": "youtube",
+        "vid": "jd6rKa_lQUQ",
+        "title": "【ASMR助眠】温柔店员为你化妆🌸耳边轻语舒缓放松 剧情助眠 情景模拟"
+      }
+    ],
+    "dates": [],
+    "avatar": "",
+    "tags": [
+      "ASMR",
+      "合集"
+    ]
   }
+];
+
+/** 电报公开频道卡片：频道关了公开预览、无法内嵌播放，只做卡片跳转 t.me，不抓取不转存内容 */
+export interface TgChannel {
+  name: string;
+  subs: string;
+  url: string;
+  tag: 'BJ' | 'ASMR';
+}
+
+export const TG_CHANNELS: TgChannel[] = [
+  { name: 'GirlTV - BJ Korean Dance', subs: '2246', url: 'https://t.me/girltv1', tag: 'BJ' },
+  { name: '韩国bj主播直播抖音裸舞', subs: '197488', url: 'https://t.me/bjvip', tag: 'BJ' },
+  { name: '韩舞裸舞 Pandatv Sooptv', subs: '13792', url: 'https://t.me/kbjcut1', tag: 'BJ' },
+  { name: '韩国BJ直播/国产热舞/模特福利', subs: '126216', url: 'https://t.me/kbjshow', tag: 'BJ' },
+  { name: 'Fade BJ', subs: '4891', url: 'https://t.me/Fade1339', tag: 'BJ' },
+  { name: '韩国主播 Fade-BJ(1)', subs: '14058', url: 'https://t.me/Fade1099', tag: 'BJ' },
+  { name: '韩国直播 Korean BJ', subs: '51191', url: 'https://t.me/koreanbjclip', tag: 'BJ' },
+  { name: 'Love舞社', subs: '45155', url: 'https://t.me/Lovewu1', tag: 'BJ' },
+  { name: '直播錄製 KBJ dance', subs: '19832', url: 'https://t.me/kbj1024', tag: 'BJ' },
+  { name: '二次元ASMR', subs: '243204', url: 'https://t.me/ASMRultra', tag: 'ASMR' },
+  { name: '浮音ASMR', subs: '271464', url: 'https://t.me/ASMRLNGC', tag: 'ASMR' },
+  { name: 'ASMR患者', subs: '115405', url: 'https://t.me/ASMRfree666', tag: 'ASMR' },
+  { name: '音声谷', subs: '233595', url: 'https://t.me/asmryinshenggu', tag: 'ASMR' },
+  { name: 'ASMR/有声小说/音声', subs: '82278', url: 'https://t.me/ysxs6', tag: 'ASMR' },
+  { name: 'ASMR分享', subs: '32113', url: 'https://t.me/saoyu111', tag: 'ASMR' },
+  { name: 'RE_Studio ASMR圖書館', subs: '338653', url: 'https://t.me/R_E_STUDIO', tag: 'ASMR' },
+  { name: '硬是睡不着ASMR分享', subs: '5947', url: 'https://t.me/ASMRsyfx', tag: 'ASMR' },
+  { name: 'ASMR免费分享青柠', subs: '', url: 'https://t.me/xiaoningasmr', tag: 'ASMR' },
+  { name: 'ASMR_ONE', subs: '106011', url: 'https://t.me/asmr_one_chan', tag: 'ASMR' },
 ];
