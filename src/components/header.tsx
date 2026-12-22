@@ -25,6 +25,13 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
     const q = text.trim().slice(0, 100);
     if (!q) return;
     searchHistory.close();
+    // 标签搜索：#BJ / #ASMR / #主播名 跳切片页按标签筛选
+    if (q.startsWith('#')) {
+      const tag = q.slice(1).trim() || 'BJ';
+      router.push(`/bj?tag=${encodeURIComponent(tag)}`);
+      searchHistory.record(q);
+      return;
+    }
     router.push(`/?s=${encodeURIComponent(q)}`, { scroll: false });
     // é¡¶æ æç´¢ä¸å¹¶åå¥æè¿æç´¢ï¼æ­¤ååªæé¦é¡µä¼è®°å½ï¼
     searchHistory.record(q);
@@ -61,7 +68,7 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
                       'rounded-b-none border-accent border-b-line bg-surface-raised focus-visible:ring-0'
                   )}
                   aria-label="æç´¢å½±ç"
-                  placeholder="æç´¢å½±ç..."
+                  placeholder="搜索影片，或 #BJ #ASMR 搜标签..."
                   value={query}
                   maxLength={100}
                   onChange={(e) => {
@@ -97,9 +104,6 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
           <div className="flex-1 sm:hidden" />
 
           <nav className="flex items-center gap-1 ml-auto">
-            <HeaderLink href="/bj" active={pathname === '/bj'}>
-              BJ切片
-            </HeaderLink>
             <HeaderLink href="/about" active={pathname === '/about'}>
               å³äº
             </HeaderLink>
