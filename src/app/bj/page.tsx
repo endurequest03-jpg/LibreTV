@@ -122,7 +122,9 @@ export default function BjPage() {
                     src={
                       currentClip.source === 'youtube'
                         ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&rel=0`
-                        : `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
+                        : currentClip.source === 'odysee'
+                          ? `https://odysee.com/$/embed/${currentClip.vid}`
+                          : `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
                     }
                     title={`${selected.name} 舞蹈切片`}
                     className="absolute inset-0 w-full h-full"
