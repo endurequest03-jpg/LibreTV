@@ -2755,139 +2755,409 @@ export const BJ_STREAMERS: BjStreamer[] = [
   },
   {
     "id": "eli05021212",
-    "name": "艾莉",
-    "platform": "PandaTV",
+    "name": "엘리",
+    "platform": "SOOP",
     "archives": 3,
     "clips": [
       {
         "source": "youtube",
-        "vid": "kJqH-eQ2J9w",
-        "title": "20120606 第16屆世新熱舞期末舞展【艾莉絲夢遊之境】- Hiphop老人+陳涵舞"
+        "vid": "odJOjP-uILw",
+        "title": "Korean bj eli dance kbj #kpop #korean #asia #japan #asianwoman #asian #asiantvshow"
       },
       {
         "source": "youtube",
-        "vid": "Pm1U8KqLzcM",
-        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 06 4"
+        "vid": "offmrwwMsEw",
+        "title": "Asian Dance Eli【KBJTV】【pandalive】【jinricp】【PandaClass】"
       },
       {
         "source": "youtube",
-        "vid": "CJ760a7DZgw",
-        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 16 1"
+        "vid": "x1dpxLYfdzc",
+        "title": "#bj #엘리 흰색 원피스"
       },
       {
         "source": "youtube",
-        "vid": "548MdLEsGYI",
-        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 02 1"
+        "vid": "G5y4hoR_ZfI",
+        "title": "KBJ Live Eli05021212 3 2026 (52)"
       },
       {
         "source": "youtube",
-        "vid": "RjExjQIpX5A",
-        "title": "【性感熱舞】斗鱼   Alice艾莉思  2019 09 20 6"
+        "vid": "wui1qZuz_VI",
+        "title": "KBJ Live Eli05021212 3 2026 (51)"
       },
       {
         "source": "youtube",
-        "vid": "8XIs49PXfEk",
-        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 17 3"
+        "vid": "SOUuPscxYhQ",
+        "title": "KBJ Live Eli05021212 3 2026 (50)"
       },
       {
         "source": "youtube",
-        "vid": "aZERne9qqVE",
-        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 08 30 12"
+        "vid": "fF4hsM93CSA",
+        "title": "KBJ Live Eli05021212 3 2026 (49)"
       },
       {
         "source": "youtube",
-        "vid": "OTKZl6rzYKA",
-        "title": "艾莉絲-No.146_香肩短裙性感熱舞_超級大頭目_20081230.mp4"
+        "vid": "NMg6kEtp3Rk",
+        "title": "KBJ Live Eli05021212 3 2026 (48)"
       },
       {
         "source": "youtube",
-        "vid": "CoqgPdIK0-M",
-        "title": "【性感熱舞】斗鱼  Alice艾莉思  2019 09 18 4"
+        "vid": "DrjFHYfbDuM",
+        "title": "KBJ Live Eli05021212 3 2026 (47)"
       },
       {
         "source": "youtube",
-        "vid": "Ka0yNnSHHUw",
-        "title": "090711 週日大精采 － 艾莉絲熱舞  一刀未剪"
+        "vid": "r4NxPRIUEcM",
+        "title": "KBJ Live Eli05021212 3 2026 (46)"
       },
       {
         "source": "youtube",
-        "vid": "cqh74Uq1vsg",
-        "title": "艾莉Kedward   女巫布莱尔（一个真实的故事）"
+        "vid": "X-oO3_JXEwc",
+        "title": "KBJ Live Eli05021212 3 2026 (45)"
       },
       {
         "source": "youtube",
-        "vid": "mTwoL0-BEKo",
-        "title": "變形金剛 起源 電影工作室 艾莉塔"
+        "vid": "x7DLqpEgASk",
+        "title": "KBJ Live Eli05021212 3 2026 (44)"
       },
       {
         "source": "youtube",
-        "vid": "U2IwPTLoOTI",
-        "title": "性感-艾莉絲+4男"
+        "vid": "M214edL6-20",
+        "title": "KBJ Live Eli05021212 3 2026 (43)"
       },
       {
         "source": "youtube",
-        "vid": "QTP88c210ig",
-        "title": "2019.01.23 邵雨薇《艾莉塔：戰鬥天使》城市快閃投影光雕秀揭幕記者會@華山"
+        "vid": "nXJFtjMyRmY",
+        "title": "KBJ Live Eli05021212 3 2026 (42)"
       },
       {
         "source": "youtube",
-        "vid": "Q5pSUN89peo",
-        "title": "【藝術電影解析】浅田美代子 2019 艾莉卡38 エリカ38"
+        "vid": "VvnsWfLC25U",
+        "title": "KBJ Live Eli05021212 3 2026 (41)"
       },
       {
         "source": "youtube",
-        "vid": "f8n_VNALj1k",
-        "title": "艾莉絲Iris IG REELS連續短片｜親自使用「橙花保濕柔嫩潔顏慕斯」無皂鹼成分，眼睛不刺激、不薰眼｜唯有機"
+        "vid": "kqfSq88ur64",
+        "title": "KBJ Live Eli05021212 3 2026 (40)"
       },
       {
         "source": "youtube",
-        "vid": "OQaJR6ss_fU",
-        "title": "《臺灣舞孃》名人推薦 - 麻吉來站台『艾莉絲』"
+        "vid": "b1S2XK354D0",
+        "title": "KBJ Live Eli05021212 3 2026 (39)"
       },
       {
         "source": "youtube",
-        "vid": "uUB3ZBF05o4",
-        "title": "麥可法斯賓達&艾莉西亞定情之作《為妳說的謊The Light Between Oceans》看完揪心揪慘了....|【爆米花看電影】16-10-08"
+        "vid": "D-0FhSUgBp4",
+        "title": "KBJ Live Eli05021212 3 2026 (38)"
       },
       {
         "source": "youtube",
-        "vid": "BY2d0p6mnAM",
-        "title": "【艾莉絲】(和聲ver.) My Long Forgotten Cloistered Sleep - 梶浦由記 / Cover by Ellise【中英字幕】"
+        "vid": "WgPDwGWkqjM",
+        "title": "KBJ Live Eli05021212 3 2026 (37)"
       },
       {
         "source": "youtube",
-        "vid": "_VbPJcnAYy8",
-        "title": "MLBB 艾莉絲 #alice 15秒連續震動就筋疲力盡了｜#mobilelegends 無盡對決 決勝巔峰国际服 連技介紹 華語解說教學 艾莉丝 无尽对决 决胜巅峰 连技介绍华语解说中文教学"
+        "vid": "STZ8Ls9MDSY",
+        "title": "KBJ Live Eli05021212 3 2026 (36)"
       },
       {
         "source": "youtube",
-        "vid": "IOdILadjpSs",
-        "title": "MLBB 艾莉絲 Alice 專業帶線 中後期容易放空的請進｜Mobile legends 無盡對決 決勝巔峰 連技介紹 華語解說教學 艾莉丝 无尽对决 决胜巅峰 连技介绍 华语解说教学 中文"
+        "vid": "jPyHcZZfBOU",
+        "title": "KBJ Live Eli05021212 3 2026 (35)"
       },
       {
         "source": "youtube",
-        "vid": "4VYAqHBBS-k",
-        "title": "5歲女兒頂撞繼父！艾莉絲「把她拉到老公面前」一句話解心結"
+        "vid": "FIZ8HFN5WB8",
+        "title": "KBJ Live Eli05021212 3 2026 (34)"
       },
       {
         "source": "youtube",
-        "vid": "BinlgeYZFeE",
-        "title": "未播片段《歌手2025》艾莉西亚因压力哽咽落泪 陈楚生分享热血青春史 | SINGER 2025｜MangoTV"
+        "vid": "jb4cCGIXY0c",
+        "title": "KBJ Live Eli05021212 3 2026 (33)"
       },
       {
         "source": "youtube",
-        "vid": "mByb8swJbFM",
-        "title": "20150808 黄金100秒 歌舞可爱的女孩 表演：艾莉菲姐妹"
+        "vid": "q2vbOi9QRR0",
+        "title": "KBJ Live Eli05021212 3 2026 (32)"
       },
       {
         "source": "youtube",
-        "vid": "D-RoejiL8FY",
-        "title": "C 走過咖啡屋 艾莉斯雙人舞 Amy&er mei Mei編輯示範2026"
+        "vid": "g-uucDJB3Bg",
+        "title": "KBJ Live Eli05021212 3 2026 (31)"
       },
       {
         "source": "youtube",
-        "vid": "oUM0U9qg8ys",
-        "title": "艾比就是肖战?艾莉=郑爽?让圈外人秒懂的《最后生还者2》对撕风波【晓月半】"
+        "vid": "ao_3Tr21P0w",
+        "title": "KBJ Live Eli05021212 3 2026 (30)"
+      },
+      {
+        "source": "youtube",
+        "vid": "I5TuqmvfCk0",
+        "title": "KBJ Live Eli05021212 3 2026 (29)"
+      },
+      {
+        "source": "youtube",
+        "vid": "ZG5ZAuG8u3U",
+        "title": "KBJ Live Eli05021212 3 2026 (28)"
+      },
+      {
+        "source": "youtube",
+        "vid": "J2_W0TonbdQ",
+        "title": "KBJ Live Eli05021212 3 2026 (27)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Lrm0WCRT-jg",
+        "title": "KBJ Live Eli05021212 3 2026 (26)"
+      },
+      {
+        "source": "youtube",
+        "vid": "pSI3N1Lvg2U",
+        "title": "KBJ Live Eli05021212 3 2026 (25)"
+      },
+      {
+        "source": "youtube",
+        "vid": "lEJAwEcuWk4",
+        "title": "KBJ Live Eli05021212 3 2026 (24)"
+      },
+      {
+        "source": "youtube",
+        "vid": "zqwkiHUccoI",
+        "title": "KBJ Live Eli05021212 1 2026 (23)"
+      },
+      {
+        "source": "youtube",
+        "vid": "nhpD9K9RX2A",
+        "title": "KBJ Live Eli05021212 3 2026 (22)"
+      },
+      {
+        "source": "youtube",
+        "vid": "jsskF2epFCM",
+        "title": "KBJ Live Eli05021212 3 2026 (21)"
+      },
+      {
+        "source": "youtube",
+        "vid": "T3iVE8kI27I",
+        "title": "KBJ Live Eli05021212 3 2026 (20)"
+      },
+      {
+        "source": "youtube",
+        "vid": "EueAgC-b0hA",
+        "title": "KBJ Live Eli05021212 3 2026 (19)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Ja0KsGVKybc",
+        "title": "KBJ Live Eli05021212 3 2026 (18)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Fu6xRI7UrFU",
+        "title": "KBJ Live Eli05021212 3 2026 (17)"
+      },
+      {
+        "source": "youtube",
+        "vid": "HnJ_HKTHLJ0",
+        "title": "KBJ Live Eli05021212 3 2026 (16)"
+      },
+      {
+        "source": "youtube",
+        "vid": "h1n_Q5vHmFQ",
+        "title": "KBJ Live Eli05021212 3 2026 (15)"
+      },
+      {
+        "source": "youtube",
+        "vid": "AhNKthsaZWM",
+        "title": "KBJ Live Eli05021212 3 2026 (14)"
+      },
+      {
+        "source": "youtube",
+        "vid": "VXwKv5Cbg4o",
+        "title": "KBJ Live Eli05021212 3 2026 (13)"
+      },
+      {
+        "source": "youtube",
+        "vid": "DLIPZdjUG4A",
+        "title": "KBJ Live Eli05021212 3 2026 (12)"
+      },
+      {
+        "source": "youtube",
+        "vid": "sYvpSpH4xM8",
+        "title": "KBJ Live Eli05021212 3 2026 (11)"
+      },
+      {
+        "source": "youtube",
+        "vid": "P6snKx8YkUc",
+        "title": "KBJ Live Eli05021212 3 2026 (10)"
+      },
+      {
+        "source": "youtube",
+        "vid": "JSrqzTZ9OvQ",
+        "title": "KBJ Live Eli05021212 3 2026 (9)"
+      },
+      {
+        "source": "youtube",
+        "vid": "-jCqG3otS-g",
+        "title": "KBJ Live Eli05021212 3 2026 (8)"
+      },
+      {
+        "source": "youtube",
+        "vid": "WWreAp6EfP0",
+        "title": "KBJ Live Eli05021212 3 2026 (7)"
+      },
+      {
+        "source": "youtube",
+        "vid": "o7Cz_4Apuas",
+        "title": "KBJ Live Eli05021212 3 2026 (6)"
+      },
+      {
+        "source": "youtube",
+        "vid": "M3yazS9Z0OE",
+        "title": "KBJ Live Eli05021212 3 2026 (5)"
+      },
+      {
+        "source": "youtube",
+        "vid": "cu1YeOs6Wp4",
+        "title": "KBJ Live Eli05021212 3 2026 (4)"
+      },
+      {
+        "source": "youtube",
+        "vid": "UbYH8kyZRHE",
+        "title": "KBJ Live Eli05021212 3 2026 (3)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Z8zWpuMFZ5s",
+        "title": "KBJ Live Eli05021212 3 2026 (2)"
+      },
+      {
+        "source": "youtube",
+        "vid": "f_z7NMNdEdg",
+        "title": "KBJ Live Eli05021212 3 2026 (1)"
+      },
+      {
+        "source": "youtube",
+        "vid": "IURP6jXc6jo",
+        "title": "KBJ Live Eli05021212 1 2026 (83)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Alsh1L_p-kw",
+        "title": "KBJ Live Eli05021212 1 2026 (82)"
+      },
+      {
+        "source": "youtube",
+        "vid": "16OFK-eKx40",
+        "title": "KBJ Live Eli05021212 1 2026 (81)"
+      },
+      {
+        "source": "youtube",
+        "vid": "VfWNpA2nTQQ",
+        "title": "KBJ Live Eli05021212 1 2026 (80)"
+      },
+      {
+        "source": "youtube",
+        "vid": "mFXfoHpLPO0",
+        "title": "KBJ Live Eli05021212 1 2026 (79)"
+      },
+      {
+        "source": "youtube",
+        "vid": "AsOftxOjPzY",
+        "title": "KBJ Live Eli05021212 1 2026 (78)"
+      },
+      {
+        "source": "youtube",
+        "vid": "QHJb5lHyb7c",
+        "title": "KBJ Live Eli05021212 1 2026 (77)"
+      },
+      {
+        "source": "youtube",
+        "vid": "npGjuzlQDLg",
+        "title": "KBJ Live Eli05021212 1 2026 (76)"
+      },
+      {
+        "source": "youtube",
+        "vid": "dJrBcqQrTyY",
+        "title": "KBJ Live Eli05021212 1 2026 (75)"
+      },
+      {
+        "source": "youtube",
+        "vid": "WSGR2E1wCUU",
+        "title": "KBJ Live Eli05021212 1 2026 (74)"
+      },
+      {
+        "source": "youtube",
+        "vid": "vVwQOpbD3v8",
+        "title": "KBJ Live Eli05021212 1 2026 (73)"
+      },
+      {
+        "source": "youtube",
+        "vid": "VYNy2-Zh-Qg",
+        "title": "KBJ Live Eli05021212 1 2026 (72)"
+      },
+      {
+        "source": "youtube",
+        "vid": "F_tUhwdgjOs",
+        "title": "KBJ Live Eli05021212 1 2026 (71)"
+      },
+      {
+        "source": "youtube",
+        "vid": "n7Q_Y6jXwH0",
+        "title": "KBJ Live Eli05021212 1 2026 (70)"
+      },
+      {
+        "source": "youtube",
+        "vid": "XH_97QKkmM0",
+        "title": "KBJ Live Eli05021212 1 2026 (69)"
+      },
+      {
+        "source": "youtube",
+        "vid": "k9kviwnSG6Y",
+        "title": "KBJ Live Eli05021212 1 2026 (68)"
+      },
+      {
+        "source": "youtube",
+        "vid": "kYY-CkkcIus",
+        "title": "KBJ Live Eli05021212 1 2026 (67)"
+      },
+      {
+        "source": "youtube",
+        "vid": "Alis_SRMnh8",
+        "title": "KBJ Live Eli05021212 1 2026 (66)"
+      },
+      {
+        "source": "youtube",
+        "vid": "H7C8osIRiJ0",
+        "title": "KBJ Live Eli05021212 1 2026 (65)"
+      },
+      {
+        "source": "youtube",
+        "vid": "PwM_5A-ArKM",
+        "title": "KBJ Live Eli05021212 1 2026 (64)"
+      },
+      {
+        "source": "youtube",
+        "vid": "yBnPLYRov-A",
+        "title": "KBJ Live Eli05021212 1 2026 (63)"
+      },
+      {
+        "source": "youtube",
+        "vid": "rpxuVd0CqBE",
+        "title": "KBJ Live Eli05021212 1 2026 (62)"
+      },
+      {
+        "source": "youtube",
+        "vid": "D7e1WG-9oy0",
+        "title": "KBJ Live Eli05021212 1 2026 (61)"
+      },
+      {
+        "source": "youtube",
+        "vid": "niTZaeUrWdI",
+        "title": "KBJ Live Eli05021212 1 2026 (60)"
+      },
+      {
+        "source": "youtube",
+        "vid": "1OPlqqeY8T8",
+        "title": "KBJ Live Eli05021212 1 2026 (59)"
       }
     ],
     "dates": [
