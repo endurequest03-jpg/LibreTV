@@ -301,26 +301,6 @@ function HomeContent() {
               ))}
             </div>
 
-            {/* 明显入口卡片：不用搜，点进去直接看 */}
-            <div className="grid grid-cols-2 gap-3 mt-5 w-full">
-              <button
-                type="button"
-                onClick={() => router.push('/bj?tag=Yandex')}
-                className="rounded-2xl bg-accent text-white px-4 py-4 text-left hover:brightness-110 transition"
-              >
-                <span className="block text-lg font-bold">Yandex 视频</span>
-                <span className="block text-xs opacity-90 mt-0.5">Yandex 上搜到的切片 · 1200 条</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => router.push('/bj?tag=BJ')}
-                className="rounded-2xl border-2 border-accent text-accent px-4 py-4 text-left hover:bg-hover transition"
-              >
-                <span className="block text-lg font-bold">BJ 切片</span>
-                <span className="block text-xs opacity-80 mt-0.5">按主播分类 · 全部舞蹈切片</span>
-              </button>
-            </div>
-
             {/* 最近搜索：与输入框无缝拼接；浮层不占文档流，出现/消失不会顶动下方内容 */}
             {searchHistory.visible && (
               <SearchHistoryDropdown
