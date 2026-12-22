@@ -12,6 +12,7 @@ type PlatformFilter = (typeof PLATFORMS)[number];
 export default function BjPage() {
   const [query, setQuery] = useState('');
   const [platform, setPlatform] = useState<PlatformFilter>('全部');
+  const [tag, setTag] = useState<string>('BJ');
   const [selected, setSelected] = useState<BjStreamer | null>(null);
   const [currentBvid, setCurrentBvid] = useState<string | null>(null);
   const playerRef = useRef<HTMLDivElement>(null);
@@ -19,12 +20,14 @@ export default function BjPage() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return BJ_STREAMERS.filter((s) => {
+      const tags = ['BJ', s.name, s.platform];
+      if (tag && !tags.includes(tag)) return false;
       if (platform === '有切片' && s.clips.length === 0) return false;
       if (platform !== '全部' && platform !== '有切片' && s.platform !== platform) return false;
       if (q && !s.id.toLowerCase().includes(q) && !s.name.includes(q)) return false;
       return true;
     });
-  }, [query, platform]);
+  }, [query, platform, tag]);
 
   const openStreamer = (s: BjStreamer) => {
     setSelected(s);
@@ -59,6 +62,20 @@ export default function BjPage() {
               <span className="text-xs px-2 py-0.5 rounded-full bg-hover text-muted">
                 {selected.platform}
               </span>
+              {['BJ', selected.name, selected.platform].map((tg) => (
+                <button
+                  key={tg}
+                  onClick={() => setTag(tg)}
+                  className={cn(
+                    'text-xs px-2 py-0.5 rounded-full border',
+                    tag === tg
+                      ? 'bg-accent text-white border-accent'
+                      : 'bg-chip text-muted border-line hover:text-content'
+                  )}
+                >
+                  #{tg}
+                </button>
+              ))}
               <span className="text-xs text-faint">kkakd {selected.archives} 个日期档</span>
               <div className="ml-auto flex gap-2 text-sm">
                 <a
@@ -168,6 +185,16 @@ export default function BjPage() {
               {p}
             </button>
           ))}
+          <span className="text-xs text-muted">
+            标签：
+            <button
+              onClick={() => setTag('BJ')}
+              className="ml-1 px-2 py-0.5 rounded-full bg-accent text-white"
+            >
+              #{tag}
+            </button>
+            {tag !== 'BJ' && <span className="ml-1 text-faint">点 #BJ 看全部</span>}
+          </span>
           <span className="text-xs text-faint ml-auto">共 {filtered.length} 位主播</span>
         </section>
 
@@ -190,6 +217,13 @@ export default function BjPage() {
                 </span>
               </div>
               <div className="text-xs text-faint truncate mt-0.5">{s.id}</div>
+              <div className="flex flex-wrap gap-1 mt-1.5">
+                {['BJ', s.name, s.platform].map((tg) => (
+                  <span key={tg} className="text-[11px] px-1.5 py-0.5 rounded-full bg-chip text-muted">
+                    #{tg}
+                  </span>
+                ))}
+              </div>
               <div className="text-xs text-muted mt-2">
                 {s.clips.length > 0 ? (
                   <span className="text-accent">{s.clips.length} 条切片</span>
