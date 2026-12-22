@@ -31,11 +31,11 @@ export default function BjPage() {
     });
   }, [query, platform, tag]);
 
-  // 搜索标签入口：/bj?tag=BJ|ASMR|主播名 初始化筛选，单主播时直接打开
+  // 搜索标签入口：/bj?tag=BJ|主播名 初始化筛选，单主播时直接打开
   useEffect(() => {
     const raw = new URLSearchParams(window.location.search).get('tag')?.trim();
     if (!raw) return;
-    const norm = raw.toLowerCase() === 'bj' ? 'BJ' : raw.toLowerCase() === 'asmr' ? 'ASMR' : raw;
+    const norm = raw.toLowerCase() === 'bj' || raw.toLowerCase() === 'asmr' ? 'BJ' : raw;
     setTag(norm);
     const hits = BJ_STREAMERS.filter((s) => tagsOf(s).includes(norm));
     if (hits.length === 1) openStreamer(hits[0]);
@@ -69,7 +69,7 @@ export default function BjPage() {
           <h1 className="text-xl font-bold text-content mb-1.5">BJ 切片</h1>
           <p className="text-sm text-muted leading-relaxed">
             韩国 BJ 舞蹈直播切片，按主播分类，全部在本页直接播放，不用跳其他网站。
-            点 #BJ 看全部舞蹈切片，点 #ASMR 看 ASMR 合集，点主播名标签只看她。
+            点 #BJ 看全部舞蹈切片，点主播名标签只看她。
           </p>
         </section>
 
@@ -189,7 +189,7 @@ export default function BjPage() {
           ))}
           <span className="text-xs text-muted flex items-center gap-1">
             标签：
-            {['BJ', 'ASMR', '电报'].map((tg) => (
+            {['BJ', '电报'].map((tg) => (
               <button
                 key={tg}
                 onClick={() => setTag(tg)}
@@ -203,7 +203,7 @@ export default function BjPage() {
                 #{tg}
               </button>
             ))}
-            {tag !== 'BJ' && tag !== 'ASMR' && tag !== '电报' && (
+            {tag !== 'BJ' && tag !== '电报' && (
               <span className="px-2 py-0.5 rounded-full bg-accent text-white">#{tag}</span>
             )}
           </span>
@@ -262,7 +262,7 @@ export default function BjPage() {
         </section>
 
 
-        {(tag === 'BJ' || tag === 'ASMR' || tag === '电报') && (
+        {(tag === 'BJ' || tag === '电报') && (
           <section className="space-y-3">
             <h2 className="text-base font-semibold text-content">
               电报频道
