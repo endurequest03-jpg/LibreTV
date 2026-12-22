@@ -68,16 +68,22 @@ export async function GET(req: Request) {
   }
 
   try {
-    const pages = await Promise.all([
-      biliPage(id, 1),
-      biliPage(id, 2),
-      biliPage(id, 3),
-    ]);
+    // 未知主播合集：用通用关键词拉源站零碎切片
+    const keywords =
+      id === 'unknown'
+        ? ['韩国BJ 热舞', 'BJ舞蹈', '韩国女主播 热舞']
+        : [id, id, id];
+    const pages = await Promise.all(
+      id === 'unknown'
+        ? keywords.flatMap((k) => [biliPage(k, 1), biliPage(k, 2)])
+        : [biliPage(id, 1), biliPage(id, 2), biliPage(id, 3)]
+    );
     const seen = new Set<string>();
     const clips: BjClipOut[] = [];
     for (const c of pages.flat()) {
       if (seen.has(c.vid)) continue;
       if (
+        id !== 'unknown' &&
         !c.title.toLowerCase().includes(id.toLowerCase()) &&
         !(name && c.title.includes(name))
       ) {
@@ -85,7 +91,7 @@ export async function GET(req: Request) {
       }
       seen.add(c.vid);
       clips.push(c);
-      if (clips.length >= 30) break;
+      if (clips.length >= (id === 'unknown' ? 60 : 30)) break;
     }
     cache.set(id, { at: Date.now(), clips });
     return NextResponse.json({ clips });
