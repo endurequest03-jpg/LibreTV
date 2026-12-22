@@ -68,7 +68,7 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
                       'rounded-b-none border-accent border-b-line bg-surface-raised focus-visible:ring-0'
                   )}
                   aria-label="æç´¢å½±ç"
-                  placeholder="搜索影片，或 #BJ 搜标签..."
+                  placeholder="搜索影片，或 #BJ / #Yandex 搜标签..."
                   value={query}
                   maxLength={100}
                   onChange={(e) => {
