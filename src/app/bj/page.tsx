@@ -6,7 +6,7 @@ import { SiteFooter } from '@/components/site-footer';
 import { BJ_STREAMERS, type BjClip, type BjStreamer } from '@/lib/bj-data';
 import { cn } from '@/lib/utils';
 
-const PLATFORMS = ['全部', 'SOOP', 'PandaTV', 'Twitch', '有切片'] as const;
+const PLATFORMS = ['全部', 'SOOP', 'PandaTV', 'Twitch', '合集', '有切片'] as const;
 type PlatformFilter = (typeof PLATFORMS)[number];
 
 export default function BjPage() {
