@@ -4,20 +4,22 @@ import { guardRequest, jsonError } from '@/lib/api-guard';
 export const runtime = 'nodejs';
 
 /**
- * BJ 切片动态源：按主播 ID 实时拉 B站搜索结果，站内内嵌播放。
+ * BJ 切片动态源：按主播 ID 实时拉 YouTube 搜索结果，站内内嵌播放。
+ * 无 API key，服务端抓 YouTube 搜索页的 ytInitialData 解析 videoRenderer。
  * 像电视源一样只引用源站，不下载、不转存。静态 bj-data 为兜底，
  * 本接口失败（源站限流等）时前端静默只用静态数据。
+ * （原 B站动态源因切片打码已移除。）
  */
 const cache = new Map<string, { at: number; clips: BjClipOut[] }>();
 const TTL = 60 * 60 * 1000;
 
 interface BjClipOut {
-  source: 'bilibili';
+  source: 'youtube';
   vid: string;
   title: string;
 }
 
-const BAD = /talkcam|talk cam|asmr|聊天|访谈|reaction|看视频|游戏|먹방|먹캠|토크/i;
+const BAD = /talkcam|talk cam|asmr|聊天|访谈|reaction|看视频|游戏|먹방|먹캠|토크|gameplay|just chatting/i;
 
 function durSec(s: string): number {
   const parts = s.split(':').map((x) => parseInt(x, 10));
@@ -25,31 +27,56 @@ function durSec(s: string): number {
   return parts.reduce((acc, x) => acc * 60 + x, 0);
 }
 
-async function biliPage(keyword: string, page: number): Promise<BjClipOut[]> {
+interface VideoRenderer {
+  videoId?: string;
+  title?: { runs?: { text?: string }[] };
+  lengthText?: { simpleText?: string };
+}
+
+function collectRenderers(node: unknown, out: VideoRenderer[], depth = 0): void {
+  if (depth > 14 || out.length > 120 || node === null || typeof node !== 'object') return;
+  if (Array.isArray(node)) {
+    for (const item of node) collectRenderers(item, out, depth + 1);
+    return;
+  }
+  const obj = node as Record<string, unknown>;
+  if (obj.videoRenderer && typeof obj.videoRenderer === 'object') {
+    out.push(obj.videoRenderer as VideoRenderer);
+  }
+  for (const value of Object.values(obj)) collectRenderers(value, out, depth + 1);
+}
+
+async function ytPage(keyword: string, asmr = false): Promise<BjClipOut[]> {
   const url =
-    'https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=' +
-    encodeURIComponent(keyword) +
-    `&page=${page}`;
+    'https://www.youtube.com/results?search_query=' + encodeURIComponent(keyword);
   const res = await fetch(url, {
     headers: {
       'User-Agent':
         'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
-      Referer: 'https://search.bilibili.com/',
+      'Accept-Language': 'zh-CN,zh;q=0.9',
     },
-    signal: AbortSignal.timeout(8000),
+    signal: AbortSignal.timeout(10000),
   });
   if (!res.ok) return [];
-  const json = (await res.json()) as {
-    data?: { result?: { bvid?: string; title?: string; duration?: string }[] };
-  };
+  const html = await res.text();
+  const match = html.match(/var ytInitialData = (\{.+?\});<\/script>/s);
+  if (!match) return [];
+  let data: unknown;
+  try {
+    data = JSON.parse(match[1]);
+  } catch {
+    return [];
+  }
+  const renderers: VideoRenderer[] = [];
+  collectRenderers(data, renderers);
   const out: BjClipOut[] = [];
-  for (const v of json.data?.result ?? []) {
-    const title = (v.title ?? '').replace(/<[^>]+>/g, '').trim();
-    if (!v.bvid || !title) continue;
-    if (BAD.test(title)) continue;
-    const sec = durSec(v.duration ?? '');
-    if (sec && (sec < 25 || sec > 1800)) continue;
-    out.push({ source: 'bilibili', vid: v.bvid, title: title.slice(0, 80) });
+  for (const v of renderers) {
+    const title = (v.title?.runs?.map((r) => r.text ?? '').join('') ?? '').trim();
+    if (!v.videoId || v.videoId.length !== 11 || !title) continue;
+    if (asmr ? !/asmr/i.test(title) : BAD.test(title)) continue;
+    const sec = durSec(v.lengthText?.simpleText ?? '');
+    if (sec && (sec < (asmr ? 60 : 25) || sec > (asmr ? 7200 : 1800))) continue;
+    out.push({ source: 'youtube', vid: v.videoId, title: title.slice(0, 80) });
   }
   return out;
 }
@@ -71,19 +98,18 @@ export async function GET(req: Request) {
     // 未知主播合集：用通用关键词拉源站零碎切片
     const keywords =
       id === 'unknown'
-        ? ['韩国BJ 热舞', 'BJ舞蹈', '韩国女主播 热舞']
-        : [id, id, id];
-    const pages = await Promise.all(
-      id === 'unknown'
-        ? keywords.flatMap((k) => [biliPage(k, 1), biliPage(k, 2)])
-        : [biliPage(id, 1), biliPage(id, 2), biliPage(id, 3)]
-    );
+        ? ['韩国BJ 热舞', 'BJ舞蹈', '韩国女主播 热舞', 'Korean BJ dance']
+        : id === 'asmr'
+          ? ['韩国BJ ASMR', 'BJ ASMR', '韩国女主播 ASMR', 'Korean BJ ASMR']
+          : [id, `${id} dance`];
+    const pages = await Promise.all(keywords.map((k) => ytPage(k, id === 'asmr')));
     const seen = new Set<string>();
     const clips: BjClipOut[] = [];
     for (const c of pages.flat()) {
       if (seen.has(c.vid)) continue;
       if (
         id !== 'unknown' &&
+        id !== 'asmr' &&
         !c.title.toLowerCase().includes(id.toLowerCase()) &&
         !(name && c.title.includes(name))
       ) {
@@ -91,7 +117,7 @@ export async function GET(req: Request) {
       }
       seen.add(c.vid);
       clips.push(c);
-      if (clips.length >= (id === 'unknown' ? 60 : 30)) break;
+      if (clips.length >= (id === 'unknown' || id === 'asmr' ? 60 : 30)) break;
     }
     cache.set(id, { at: Date.now(), clips });
     return NextResponse.json({ clips });
