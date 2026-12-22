@@ -46,7 +46,7 @@ function collectRenderers(node: unknown, out: VideoRenderer[], depth = 0): void 
   for (const value of Object.values(obj)) collectRenderers(value, out, depth + 1);
 }
 
-async function ytPage(keyword: string, asmr = false): Promise<BjClipOut[]> {
+async function ytPage(keyword: string): Promise<BjClipOut[]> {
   const url =
     'https://www.youtube.com/results?search_query=' + encodeURIComponent(keyword);
   const res = await fetch(url, {
@@ -73,9 +73,9 @@ async function ytPage(keyword: string, asmr = false): Promise<BjClipOut[]> {
   for (const v of renderers) {
     const title = (v.title?.runs?.map((r) => r.text ?? '').join('') ?? '').trim();
     if (!v.videoId || v.videoId.length !== 11 || !title) continue;
-    if (asmr ? !/asmr/i.test(title) : BAD.test(title)) continue;
+    if (BAD.test(title)) continue;
     const sec = durSec(v.lengthText?.simpleText ?? '');
-    if (sec && (sec < (asmr ? 60 : 25) || sec > (asmr ? 7200 : 1800))) continue;
+    if (sec && (sec < 25 || sec > 1800)) continue;
     out.push({ source: 'youtube', vid: v.videoId, title: title.slice(0, 80) });
   }
   return out;
@@ -88,6 +88,7 @@ export async function GET(req: Request) {
   const id = (searchParams.get('id') ?? '').trim();
   const name = (searchParams.get('name') ?? '').trim();
   if (!id || id.length > 40) return jsonError('缺少主播 ID', 400);
+  if (id.toLowerCase() === 'asmr') return NextResponse.json({ clips: [] });
 
   const hit = cache.get(id);
   if (hit && Date.now() - hit.at < TTL) {
@@ -99,17 +100,14 @@ export async function GET(req: Request) {
     const keywords =
       id === 'unknown'
         ? ['韩国BJ 热舞', 'BJ舞蹈', '韩国女主播 热舞', 'Korean BJ dance']
-        : id === 'asmr'
-          ? ['韩国BJ ASMR', 'BJ ASMR', '韩国女主播 ASMR', 'Korean BJ ASMR']
-          : [id, `${id} dance`];
-    const pages = await Promise.all(keywords.map((k) => ytPage(k, id === 'asmr')));
+        : [id, `${id} dance`];
+    const pages = await Promise.all(keywords.map((k) => ytPage(k)));
     const seen = new Set<string>();
     const clips: BjClipOut[] = [];
     for (const c of pages.flat()) {
       if (seen.has(c.vid)) continue;
       if (
         id !== 'unknown' &&
-        id !== 'asmr' &&
         !c.title.toLowerCase().includes(id.toLowerCase()) &&
         !(name && c.title.includes(name))
       ) {
@@ -117,7 +115,7 @@ export async function GET(req: Request) {
       }
       seen.add(c.vid);
       clips.push(c);
-      if (clips.length >= (id === 'unknown' || id === 'asmr' ? 60 : 30)) break;
+      if (clips.length >= (id === 'unknown' ? 60 : 30)) break;
     }
     cache.set(id, { at: Date.now(), clips });
     return NextResponse.json({ clips });
