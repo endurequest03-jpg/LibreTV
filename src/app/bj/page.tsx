@@ -104,38 +104,33 @@ export default function BjPage() {
   useEffect(() => { currentRef.current = currentClip; }, [currentClip]);
   useEffect(() => { clipsRef.current = visibleClips.length ? visibleClips : (selected ? [...selected.clips, ...liveClips] : []); }, [selected, liveClips, visibleClips]);
 
-  // 自动连播：YouTube iframe API 监听 ENDED，播下一条（末尾回到第一条循环）
+  // 自动连播：用 postMessage 监听 YouTube 播放结束（ENDED=0），播下一条（末尾回到第一条循环）
+  // 不用 YT.Player() 构造器：它会替换掉 iframe 元素并丢掉样式类，移动端播放器会塌成 0 高度看不见
   useEffect(() => {
     if (!currentClip || currentClip.source !== 'youtube') return;
-    let player: any = null;
-    let cancelled = false;
-    const init = () => {
-      if (cancelled || !(window as any).YT?.Player) return;
-      player = new (window as any).YT.Player('bj-yt-player', {
-        events: {
-          onStateChange: (e: any) => {
-            if (e.data === 0 && autoNextRef.current) {
-              const list = clipsRef.current;
-              const idx = list.findIndex((c) => c.vid === currentRef.current?.vid && c.source === currentRef.current?.source);
-              const next = list[idx + 1] ?? list[0];
-              if (next && next !== currentRef.current) setCurrentClip(next);
-            }
-          },
-        },
-      });
+    const onMsg = (e: MessageEvent) => {
+      if (!String(e.origin).includes('youtube')) return;
+      try {
+        const d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
+        const state = d?.info?.playerState;
+        if (state === 0 && autoNextRef.current) {
+          const list = clipsRef.current;
+          const idx = list.findIndex((c) => c.vid === currentRef.current?.vid && c.source === currentRef.current?.source);
+          const next = list[idx + 1] ?? list[0];
+          if (next && next !== currentRef.current) setCurrentClip(next);
+        }
+      } catch {}
     };
-    if ((window as any).YT?.Player) init();
-    else {
-      const prev = (window as any).onYouTubeIframeAPIReady;
-      (window as any).onYouTubeIframeAPIReady = () => { prev?.(); init(); };
-      if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
-        const sc = document.createElement('script');
-        sc.src = 'https://www.youtube.com/iframe_api';
-        document.head.appendChild(sc);
-      }
-    }
-    return () => { cancelled = true; try { player?.destroy?.(); } catch {} };
+    window.addEventListener('message', onMsg);
+    return () => window.removeEventListener('message', onMsg);
   }, [currentClip]);
+
+  const playClip = (clip: BjClip) => {
+    setCurrentClip(clip);
+    requestAnimationFrame(() => {
+      playerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  };
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -196,24 +191,37 @@ export default function BjPage() {
 
             {currentClip ? (
               <>
-                <div className="relative w-full aspect-video rounded-lg overflow-hidden bg-black">
+                <div
+                  className="sticky top-16 z-30 w-full rounded-lg overflow-hidden bg-black shadow-lg"
+                  style={{ aspectRatio: '16 / 9', minHeight: 200 }}
+                >
                   <iframe
                     id="bj-yt-player"
                     key={currentClip.source + currentClip.vid}
                     src={
                       currentClip.source === 'youtube'
-                        ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&rel=0&enablejsapi=1`
+                        ? `https://www.youtube-nocookie.com/embed/${currentClip.vid}?autoplay=1&playsinline=1&rel=0&enablejsapi=1`
                         : currentClip.source === 'odysee'
                           ? `https://odysee.com/$/embed/${currentClip.vid}`
                           : `https://vod.sooplive.com/player/${currentClip.vid}/embed?showChat=false&autoPlay=true`
                     }
                     title={`${selected.name} 舞蹈切片`}
-                    className="absolute inset-0 w-full h-full"
+                    style={{ display: 'block', width: '100%', height: '100%', border: 0 }}
                     allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
                     allowFullScreen
                     referrerPolicy="no-referrer-when-downgrade"
+                    onLoad={(e) => {
+                      // 订阅 YouTube 播放状态消息（自动连播用）
+                      try {
+                        (e.target as HTMLIFrameElement).contentWindow?.postMessage(
+                          JSON.stringify({ event: 'listening', id: 'bj-yt-player' }),
+                          '*'
+                        );
+                      } catch {}
+                    }}
                   />
                 </div>
+                <p className="text-xs text-faint truncate">{currentClip.title}</p>
                 {allClips.length > 60 && (
                   <div className="space-y-2">
                     <input className="input h-9 w-full sm:w-72" placeholder="搜标题 / 主播ID..." value={clipQuery}
@@ -233,7 +241,7 @@ export default function BjPage() {
                   {visibleClips.slice(0, clipLimit).map((clip, i) => (
                     <button
                       key={clip.source + clip.vid}
-                      onClick={() => setCurrentClip(clip)}
+                      onClick={() => playClip(clip)}
                       title={clip.title}
                       className={cn(
                         'btn btn-sm max-w-full truncate',
