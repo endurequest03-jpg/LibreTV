@@ -19,6 +19,9 @@ export default function BjPage() {
   const [currentClip, setCurrentClip] = useState<BjClip | null>(null);
   const [liveClips, setLiveClips] = useState<BjClip[]>([]);
   const [autoNext, setAutoNext] = useState(true);
+  const [clipQuery, setClipQuery] = useState('');
+  const [clipGroup, setClipGroup] = useState('全部');
+  const [clipLimit, setClipLimit] = useState(60);
   const autoNextRef = useRef(true);
   const clipsRef = useRef<BjClip[]>([]);
   const currentRef = useRef<BjClip | null>(null);
@@ -34,6 +37,32 @@ export default function BjPage() {
       return true;
     });
   }, [query, platform, tag]);
+
+
+  // 大合集（Yandex/未知）二级分组：从标题里匹配已知主播ID/名
+  const groupOf = (clip: BjClip): string => {
+    const t = clip.title.toLowerCase();
+    let best = '';
+    for (const st of BJ_STREAMERS) {
+      if (st.id === 'yandex' || st.id === 'unknown') continue;
+      if (st.id.length >= 4 && t.includes(st.id.toLowerCase()) && st.id.length > best.length) best = st.id;
+    }
+    return best || '其他';
+  };
+  const allClips = useMemo(() => (selected ? [...selected.clips, ...liveClips] : []), [selected, liveClips]);
+  const clipGroups = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const c of allClips) m.set(groupOf(c), (m.get(groupOf(c)) ?? 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [allClips]);
+  const visibleClips = useMemo(() => {
+    const q = clipQuery.trim().toLowerCase();
+    return allClips.filter((c) =>
+      (clipGroup === '全部' || groupOf(c) === clipGroup) &&
+      (!q || c.title.toLowerCase().includes(q)));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [allClips, clipQuery, clipGroup]);
 
   // 搜索标签入口：/bj?tag=BJ|主播名 初始化筛选，单主播时直接打开
   useEffect(() => {
@@ -53,6 +82,7 @@ export default function BjPage() {
 
   const openStreamer = (s: BjStreamer) => {
     setSelected(s);
+    setClipQuery(''); setClipGroup('全部'); setClipLimit(60);
     setCurrentClip(s.clips[0] ?? null);
     setLiveClips([]);
     // 动态源：按主播 ID 实时拉源站搜索补充切片（只引用源站播放）
@@ -72,7 +102,7 @@ export default function BjPage() {
 
   useEffect(() => { autoNextRef.current = autoNext; }, [autoNext]);
   useEffect(() => { currentRef.current = currentClip; }, [currentClip]);
-  useEffect(() => { clipsRef.current = selected ? [...selected.clips, ...liveClips] : []; }, [selected, liveClips]);
+  useEffect(() => { clipsRef.current = visibleClips.length ? visibleClips : (selected ? [...selected.clips, ...liveClips] : []); }, [selected, liveClips, visibleClips]);
 
   // 自动连播：YouTube iframe API 监听 ENDED，播下一条（末尾回到第一条循环）
   useEffect(() => {
@@ -184,8 +214,23 @@ export default function BjPage() {
                     referrerPolicy="no-referrer-when-downgrade"
                   />
                 </div>
+                {allClips.length > 60 && (
+                  <div className="space-y-2">
+                    <input className="input h-9 w-full sm:w-72" placeholder="搜标题 / 主播ID..." value={clipQuery}
+                      onChange={(e) => { setClipQuery(e.target.value); setClipLimit(60); }} aria-label="搜索切片" />
+                    <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto">
+                      <button onClick={() => { setClipGroup('全部'); setClipLimit(60); }}
+                        className={cn('btn btn-sm', clipGroup === '全部' ? 'btn-primary' : 'btn-ghost')}>全部 {allClips.length}</button>
+                      {clipGroups.filter(([, n]) => n >= 3).map(([g, n]) => (
+                        <button key={g} onClick={() => { setClipGroup(g); setClipLimit(60); }}
+                          className={cn('btn btn-sm', clipGroup === g ? 'btn-primary' : 'btn-ghost')}>{g} {n}</button>
+                      ))}
+                    </div>
+                    <p className="text-xs text-faint">筛出 {visibleClips.length} 条，已显示 {Math.min(clipLimit, visibleClips.length)} 条</p>
+                  </div>
+                )}
                 <div className="flex flex-wrap gap-2">
-                  {[...selected.clips, ...liveClips].map((clip, i) => (
+                  {visibleClips.slice(0, clipLimit).map((clip, i) => (
                     <button
                       key={clip.source + clip.vid}
                       onClick={() => setCurrentClip(clip)}
@@ -199,6 +244,11 @@ export default function BjPage() {
                     </button>
                   ))}
                 </div>
+                {visibleClips.length > clipLimit && (
+                  <button className="btn btn-ghost w-full" onClick={() => setClipLimit((v) => v + 60)}>
+                    加载更多（还剩 {visibleClips.length - clipLimit} 条）
+                  </button>
+                )}
               </>
             ) : (
               <p className="text-sm text-muted">这位主播的切片补充中，过段时间再来看看。</p>
