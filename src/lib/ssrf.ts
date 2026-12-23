@@ -53,14 +53,23 @@ export function isValidProxyUrl(urlString: string): boolean {
 }
 
 /** DNS 解析后校验目标主机名是否解析到内网/保留地址 */
+// DNS 校验结果缓存：Workers 上 dns.lookup 走子请求且计入单次调用上限，
+// 同一主机在一次聚合搜索里会被反复校验（预检+每跳+每页），必须缓存。
+const dnsVerdictCache = new Map<string, { blocked: boolean; expiresAt: number }>();
+
 export async function isBlockedByDNS(urlString: string): Promise<boolean> {
   try {
     const hostname = stripBrackets(new URL(urlString).hostname);
     if (/^\d{1,3}(\.\d{1,3}){3}$/.test(hostname) || hostname.includes(':')) {
       return isPrivateIP(hostname);
     }
+    const cached = dnsVerdictCache.get(hostname);
+    if (cached && Date.now() < cached.expiresAt) return cached.blocked;
     const result = await dns.lookup(hostname, { all: true });
-    return result.some((r) => isPrivateIP(r.address));
+    const blocked = result.some((r) => isPrivateIP(r.address));
+    if (dnsVerdictCache.size > 500) dnsVerdictCache.clear();
+    dnsVerdictCache.set(hostname, { blocked, expiresAt: Date.now() + 5 * 60 * 1000 });
+    return blocked;
   } catch {
     return false; // 解析失败不阻断，交给后续请求处理
   }

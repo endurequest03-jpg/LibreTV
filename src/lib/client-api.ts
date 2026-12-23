@@ -130,15 +130,33 @@ export const api = {
   ): Promise<SearchResponse> => {
     const signal = opts?.signal;
     const onSource = opts?.onSource;
-    if (!onSource) {
-      return request<SearchResponse>('/api/search', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ wd, sources, filterAdult }),
-        signal,
-      });
-    }
-    return searchStream(wd, sources, filterAdult, onSource, signal);
+    // Cloudflare Workers 免费版单次调用子请求上限 50：17 个源一次聚合
+    // （每源多页 + DNS 校验）必然超限全军覆没。按 4 源分片并行请求，
+    // 每片是独立 Worker 调用，子请求互不累积。
+    const CHUNK = 4;
+    const chunks: SourceConfig[][] = [];
+    for (let i = 0; i < sources.length; i += CHUNK) chunks.push(sources.slice(i, i + CHUNK));
+    if (chunks.length === 0) chunks.push([]);
+    const parts = await Promise.all(
+      chunks.map((chunk) =>
+        onSource
+          ? searchStream(wd, chunk, filterAdult, onSource, signal)
+          : request<SearchResponse>('/api/search', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ wd, sources: chunk, filterAdult }),
+              signal,
+            })
+      )
+    );
+    const seen = new Set<string>();
+    const list = parts.flatMap((p) => p.list).filter((item) => {
+      const key = `${item.sourceKey}_${item.vodId}`;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+    return { list, failures: parts.flatMap((p) => p.failures) };
   },
 
   detail: (id: string, source: SourceConfig, signal?: AbortSignal) => {
