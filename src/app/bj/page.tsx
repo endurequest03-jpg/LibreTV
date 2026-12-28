@@ -22,6 +22,7 @@ export default function BjPage() {
   const [clipQuery, setClipQuery] = useState('');
   const [clipGroup, setClipGroup] = useState('全部');
   const [clipLimit, setClipLimit] = useState(60);
+  const [proxyFailed, setProxyFailed] = useState(false);
   const autoNextRef = useRef(true);
   const clipsRef = useRef<BjClip[]>([]);
   const currentRef = useRef<BjClip | null>(null);
@@ -125,7 +126,16 @@ export default function BjPage() {
     return () => window.removeEventListener('message', onMsg);
   }, [currentClip]);
 
+  const goNext = () => {
+    if (!autoNextRef.current) return;
+    const list = clipsRef.current;
+    const idx = list.findIndex((c) => c.vid === currentRef.current?.vid && c.source === currentRef.current?.source);
+    const next = list[idx + 1] ?? list[0];
+    if (next && next !== currentRef.current) { setProxyFailed(false); setCurrentClip(next); }
+  };
+
   const playClip = (clip: BjClip) => {
+    setProxyFailed(false);
     setCurrentClip(clip);
     requestAnimationFrame(() => {
       playerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -192,9 +202,21 @@ export default function BjPage() {
             {currentClip ? (
               <>
                 <div
-                  className="sticky top-16 z-30 w-full rounded-lg overflow-hidden bg-black shadow-lg"
+                  className="w-full rounded-lg overflow-hidden bg-black shadow-lg"
                   style={{ aspectRatio: '16 / 9', minHeight: 200 }}
                 >
+                  {currentClip.source === 'youtube' && !proxyFailed ? (
+                    <video
+                      key={'proxy' + currentClip.vid}
+                      src={`${process.env.NEXT_PUBLIC_YT_PROXY || 'https://benben-voice.tailee0212.ts.net'}/yt/${currentClip.vid}`}
+                      style={{ display: 'block', width: '100%', height: '100%' }}
+                      controls
+                      autoPlay
+                      playsInline
+                      onEnded={goNext}
+                      onError={() => setProxyFailed(true)}
+                    />
+                  ) : (
                   <iframe
                     id="bj-yt-player"
                     key={currentClip.source + currentClip.vid}
@@ -220,6 +242,7 @@ export default function BjPage() {
                       } catch {}
                     }}
                   />
+                  )}
                 </div>
                 <p className="text-xs text-faint truncate">{currentClip.title}</p>
                 {allClips.length > 60 && (
@@ -237,14 +260,14 @@ export default function BjPage() {
                     <p className="text-xs text-faint">筛出 {visibleClips.length} 条，已显示 {Math.min(clipLimit, visibleClips.length)} 条</p>
                   </div>
                 )}
-                <div className="flex flex-wrap gap-2">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-[70vh] overflow-y-auto pr-1">
                   {visibleClips.slice(0, clipLimit).map((clip, i) => (
                     <button
                       key={clip.source + clip.vid}
                       onClick={() => playClip(clip)}
                       title={clip.title}
                       className={cn(
-                        'btn btn-sm max-w-full truncate',
+                        'btn btn-md w-full justify-start truncate py-3 text-left',
                         clip.vid === currentClip.vid && clip.source === currentClip.source ? 'btn-primary' : 'btn-ghost'
                       )}
                     >
