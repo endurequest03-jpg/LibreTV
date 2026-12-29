@@ -19523,6 +19523,17 @@ export const BJ_STREAMERS: BjStreamer[] = [
     "archives": 0,
     "avatar": "",
     "clips": [
+      {"source": "youtube", "vid": "2qV0tZY3zDU", "title": "Korean KBJ Dance SOOP AfreecaTV PandaTV [131]"},
+      {"source": "soop", "vid": "215525091", "title": "SOOP VOD 2026-12-16"},
+      {"source": "soop", "vid": "215916723", "title": "SOOP VOD 2026-12-21"},
+      {"source": "soop", "vid": "215028085", "title": "SOOP VOD 2026-12-11"},
+      {"source": "soop", "vid": "214810847", "title": "SOOP VOD 2026-12-08"},
+      {"source": "soop", "vid": "215858321", "title": "강수영 SOOP 2026-12-21"},
+      {"source": "soop", "vid": "216331715", "title": "양유정 SOOP 2026-12-26"},
+      {"source": "soop", "vid": "216108597", "title": "SOOP VOD 2026-12-23"},
+      {"source": "soop", "vid": "215857149", "title": "강수영 SOOP 2026-12-20"},
+      {"source": "soop", "vid": "215947345", "title": "강수영 SOOP 2026-12-22"},
+      {"source": "soop", "vid": "215686975", "title": "강수영 SOOP 2026-12-18"},
       {
         "source": "youtube",
         "vid": "_H9RfntHMsQ",
