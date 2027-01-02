@@ -6,7 +6,7 @@ import { SiteFooter } from '@/components/site-footer';
 import { BJ_STREAMERS, TG_CHANNELS, type BjClip, type BjStreamer } from '@/lib/bj-data';
 import { cn } from '@/lib/utils';
 
-const PLATFORMS = ['全部', 'SOOP', 'PandaTV', 'Twitch', '合集', '有切片'] as const;
+const PLATFORMS = ['全部', 'SOOP', 'PandaTV', 'Twitch', '斗鱼', '虎牙', '合集', '有切片'] as const;
 type PlatformFilter = (typeof PLATFORMS)[number];
 
 const tagsOf = (s: BjStreamer) => s.tags ?? ['BJ', s.name, s.platform];
